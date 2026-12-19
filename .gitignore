@@ -1,0 +1,5 @@
+# оригиналы и сборки модов
+*.tmod
+*.tmod.bak
+build/
+node_modules/

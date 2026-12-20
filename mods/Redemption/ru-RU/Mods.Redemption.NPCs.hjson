@@ -106,7 +106,7 @@ KS3: {
 
 KS3_Clone: {
 	DisplayName: Цареубийца III...?
-	DefeatName: Клон Убийцы Королей III
+	DefeatName: Клон Цареубийцы III
 }
 
 KS3_Magnet.DisplayName: Энергетический магнитный дрон Mk.I
@@ -256,7 +256,7 @@ Fallen: {
 		Princess_LovesNPC: Мне нравится {NPCName}, он напоминает мне старика.
 	}
 
-	Census.SpawnCondition: Победите Хранителя и получите подходящий дом.
+	Census.SpawnCondition: Победите Хранительницу и получите подходящий дом.
 }
 
 ForestNymph_Friendly: {
@@ -309,7 +309,7 @@ SoullessPortal.DisplayName: Врата Теневой Души
 SpiritAssassin.DisplayName: Дух-убийца
 
 SpiritCommonGuard: {
-	DisplayName: Дух общей гвардии
+	DisplayName: Дух Народной стражи
 	ShortName: Клео
 }
 
@@ -487,7 +487,7 @@ LivingBloom: {
 }
 
 RaveyardSkeleton.DisplayName: Танцующий скелет
-RaveyardSkeletonSpawner.DisplayName: Создатель скелетов Raveyard
+RaveyardSkeletonSpawner.DisplayName: Создатель скелетов Рейв-погост
 SkeletonAssassin.DisplayName: Скелет-убийца
 
 SkeletonDuelist: {
@@ -545,7 +545,7 @@ Keeper_Soulless: {
 	DisplayName: "{$Mods.Redemption.NPCs.Keeper.DisplayName}"
 
 	BossChecklistIntegration: {
-		SpawnInfo: Используйте [i:Redemption/WeddingRing] на Храме потерянного любовника. Работает только после того, как Хранителя куда-то увезли...
+		SpawnInfo: Используйте [i:Redemption/WeddingRing] на Храме потерянного любовника. Работает только после того, как Хранительницу куда-то увезли...
 		EntryName: Бездушный хранитель
 	}
 }

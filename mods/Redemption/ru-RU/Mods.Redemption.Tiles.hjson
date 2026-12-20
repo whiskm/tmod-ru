@@ -338,8 +338,8 @@ GodslayerChestTile.MapEntry: Сундук Богоубийцы
 WardenAltarTile.MapEntry: Алтарь Стража
 DreamRoseTile.MapEntry: Плитка Dream Rose
 ShadowTree.MapEntry: Теневое дерево
-BlackholeDresserTile.MapEntry: Комод Черной дыры
-BlackholeChestTile.MapEntry: Сундук Черной дыры
+BlackholeDresserTile.MapEntry: Комод Чёрной дыры
+BlackholeChestTile.MapEntry: Сундук Чёрной дыры
 
 CavernBiomeChestTile: {
 	MapEntry0: Пещерный сундук

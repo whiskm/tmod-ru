@@ -131,7 +131,7 @@ PocketShieldGenerator: {
 		Однако при ударе, пробивающем щит, наносимый урон удваивается.
 		После разрушения имеет время восстановления 1 минута.
 		Пока энергетический пакет находится в вашем инвентаре, щит восстанавливает 8 единиц своей жизни за 1% энергии в секунду.
-		Время восстановления сокращается, пока у вас есть Energy Pack.
+		Время восстановления сокращается, пока у вас есть энергопакет.
 		10% увеличение {0} урона и сопротивления стихиям
 		'''
 }
@@ -175,7 +175,7 @@ SlayerController: {
 
 SlayerProjector: {
 	DisplayName: Проектор Убийцы
-	Tooltip: Вызывает голограмму Убийцы Королей, чтобы судить вас.
+	Tooltip: Вызывает голограмму Цареубийцы, чтобы судить тебя.
 }
 
 XenomiteJetpack: {
@@ -760,17 +760,17 @@ XeniumVisor: {
 }
 
 CommonGuardGreaves: {
-	DisplayName: Наголенники общей гвардии
+	DisplayName: Наголенники Народной стражи
 	Tooltip: 7% повышение скорости ближнего боя
 }
 
 CommonGuardHelm1: {
-	DisplayName: Шлем общей гвардии
+	DisplayName: Шлем Народной стражи
 	Tooltip: +2 увеличение урона в ближнем бою
 }
 
 CommonGuardHelm2: {
-	DisplayName: Ковшовый шлем общей гвардии
+	DisplayName: Ковшовый шлем Народной стражи
 	Tooltip: +1 увеличение урона в ближнем бою
 }
 
@@ -818,7 +818,7 @@ LivingWoodLeggings: {
 }
 
 PureIronChestplate: {
-	DisplayName: Нагрудник Железного царства
+	DisplayName: Нагрудник Железного королевства
 	Tooltip:
 		'''
 		7% увеличение урона
@@ -827,12 +827,12 @@ PureIronChestplate: {
 }
 
 PureIronGreaves: {
-	DisplayName: Наголенники Железного царства
+	DisplayName: Наголенники Железного королевства
 	Tooltip: 8% повышение шанса критического удара
 }
 
 PureIronHelmet: {
-	DisplayName: Шлем Железного Царства
+	DisplayName: Шлем Железного Королевства
 	Tooltip: 7% увеличение урона
 }
 
@@ -1853,7 +1853,7 @@ DragonLeadOre: {
 }
 
 EmptyCruxCard: {
-	DisplayName: Пустая карта Ключа
+	DisplayName: Пустая карта духов
 	Tooltip:
 		'''
 		Контейнер для дружелюбных духов, которые помогут вам
@@ -2656,7 +2656,7 @@ KingChickenPainting: {
 }
 
 KSPainting: {
-	DisplayName: Цареубийца Цареубийца
+	DisplayName: Цареубийца цареубийствует
 	Tooltip: "Анти М."
 }
 
@@ -3076,7 +3076,7 @@ Biocontainer: {
 	Tooltip:
 		'''
 		Естественно выращивает плоды жизни
-		Небольшой контейнер, созданный King Slayer для выращивания растений в космосе.
+		Небольшой контейнер, созданный Цареубийца для выращивания растений в космосе.
 		Он имитирует определенные условия в зависимости от настроек, кажется идеальным для выращивания редких растений в джунглях.
 		'''
 }
@@ -3155,7 +3155,7 @@ KeeperBox: {
 }
 
 KSBox: {
-	DisplayName: Музыкальная шкатулка (King Slayer III)
+	DisplayName: Музыкальная шкатулка (Цареубийца III)
 	Tooltip: MaestroVGM - Титановая воля
 }
 
@@ -3683,17 +3683,17 @@ GigaporaRelic: {
 }
 
 KeeperRelic: {
-	DisplayName: Реликвия Хранителя
+	DisplayName: Реликвия Хранительницы
 	Tooltip: ""
 }
 
 KeeperTrophy: {
-	DisplayName: Трофей Хранителя
+	DisplayName: Трофей Хранительницы
 	Tooltip: ""
 }
 
 KS3Relic: {
-	DisplayName: Реликвия Убийцы Королей III
+	DisplayName: Реликвия Цареубийцы III
 	Tooltip: ""
 }
 
@@ -3851,7 +3851,7 @@ GraveSteelWarhammer: {
 }
 
 PureIronBattleaxe: {
-	DisplayName: Боевой топор Железного царства
+	DisplayName: Боевой топор Железного королевства
 	Tooltip: ""
 }
 
@@ -3861,7 +3861,7 @@ PureIronHammer: {
 }
 
 PureIronPickaxe: {
-	DisplayName: Кирка Железного Царства
+	DisplayName: Кирка Железного Королевства
 	Tooltip: ""
 }
 
@@ -3885,7 +3885,7 @@ UndownerRedePoints: {
 
 AbandonedTeddy: {
 	DisplayName: Заброшенный Тедди
-	Tooltip: Пусть дух Хранителя упокоится
+	Tooltip: Пусть дух Хранительницы упокоится
 }
 
 AkkaBag: {
@@ -3992,7 +3992,7 @@ Keycard: {
 }
 
 Keycard2: {
-	DisplayName: Специальная карта-ключ
+	DisplayName: Специальная карта духов
 	Tooltip: Открывает черные лабораторные сундуки.
 }
 
@@ -4339,7 +4339,7 @@ ShadesoulGateway: {
 }
 
 SlayerBag: {
-	DisplayName: Кибер-лутбокс (King Slayer III)
+	DisplayName: Кибер-лутбокс (Цареубийца III)
 	Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -4350,7 +4350,7 @@ SoIBag: {
 
 SorrowfulEssence: {
 	DisplayName: Печальная сущность
-	Tooltip: Наличие этого предмета в вашем инвентаре может привлечь первое творение Хранителя под землей.
+	Tooltip: Наличие этого предмета в вашем инвентаре может привлечь первое творение Хранительницы под землей.
 }
 
 AncientSigil: {
@@ -5569,7 +5569,7 @@ Mistfall: {
 }
 
 PureIronStaff: {
-	DisplayName: Посох Железного Царства
+	DisplayName: Посох Железного Королевства
 	Tooltip:
 		'''
 		Бросает ледяную снежинку
@@ -5625,7 +5625,7 @@ BladeOfTheMountain: {
 		'''
 	Lore:
 		'''
-		Когда-то это был обычный двуручный меч, которым владела известная воительница Железного Царства, и ее последняя битва была против
+		Когда-то это был обычный двуручный меч, которым владела известная воительница Железного Королевства, и ее последняя битва была против
 		большой медведь в горах. Медведица была убита, но раны воина вскоре после этого предопределили ее смерть.
 		Ледяная кровь медведя слилась с клинком, охладив его чарующим сиянием.
 		Клинок покоился рядом со своим владельцем, пока много лет спустя его не обнаружил другой воин.
@@ -5744,12 +5744,12 @@ NoblesHalberd: {
 	Tooltip:
 		'''
 		Щелкните правой кнопкой мыши, чтобы ударить алебардой, как {0}.
-		Одно из основных видов оружия, используемое Общей гвардией Англона.
+		Одно из основных видов оружия, используемое Народной стражей Англона.
 		'''
 }
 
 PureIronSword: {
-	DisplayName: Палаш Железного Царства
+	DisplayName: Палаш Железного Королевства
 	Tooltip:
 		'''
 		Взмахи могут блокировать {0} снарядов.
@@ -5801,7 +5801,7 @@ Zweihander: {
 	Lore:
 		'''
 		Знаменитый двуручный меч Мэдмаунта. Чтобы использовать такое грандиозное оружие, нужно много силы.
-		но для большинства Воинов Железного Царства это была тривиальная проблема.
+		но для большинства Воинов Железного Королевства это была тривиальная проблема.
 		'''
 }
 
@@ -5879,7 +5879,7 @@ LunarShot: {
 }
 
 PureIronCrossbow: {
-	DisplayName: Арбалет Железного Царства
+	DisplayName: Арбалет Железного Королевства
 	Tooltip:
 		'''
 		Заменяет стрелы холодными болтами, которые прилипают к врагам и в конечном итоге вызывают ледяное извержение.
@@ -5975,7 +5975,7 @@ CorpseWalkerStaff: {
 }
 
 CruxCardAnglonSkeletons: {
-	DisplayName: Основная карта: Общая гвардия
+	DisplayName: Карта духов: Народная стража
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -5990,7 +5990,7 @@ CruxCardAnglonSkeletons: {
 }
 
 CruxCardForestNymph: {
-	DisplayName: Основная карта: Лесная нимфа
+	DisplayName: Карта духов: Лесная нимфа
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6006,7 +6006,7 @@ CruxCardForestNymph: {
 }
 
 CruxCardGathicSkeletons: {
-	DisplayName: Основная карта: Гатические солдаты
+	DisplayName: Карта духов: Гатические солдаты
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6021,7 +6021,7 @@ CruxCardGathicSkeletons: {
 }
 
 CruxCardGladestone: {
-	DisplayName: Основная карта: разрушающиеся автоматы
+	DisplayName: Карта духов: разрушающиеся автоматы
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6036,7 +6036,7 @@ CruxCardGladestone: {
 }
 
 CruxCardMossyGoliath: {
-	DisplayName: Основная карта: Мшистый Голиаф
+	DisplayName: Карта духов: Мшистый Голиаф
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6051,7 +6051,7 @@ CruxCardMossyGoliath: {
 }
 
 CruxCardSkeleton: {
-	DisplayName: Основная карта: Костяной дуэт
+	DisplayName: Карта духов: Костяной дуэт
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6066,7 +6066,7 @@ CruxCardSkeleton: {
 }
 
 CruxCardSkeletonAssassin: {
-	DisplayName: Основная карта: Ганкский отряд
+	DisplayName: Карта духов: Ганкский отряд
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6081,7 +6081,7 @@ CruxCardSkeletonAssassin: {
 }
 
 CruxCardSkullDigger: {
-	DisplayName: Основная карта: Копатель черепов
+	DisplayName: Карта духов: Черепокопатель
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6096,7 +6096,7 @@ CruxCardSkullDigger: {
 }
 
 CruxCardTied: {
-	DisplayName: Основная карта: Ашер
+	DisplayName: Карта духов: Ашер
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -6174,7 +6174,7 @@ KingsOakStaff: {
 }
 
 LogStaff: {
-	DisplayName: Журнал персонала
+	DisplayName: Посох-бревно
 	Tooltip:
 		'''
 		{$CommonItemTooltip.Sentry}
@@ -6686,7 +6686,7 @@ CockatriceRelic: {
 }
 
 CruxCardCalavia: {
-	DisplayName: Основная карта: Кирета
+	DisplayName: Карта духов: Кирета
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -7733,22 +7733,22 @@ AngelStatueItem_RK: {
 }
 
 BannerDelta: {
-	DisplayName: Держите знамя (Дельта)
+	DisplayName: Знамя крепости (Дельта)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
 BannerFool: {
-	DisplayName: Держите знамя (Дилит)
+	DisplayName: Знамя крепости (Дилит)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
 BannerForge: {
-	DisplayName: Хранить знамя (Кузница)
+	DisplayName: Знамя крепости (Кузница)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
 BannerSword: {
-	DisplayName: Держите знамя (Меч)
+	DisplayName: Знамя крепости (Меч)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
@@ -8142,12 +8142,12 @@ SoulSoldierHelmet: {
 }
 
 BlackholeHamaxe: {
-	DisplayName: Блэкхол Хамаксе
+	DisplayName: Кирко-лопата Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholePickaxe: {
-	DisplayName: Кирка Черной дыры
+	DisplayName: Кирка Чёрной дыры
 	Tooltip: ""
 }
 
@@ -8922,7 +8922,7 @@ WispLeggings: {
 }
 
 BlackholeBreastplate: {
-	DisplayName: Черная дыра Дастер
+	DisplayName: Плащ Чёрной дыры
 	Tooltip:
 		'''
 		28% увеличение ритуального урона
@@ -8931,12 +8931,12 @@ BlackholeBreastplate: {
 }
 
 BlackholeHead: {
-	DisplayName: Шлем Черной дыры
+	DisplayName: Шлем Чёрной дыры
 	Tooltip: 26% повышение шанса критического удара по ритуалу
 }
 
 BlackholeLeggings: {
-	DisplayName: Поножи Черной дыры
+	DisplayName: Поножи Чёрной дыры
 	Tooltip:
 		'''
 		15% увеличение масштаба извлечения духа
@@ -9008,7 +9008,7 @@ ThermalBattery: {
 	Tooltip:
 		'''
 		Предоставляет возможность задевать враждебные снаряды.
-		Каждый раз, когда пользователь касается снаряда, показатель духа увеличивается в зависимости от его урона.
+		Каждый раз, когда пользователь касается снаряда, шкала духа увеличивается в зависимости от его урона.
 		Немного увеличивает дальность захвата духа.
 		'''
 }
@@ -9149,7 +9149,7 @@ GodslayerKey: {
 }
 
 CruxCardDemons: {
-	DisplayName: Основная карта: Адский Легион
+	DisplayName: Карта духов: Адский Легион
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -9164,7 +9164,7 @@ CruxCardDemons: {
 }
 
 CruxCardRaveyard: {
-	DisplayName: Основная карта: Raveyard
+	DisplayName: Карта духов: Рейв-погост
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -9234,7 +9234,7 @@ PetrifiedWoodLegs: {
 }
 
 PureIronBow: {
-	DisplayName: Лук Железного Царства
+	DisplayName: Лук Железного Королевства
 	Tooltip:
 		'''
 		Выпущенные стрелы дают {0} бонус к стихиям и оставляют затяжной туман, охлаждающий врагов.
@@ -9410,12 +9410,12 @@ OmegaSlayerRelic: {
 }
 
 BlackholeBathtub: {
-	DisplayName: Черная дыра ванна
+	DisplayName: Ванна Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeBed: {
-	DisplayName: Кровать Черной дыры
+	DisplayName: Кровать Чёрной дыры
 	Tooltip: ""
 }
 
@@ -9425,47 +9425,47 @@ BlackholeBookcase: {
 }
 
 BlackholeCandelabra: {
-	DisplayName: Канделябры Черной дыры
+	DisplayName: Канделябры Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeCandle: {
-	DisplayName: Свеча Черной дыры
+	DisplayName: Свеча Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeChair: {
-	DisplayName: Стул Черной дыры
+	DisplayName: Стул Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeChandelier: {
-	DisplayName: Люстра Черная дыра
+	DisplayName: Люстра Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeClock: {
-	DisplayName: Часы Черной дыры
+	DisplayName: Часы Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeDoor: {
-	DisplayName: Дверь Черной дыры
+	DisplayName: Дверь Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeDresser: {
-	DisplayName: Комод Черной дыры
+	DisplayName: Комод Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeLamp: {
-	DisplayName: Лампа Черной Дыры
+	DisplayName: Лампа Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeLantern: {
-	DisplayName: Фонарь Черной дыры
+	DisplayName: Фонарь Чёрной дыры
 	Tooltip: ""
 }
 
@@ -9475,17 +9475,17 @@ BlackholePiano: {
 }
 
 BlackholePlatform: {
-	DisplayName: Платформа Черной дыры
+	DisplayName: Платформа Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeSink: {
-	DisplayName: Черная дыра Раковина
+	DisplayName: Раковина Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeSofa: {
-	DisplayName: Диван Блэкхол
+	DisplayName: Диван Чёрной дыры
 	Tooltip: ""
 }
 
@@ -9495,22 +9495,22 @@ BlackholeTable: {
 }
 
 BlackholeToilet: {
-	DisplayName: Туалет Черной дыры
+	DisplayName: Туалет Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeWorkBench: {
-	DisplayName: Рабочий стол Черной дыры
+	DisplayName: Верстак Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeBrick: {
-	DisplayName: Кирпич Черной дыры
+	DisplayName: Кирпич Чёрной дыры
 	Tooltip: ""
 }
 
 BlackholeBrickWall: {
-	DisplayName: Кирпичная стена Черной дыры
+	DisplayName: Кирпичная стена Чёрной дыры
 	Tooltip: ""
 }
 
@@ -9530,7 +9530,7 @@ CavernBiomeChest: {
 }
 
 BlackholeChest: {
-	DisplayName: Сундук Черной дыры
+	DisplayName: Сундук Чёрной дыры
 	Tooltip: ""
 }
 
@@ -9764,12 +9764,12 @@ ShadeCandle: {
 }
 
 RaveyardBox: {
-	DisplayName: Музыкальная шкатулка (Raveyard)
+	DisplayName: Музыкальная шкатулка (Рейв-погост)
 	Tooltip: PeriTune - Призрак3
 }
 
 BlackholeWings: {
-	DisplayName: Крылья Черной дыры
+	DisplayName: Крылья Чёрной дыры
 	Tooltip:
 		'''
 		{$CommonItemTooltip.FlightAndSlowfall}
@@ -10198,7 +10198,7 @@ OmegaTechBlaster: {
 }
 
 CruxCardBloodSkeletons: {
-	DisplayName: Основная карта: Кровоточащие кости
+	DisplayName: Карта духов: Кровоточащие кости
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -10325,7 +10325,7 @@ JohnGrailItem: {
 }
 
 LunarStatue_Blackhole: {
-	DisplayName: Статуя Черной дыры
+	DisplayName: Статуя Чёрной дыры
 	Tooltip: ""
 }
 
@@ -10564,7 +10564,7 @@ KalevanPuukko: {
 }
 
 CruxCardAlrok: {
-	DisplayName: Основная карта: Изумрудный рыцарь
+	DisplayName: Карта духов: Изумрудный рыцарь
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -10593,7 +10593,7 @@ SkeletalRemains_Assassin: {
 }
 
 SkeletalRemains_CommonGuard: {
-	DisplayName: Скелетные останки (Общая гвардия)
+	DisplayName: Скелетные останки (Народная стража)
 	Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
@@ -10751,7 +10751,7 @@ UlrythTomb: {
 }
 
 CruxCardPicket: {
-	DisplayName: Основная карта: Последняя защита
+	DisplayName: Карта духов: Последняя защита
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -10771,7 +10771,7 @@ BloodGooberBanner: {
 }
 
 CruxCardTheCoffin: {
-	DisplayName: Основная карта: Гроб
+	DisplayName: Карта духов: Гроб
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -10972,7 +10972,7 @@ PandorasPot: {
 }
 
 CruxCardSunkenCaptain: {
-	DisplayName: Основная карта: Затонувший капитан
+	DisplayName: Карта духов: Затонувший капитан
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -11052,7 +11052,7 @@ WaterRelicWeapon_Hydrophobic: {
 }
 
 CruxCardUndeadMages: {
-	DisplayName: Основная карта: Маги-нежить
+	DisplayName: Карта духов: Маги-нежить
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -11207,7 +11207,7 @@ AnglonicHalberd: {
 		'''
 		Щелкните правой кнопкой мыши, чтобы ударить алебардой, как {0}.
 		Наносит меньше урона, если удар проходит мимо лезвия.
-		Одно из основных видов оружия, используемое Общей гвардией Англона.
+		Одно из основных видов оружия, используемое Народной стражей Англона.
 		[c/FFD09C:Искренняя настройка: увеличенная дальность действия и удобство использования]
 		'''
 }
@@ -11481,7 +11481,7 @@ TemplarCampBox: {
 
 SpiritExtractor: {
 	DisplayName: Экстрактор духа
-	Tooltip: Удаляет духовный облик духов вашей ключевой карты.
+	Tooltip: Удаляет духовный облик духов вашей карты духов.
 }
 
 CrackedDrillHead: {
@@ -11738,7 +11738,7 @@ ElderWoodStaff: {
 }
 
 ChiefWarriorsHelmet: {
-	DisplayName: Шлем Железного Царства вождя-воина
+	DisplayName: Шлем Железного Королевства вождя-воина
 	Tooltip: ""
 }
 
@@ -11754,7 +11754,7 @@ TemplarSpiritRemains: {
 }
 
 CruxCardBalvath: {
-	DisplayName: Основная карта: Демоны-гладиаторы
+	DisplayName: Карта духов: Демоны-гладиаторы
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -11769,7 +11769,7 @@ CruxCardBalvath: {
 }
 
 CruxCardTemplar: {
-	DisplayName: Основная карта: Избранница Грейс
+	DisplayName: Карта духов: Избранница Грейс
 	Tooltip:
 		'''
 		Расходует {0} [i:Redemption/LostSoul]Потерянные души при использовании
@@ -12213,7 +12213,7 @@ BastionLever: {
 }
 
 BeyondSteelBox: {
-	DisplayName: Музыкальная шкатулка (разгон King Slayer)
+	DisplayName: Музыкальная шкатулка (разгон Цареубийцы)
 	Tooltip: MaestroVGM - За пределами стали
 }
 
@@ -12719,7 +12719,7 @@ DragonTooth: {
 }
 
 PureIronParryingDagger: {
-	DisplayName: Железное Царство Гош
+	DisplayName: Железное Королевство Гош
 	Tooltip: Щелкните правой кнопкой мыши, чтобы парировать физический удар.
 }
 
@@ -12868,12 +12868,12 @@ AncientGoldGrassSeeds: {
 }
 
 BannerDelta2: {
-	DisplayName: Держите знамя (Дельта, Зеленый)
+	DisplayName: Знамя крепости (Дельта, Зеленый)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
 BannerFool2: {
-	DisplayName: Держите знамя (Дилит, зеленый)
+	DisplayName: Знамя крепости (Дилит, зеленый)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
@@ -12883,7 +12883,7 @@ BannerForge2: {
 }
 
 BannerSword2: {
-	DisplayName: Держите знамя (Меч, Зеленый)
+	DisplayName: Знамя крепости (Меч, Зеленый)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
@@ -12898,12 +12898,12 @@ SmallKeepBanner2: {
 }
 
 BannerDelta3: {
-	DisplayName: Держите знамя (Дельта, Синий)
+	DisplayName: Знамя крепости (Дельта, Синий)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
 BannerFool3: {
-	DisplayName: Держите знамя (Дилит, синий)
+	DisplayName: Знамя крепости (Дилит, синий)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
@@ -12913,7 +12913,7 @@ BannerForge3: {
 }
 
 BannerSword3: {
-	DisplayName: Держите знамя (Меч, Синий)
+	DisplayName: Знамя крепости (Меч, Синий)
 	Tooltip: Щелкните правой кнопкой мыши, удерживая Shift, чтобы переключаться между стилями.
 }
 
@@ -13432,7 +13432,7 @@ BlessingOfAKing: {
 	DisplayName: Благословение короля
 	Tooltip:
 		'''
-		Случайный дух карты Ключа будет коронован, если он находится в группе из 3 или более человек.
+		Случайный дух карты духов будет коронован, если он находится в группе из 3 или более человек.
 		Коронованные духи имеют повышенную скорость передвижения на 40%, повышенную защиту на 20% и увеличенный на 10% урон.
 		Постоянно увеличивает {0} сопротивление стихиям на 2%.
 		'''
@@ -13678,7 +13678,7 @@ DreamDye: {
 }
 
 BlackholeDye: {
-	DisplayName: Черная дыра Краска
+	DisplayName: Краска Чёрной дыры
 	Tooltip: ""
 }
 
@@ -13782,7 +13782,7 @@ SpookyPopper: {
 	DisplayName: Жуткий Поппер
 	Tooltip:
 		'''
-		Призывает Raveyard, заканчивается в полночь.
+		Призывает Рейв-погост, заканчивается в полночь.
 		Можно использовать только до полуночи
 		Чувак, не пугай меня так
 		'''

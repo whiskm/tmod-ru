@@ -582,7 +582,7 @@ IrradiatedSandBall.DisplayName: Облученный песчаный шарик
 ShadestoneRubbleBall.DisplayName: Щебень Теневого Камня
 Gigapora_CrossBombTele.DisplayName: Телеграф
 KS3_DroneKillCheck.DisplayName: ""
-BlackHoleSpell.DisplayName: Черная дыра
+BlackHoleSpell.DisplayName: Чёрная дыра
 BouncingBurstSpell.DisplayName: Прыгающий взрыв
 BubbleSparkSpell.DisplayName: Пузырьковая Искра
 ConcentratedLightSpell.DisplayName: Концентрированный свет
@@ -700,7 +700,7 @@ VesselShadescythe_Hold.DisplayName: "{$Mods.Redemption.Items.VesselShadescythe.D
 LightOfTheAbyssCandle.DisplayName: При свечах
 AutomatonDrill_Proj.DisplayName: "{$Mods.Redemption.Items.AutomatonDrill.DisplayName}"
 BlackholeDrill_Proj.DisplayName: "{$Mods.Redemption.Items.BlackholeDrill.DisplayName}"
-Blackhole.DisplayName: Черная дыра
+Blackhole.DisplayName: Чёрная дыра
 LamentUniteCheck.DisplayName: ""
 TileLine_Proj.DisplayName: ""
 Lament_MaskShard.DisplayName: Осколок маски

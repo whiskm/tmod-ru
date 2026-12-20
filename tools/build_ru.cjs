@@ -5,16 +5,22 @@ const fs = require('fs'), path = require('path');
 const h = require('./hjson_ru.cjs');
 const P = require('./postru.cjs');
 
-const [srcDir, outDir, cacheFile, ovFile] = process.argv.slice(2);
+const [srcDir, outDir, cacheFile, ...ovFiles] = process.argv.slice(2);
 const cache = JSON.parse(fs.readFileSync(cacheFile, 'utf8'));
-const ov = require(path.resolve(ovFile));
-const exact = ov.exact || {}, regex = ov.regex || [];
+const exact = {}, byKey = {}, regex = [];
+for (const f of ovFiles) {
+  const ov = require(path.resolve(f));
+  Object.assign(exact, ov.exact || {});
+  Object.assign(byKey, ov.byKey || {});
+  for (const r of (ov.regex || [])) regex.push(r);
+}
 
-function translateLine(raw, p) {
+function translateLine(raw, p, bk) {
   if (raw.trim() === '') return raw;
   if (/^\{\$[^}]*\}$/.test(raw.trim())) return raw;
   if (!/[A-Za-z]{2,}/.test(raw)) return raw;
-  let t = exact[raw];
+  let t = bk && bk in byKey ? byKey[bk] : undefined;
+  if (t === undefined) t = exact[raw];
   if (t === undefined) { const pre = P.preprocess(raw); t = exact[pre] !== undefined ? exact[pre] : (cache[pre] !== undefined ? cache[pre] : cache[raw]); }
   if (t === undefined) return raw;
   t = P.fixTags(t.replace(/\r/g, ''));
@@ -36,11 +42,11 @@ for (const f of fs.readdirSync(srcDir)) {
     let p = s.path;
     if (s.type === 'inline') {
       const before = s.raw;
-      s.raw = translateLine(s.raw, p);
+      s.raw = translateLine(s.raw, p, f + '|' + p);
       if (!s.quote && !s.triple && (/^[\s]*(?:[\{\}\[\],:"'#]|\/\/|\/\*)|[\r\n]|\s$|^[-+]?\d+,\d/.test(s.raw))) s.quote = true;
     } else if (s.type === 'block') {
-      s.lines = s.lines.map(l => {
-        const r = translateLine(l, p);
+      s.lines = s.lines.map((l, li) => {
+        const r = translateLine(l, p, f + '|' + p + '#' + li);
         if (l.trim() && r === l && /[A-Za-z]{3,}/.test(l) && !/^\{\$/.test(l.trim())) stats.untranslated++;
         return r;
       });

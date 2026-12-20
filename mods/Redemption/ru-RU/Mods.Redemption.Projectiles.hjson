@@ -1,0 +1,1437 @@
+InfectionShield_AcidSpark.DisplayName: Кислотная искра
+PhantomCleaver_F2.DisplayName: Призрачный Кливер
+JyrinaMount_Horse.DisplayName: Юрина
+VasaraPendant_Proj.DisplayName: Электрическое поле
+ErhanCross_Shield.DisplayName: Святой Щит
+RopeHook_Proj.DisplayName: "{$Mods.Redemption.Items.RopeHook.DisplayName}"
+GonkPatreon_Pet.DisplayName: Самус
+LantardPatreon_Pet.DisplayName: Ральзеи
+LizzyPet.DisplayName: Лиззи
+Lordfunnyman_Pet.DisplayName: Лего Человек
+MegaswavePet.DisplayName: Минивейв
+UnconPet.DisplayName: Тремор
+WaasephiPet_Proj.DisplayName: Ваасефини
+HallPointer.DisplayName: Указатель
+LabPointer.DisplayName: Указатель
+MiniWarhead_Proj.DisplayName: Мини-боеголовка
+NoveltyMop_Proj.DisplayName: Новинка Швабра
+OreBomb_Proj.DisplayName: "{$Mods.Redemption.Items.OreBomb.DisplayName}"
+OrePowder_Proj.DisplayName: "{$Mods.Redemption.Items.OrePowder.DisplayName}"
+PlutoniumBomb_Proj.DisplayName: "{$Mods.Redemption.Items.PlutoniumBomb.DisplayName}"
+PlutoniumBoom.DisplayName: Плутониевый бум
+Trumpet_Proj.DisplayName: "{$Mods.Redemption.Items.Trumpet.DisplayName}"
+Violin_Proj.DisplayName: "{$Mods.Redemption.Items.Violin.DisplayName}"
+BileArrow_Proj.DisplayName: "{$Mods.Redemption.Items.BileArrow.DisplayName}"
+BileBullet_Proj.DisplayName: "{$Mods.Redemption.Items.BileBullet.DisplayName}"
+Divinity_Ball.DisplayName: Божественный заряд
+Divinity_Proj.DisplayName: "{$Mods.Redemption.Items.Divinity.DisplayName}"
+Divinity_Sun.DisplayName: Солнце
+GlobalDischarge_Proj.DisplayName: "{$Mods.Redemption.Items.GlobalDischarge.DisplayName}"
+GlobalDischarge_Sphere.DisplayName: "{$Mods.Redemption.Items.GlobalDischarge.DisplayName}"
+LightningRod_Proj.DisplayName: "{$Mods.Redemption.Items.LightningRod.DisplayName}"
+Synthesizer_Proj.DisplayName: "{$Mods.Redemption.Items.Synthesizer.DisplayName}"
+BlindJustice_Proj.DisplayName: "{$Mods.Redemption.Items.BlindJustice.DisplayName}"
+BlindJustice_Proj2.DisplayName: "{$Mods.Redemption.Items.BlindJustice.DisplayName}"
+BloodstainedPike_Proj.DisplayName: "{$Mods.Redemption.Items.BloodstainedPike.DisplayName}"
+BloodstainedPike_Proj2.DisplayName: "{$Mods.Redemption.Items.BloodstainedPike.DisplayName}"
+Chernobyl_Proj.DisplayName: "{$Mods.Redemption.Items.Chernobyl.DisplayName}"
+CrystalGlaive_Proj.DisplayName: "{$Mods.Redemption.Items.CrystalGlaive.DisplayName}"
+CyberChakram_Proj.DisplayName: "{$Mods.Redemption.Items.CyberChakram.DisplayName}"
+CyberChakram_Proj2.DisplayName: "{$Mods.Redemption.Items.CyberChakram.DisplayName}"
+ForgottenGreatsword_Proj.DisplayName: "{$Mods.Redemption.Items.ForgottenGreatsword.DisplayName}"
+GravityHammer_Proj.DisplayName: "{$Mods.Redemption.Items.GravityHammer.DisplayName}"
+HammerOfProving_Proj.DisplayName: "{$Mods.Redemption.Items.HammerOfProving.DisplayName}"
+InfectiousGlaive_Proj.DisplayName: "{$Mods.Redemption.Items.InfectiousGlaive.DisplayName}"
+Midnight_SlashProj.DisplayName: "{$Mods.Redemption.Items.Midnight.DisplayName}"
+OversizedScrewdriver_Proj.DisplayName: "{$Mods.Redemption.Items.OversizedScrewdriver.DisplayName}"
+RemoteCleaver.DisplayName: "{$Mods.Redemption.NPCs.OmegaCleaver.DisplayName}"
+SlayerFist_Proj.DisplayName: "{$Mods.Redemption.Items.SlayerFist.DisplayName}"
+Spellsong_Proj.DisplayName: "{$Mods.Redemption.Items.Spellsong.DisplayName}"
+TidalWake_Proj.DisplayName: "{$Mods.Redemption.Items.TidalWake.DisplayName}"
+TinyCleaver_Proj.DisplayName: "{$Mods.Redemption.Items.TinyCleaver.DisplayName}"
+WraithSlayer_Proj.DisplayName: "{$Mods.Redemption.Items.WraithSlayer.DisplayName}"
+BileLauncher_Proj.DisplayName: "{$Mods.Redemption.Items.BileLauncher.DisplayName}"
+CorruptedDAN_Proj.DisplayName: "{$Mods.Redemption.Items.CorruptedDAN.DisplayName}"
+DAN_Proj.DisplayName: "{$Mods.Redemption.Items.DAN.DisplayName}"
+FlakCannon_Proj.DisplayName: "{$Mods.Redemption.Items.FlakCannon.DisplayName}"
+HyperTechRevolvers_Proj.DisplayName: Гипертехнологический револьвер
+HyperTechRevolvers_Proj2.DisplayName: Гипертехнологический револьвер
+SteampunkMinigun_Proj.DisplayName: "{$Mods.Redemption.Items.SteampunkMinigun.DisplayName}"
+ToxicGrenade_Proj.DisplayName: "{$Mods.Redemption.Items.ToxicGrenade.DisplayName}"
+InfectedTentacle_Proj.DisplayName: "{$Mods.Redemption.Items.InfectedTentacle.DisplayName}"
+WireTaser_Proj.DisplayName: "{$Mods.Redemption.Items.WireTaser.DisplayName}"
+WireTaser_Proj2.DisplayName: "{$Mods.Redemption.Items.WireTaser.DisplayName}"
+WireTaser_Proj2_End.DisplayName: "{$Mods.Redemption.Items.WireTaser.DisplayName}"
+OOFingergun_Fingerflash.DisplayName: Вспышка пальца
+OOFingergun_Laser.DisplayName: Омега Лазер
+OOFingergun_Proj.DisplayName: "{$Mods.Redemption.Items.OOFingergun.DisplayName}"
+TeslaCoil_Proj.DisplayName: "{$Mods.Redemption.Items.TeslaCoil.DisplayName}"
+Hacksaw_Proj.DisplayName: "{$Mods.Redemption.Items.Hacksaw.DisplayName}"
+MythrilsBane_Proj.DisplayName: "{$Mods.Redemption.Items.MythrilsBane.DisplayName}"
+PiercingNebulaWeapon_Proj.DisplayName: "{$Mods.Redemption.Items.PiercingNebulaWeapon.DisplayName}"
+PNebula1_Friendly.DisplayName: "{$Mods.Redemption.Items.PiercingNebulaWeapon.DisplayName}"
+PNebula2_Friendly.DisplayName: "{$Mods.Redemption.Items.PiercingNebulaWeapon.DisplayName}"
+PNebula3_Friendly.DisplayName: "{$Mods.Redemption.Items.PiercingNebulaWeapon.DisplayName}"
+PZGauntlet_Proj.DisplayName: "{$Mods.Redemption.Items.PZGauntlet.DisplayName}"
+SunInThePalm_Proj.DisplayName: "{$Mods.Redemption.Items.SunInThePalm.DisplayName}"
+Ukonvasara_Axe.DisplayName: "{$Mods.Redemption.Items.Ukonvasara.DisplayName}"
+Ukonvasara_Proj2.DisplayName: "{$Mods.Redemption.Items.Ukonvasara.DisplayName}"
+Ukonvasara_Sword.DisplayName: "{$Mods.Redemption.Items.Ukonvasara.DisplayName}"
+Ukonvasara_Sword_Proj.DisplayName: "{$Mods.Redemption.Items.Ukonvasara.DisplayName}"
+XeniumLance_Proj.DisplayName: "{$Mods.Redemption.Items.XeniumLance.DisplayName}"
+BlastBattery_Crosshair.DisplayName: Перекрестие
+BlastBattery_Missile.DisplayName: Омега-ракета
+BlastBattery_MissileBlast.DisplayName: Взрыв
+Electronade_Proj.DisplayName: "{$Mods.Redemption.Items.Electronade.DisplayName}"
+Electronade_TeslaField.DisplayName: Поле Тесла
+SussyEgg_Proj.DisplayName: "{$Mods.Redemption.Items.SussyEgg.DisplayName}"
+SwarmerCannon_Proj.DisplayName: "{$Mods.Redemption.Items.SwarmerCannon.DisplayName}"
+XeniumElectrolaser_Proj.DisplayName: "{$Mods.Redemption.Items.XeniumElectrolaser.DisplayName}"
+CosmosChains_Proj.DisplayName: "{$Mods.Redemption.Items.CosmosChains.DisplayName}"
+AquaArrow_Proj.DisplayName: "{$Mods.Redemption.Items.AquaArrow.DisplayName}"
+MoonflareArrow_Proj.DisplayName: "{$Mods.Redemption.Items.MoonflareArrow.DisplayName}"
+XenomiteBulletProj.DisplayName: "{$Mods.Redemption.Items.XenomiteBullet.DisplayName}"
+BlightedRootProj.DisplayName: Проект «Заражённый корень»
+BlightedRootStabber.DisplayName: Заражённый корневой колот
+BlightedRootThorn.DisplayName: Зараженный корневой шип
+PureIronStaff_Proj.DisplayName: "{$Mods.Redemption.Items.PureIronStaff.DisplayName}"
+BladeOfTheMountain_Slash.DisplayName: "{$Mods.Redemption.Items.BladeOfTheMountain.DisplayName}"
+ChompingChains_Proj.DisplayName: "{$Mods.Redemption.Items.ChompingChains.DisplayName}"
+ChompingChains_Proj_Skull.DisplayName: "{$Mods.Redemption.Items.ChompingChains.DisplayName}"
+DragonCleaver_Proj.DisplayName: "{$Mods.Redemption.Items.DragonCleaver.DisplayName}"
+EaglecrestJavelin_Proj.DisplayName: "{$Mods.Redemption.Items.EaglecrestJavelin.DisplayName}"
+EaglecrestJavelin_Thunder.DisplayName: Молния
+FlintAndSteelSpark.DisplayName: Искра
+ForestNymphsSickle_Proj.DisplayName: "{$Mods.Redemption.Items.ForestNymphsSickle.DisplayName}"
+ForgottenSword_Proj.DisplayName: "{$Mods.Redemption.Items.ForgottenSword.DisplayName}"
+Halbirdhouse_Proj.DisplayName: "{$Mods.Redemption.Items.Halbirdhouse.DisplayName}"
+KeepersClaw_Slash.DisplayName: "{$Mods.Redemption.Items.KeepersClaw.DisplayName}"
+NoblesHalberd_Proj.DisplayName: "{$Mods.Redemption.Items.NoblesHalberd.DisplayName}"
+NoblesHalberd_SlashProj.DisplayName: "{$Mods.Redemption.Items.NoblesHalberd.DisplayName}"
+PureIronSword_Proj.DisplayName: "{$Mods.Redemption.Items.PureIronSword.DisplayName}"
+SilverRapier_Proj.DisplayName: "{$Mods.Redemption.Items.SilverRapier.DisplayName}"
+SkullDiggerFlail_Proj.DisplayName: "{$Mods.Redemption.Items.SkullDiggerFlail.DisplayName}"
+SwordSlicer_Slash.DisplayName: "{$Mods.Redemption.Items.SwordSlicer.DisplayName}"
+XenoXyston_Proj.DisplayName: "{$Mods.Redemption.Items.XenoXyston.DisplayName}"
+Zweihander_SlashProj.DisplayName: "{$Mods.Redemption.Items.Zweihander.DisplayName}"
+ChickenEgg_Proj.DisplayName: "{$Mods.Redemption.Items.ChickenEgg.DisplayName}"
+EaglecrestSling_Throw.DisplayName: "{$Mods.Redemption.Items.EaglecrestSling.DisplayName}"
+EggBomb_Proj.DisplayName: "{$Mods.Redemption.Items.EggBomb.DisplayName}"
+GoldChickenEgg_Proj.DisplayName: "{$Mods.Redemption.Items.GoldChickenEgg.DisplayName}"
+HallowedHandGrenade_Proj.DisplayName: "{$Mods.Redemption.Items.HallowedHandGrenade.DisplayName}"
+LongEgg_Proj.DisplayName: "{$Mods.Redemption.Items.LongEgg.DisplayName}"
+BlazingBalisong_Slash.DisplayName: "{$Mods.Redemption.Items.BlazingBalisong.DisplayName}"
+BloodLetter_Proj.DisplayName: "{$Mods.Redemption.Items.BloodLetter.DisplayName}"
+BloodLetter_Slash.DisplayName: "{$Mods.Redemption.Items.BloodLetter.DisplayName}"
+BuddingBoline_Slash.DisplayName: "{$Mods.Redemption.Items.BuddingBoline.DisplayName}"
+GraveSteelSecespita_Slash.DisplayName: "{$Mods.Redemption.Items.GraveSteelSecespita.DisplayName}"
+Incisor_Slash.DisplayName: "{$Mods.Redemption.Items.Incisor.DisplayName}"
+KeepersKnife_Slash.DisplayName: "{$Mods.Redemption.Items.KeepersKnife.DisplayName}"
+ObsidianTecpatl_Slash.DisplayName: "{$Mods.Redemption.Items.ObsidianTecpatl.DisplayName}"
+SoulSkewer_Slash.DisplayName: "{$Mods.Redemption.Items.SoulSkewer.DisplayName}"
+WornDagger_Slash.DisplayName: "{$Mods.Redemption.Items.WornDagger.DisplayName}"
+HolyBible_Proj.DisplayName: "{$Mods.Redemption.Items.HolyBible.DisplayName}"
+RootTendril_Proj.DisplayName: "{$Mods.Redemption.Items.RootTendril.DisplayName}"
+AkkaBubble.DisplayName: Пузырь
+AkkaHealingSpirit.DisplayName: Исцеляющий дух
+AkkaIsland.DisplayName: Плавающий остров
+AkkaIslandHitbox.DisplayName: "{$Mods.Redemption.Projectiles.AkkaIsland.DisplayName}"
+AkkaIslandSummoner.DisplayName: Призыватель острова
+AkkaIslandWarning.DisplayName: Предупреждение
+AkkaPoisonBubble.DisplayName: Ядовитый пузырь
+AkkaTremor.DisplayName: Земной тремор
+DualcastBall.DisplayName: Статическая двойная рассылка
+EarthBarrier.DisplayName: Плавающий остров
+Jyrina.DisplayName: Юрина
+Moonbeam.DisplayName: Лунный луч
+StormSummonerPro.DisplayName: Молния Укко
+StormSummonerPro2.DisplayName: Молния Укко
+UkkoBlizzard.DisplayName: Ледяной шип
+UkkoCloud_Thunder.DisplayName: Молния
+UkkoDancingLights.DisplayName: Танцующий свет
+UkkoElectricBlast.DisplayName: Электрический взрыв
+UkkoElectricBlast2.DisplayName: Электрический взрыв
+UkkoGust.DisplayName: Порыв
+UkkoHail.DisplayName: Приветствую тебя
+UkkoLightning.DisplayName: Молниеносная дуга
+UkkoRain.DisplayName: Дождь
+UkkoRainCloud.DisplayName: Дождевое облако
+UkkoRainHealing.DisplayName: Целебный дождь
+UkkoRainPoison.DisplayName: Ядовитый дождь
+UkkoStrike.DisplayName: Молния Укко
+UkkoStrikeZap.DisplayName: Молния Укко
+UkkoThunderwave.DisplayName: Громовая волна Укко
+CleaverHitbox.DisplayName: "{$Mods.Redemption.NPCs.OmegaCleaver.DisplayName}"
+OmegaBlast.DisplayName: Омега Взрыв
+OmegaCleaver_GirusTalk.DisplayName: Зловещий голос
+PhantomCleaver.DisplayName: Призрачный Кливер
+PhantomCleaver_F.DisplayName: "{$Mods.Redemption.Projectiles.PhantomCleaver.DisplayName}"
+PhantomCleaver2.DisplayName: "{$Mods.Redemption.Projectiles.PhantomCleaver.DisplayName}"
+PhantomCleaver2_Spawner.DisplayName: "{$Mods.Redemption.Projectiles.PhantomCleaver.DisplayName}"
+RedPrism.DisplayName: "{$Mods.Redemption.Projectiles.PhantomCleaver.DisplayName}"
+RedPrism_F.DisplayName: "{$Mods.Redemption.Projectiles.PhantomCleaver.DisplayName}"
+WielderOrb.DisplayName: Сфера щита
+Bible_Ray.DisplayName: Опаляющий луч
+Bible_Seed.DisplayName: Семя добродетели
+Bible_SeedSpear.DisplayName: Святое Копье
+Bible_SpearSpawner.DisplayName: Семя добродетели
+Erhan_Bible.DisplayName: Святая Библия
+Erhan_HolyShield.DisplayName: Святой Щит
+Erhan_Lightmass.DisplayName: Легкая масса
+HolyBeam.DisplayName: Святой луч
+HolyHandGrenadeOfAnglon.DisplayName: Священная ручная граната Англона
+HolyPhalanx_Proj.DisplayName: Святая Фаланга
+HolyPhalanx_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.HolyPhalanx_Proj.DisplayName}"
+HolyPhalanx.DisplayName: Святая Фаланга
+HolySpear_Proj.DisplayName: Святое Копье
+HolySpear_Tele.DisplayName: Телеграф
+RayOfGuidance.DisplayName: Луч руководства
+ScorchingRay.DisplayName: Опаляющий луч
+Chickadier_Bomb.DisplayName: Мини-яичная бомба
+EggCracker_Proj.DisplayName: Яичный крекер
+FowlEmperor_Crown_Proj.DisplayName: Птичья Корона
+FowlFeather_Proj.DisplayName: Птичье перо
+Rooster_EggBomb.DisplayName: Яичная бомба
+CrossBomb_Beam.DisplayName: Омега Луч
+Gigabeam.DisplayName: Гигалуч
+Gigapora_BoltTele.DisplayName: Энергетический болт
+Gigapora_CrossBomb.DisplayName: Крестовая бомба
+Gigapora_Fireball.DisplayName: Огненный шар
+Gigapora_Flame.DisplayName: Пламя
+Gigapora_FlameTele.DisplayName: "{$Mods.Redemption.Projectiles.Gigapora_Flame.DisplayName}"
+Gigapora_GirusTalk.DisplayName: Зловещий голос
+Gigapora_Rubble.DisplayName: Щебень
+ShieldCore_Bolt.DisplayName: Энергетический болт
+ShieldCore_DualcastBall.DisplayName: Двойная передача
+ShieldCore_Zap.DisplayName: Двойная передача
+KeeperBloodWave.DisplayName: Кровавая волна
+KeeperDreadCoil.DisplayName: Зловещая катушка
+KeeperSoul.DisplayName: "{$Mods.Redemption.NPCs.Keeper.DisplayName}"
+KeeperSoulCharge.DisplayName: Душевный заряд
+ShadowBolt.DisplayName: Теневая стрела
+VeilFX.DisplayName: Вуаль
+FlashGrenadeBlast.DisplayName: Вспышка
+KS3_BeamCell.DisplayName: Лучевая ячейка
+KS3_Call.DisplayName: Трансмиссия
+KS3_EnergyBolt.DisplayName: Энергетический болт
+KS3_Exit.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
+KS3_Fist.DisplayName: Кулачная ракета
+KS3_FlashGrenade.DisplayName: Оглушающая граната
+KS3_HeadHologram.DisplayName: Голограмма
+KS3_JojoFist.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
+KS3_MagnetBeam.DisplayName: Магнитный луч
+KS3_MagnetPulse.DisplayName: Всплеск
+KS3_MissileBlast.DisplayName: Взрыв
+KS3_Reflect.DisplayName: Отражатель Щит
+KS3_Shield.DisplayName: Пузырьковый щит
+KS3_Shield2.DisplayName: Пузырьковый щит
+KS3_SoSCrosshair.DisplayName: Перекрестие
+KS3_SoSMissile.DisplayName: SoS Ракета
+KS3_Surge.DisplayName: Основной всплеск
+KS3_Surge2.DisplayName: Основной всплеск
+KS3_TeleLine1.DisplayName: Телеграф
+KS3_TeleLine2.DisplayName: Телеграф
+KS3_Wave.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
+ReboundShot.DisplayName: Рикошетный выстрел
+Scan_Proj.DisplayName: Сканировать
+SlayerMissile.DisplayName: Дрон-ракета
+CosmicEye.DisplayName: Космический Глаз
+CosmicEye_Beam.DisplayName: Космический луч
+CrystalStar_Proj.DisplayName: Хрустальная звезда
+CrystalStar_Tele.DisplayName: Телеграф
+CrystalStarShard_Proj.DisplayName: Осколок Кристальной Звезды
+CurvingStar.DisplayName: Падающая звезда
+CurvingStar_Tele.DisplayName: "{$Mods.Redemption.Projectiles.CurvingStar.DisplayName}"
+CurvingStar_Tele2.DisplayName: "{$Mods.Redemption.Projectiles.CurvingStar.DisplayName}"
+CurvingStar_Tele3.DisplayName: "{$Mods.Redemption.Projectiles.CurvingStar.DisplayName}"
+CurvingStar_Tele4.DisplayName: "{$Mods.Redemption.Projectiles.CurvingStar.DisplayName}"
+CurvingStar2.DisplayName: "{$Mods.Redemption.Projectiles.CurvingStar.DisplayName}"
+Dash_Tele.DisplayName: Даш_ Теле
+GiantStar_Proj.DisplayName: Гигантская звезда
+Neb_Start_Visual.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+Neb_Start_Visual2.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+Neb_Start_Visual3.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+NebRing.DisplayName: Космическое кольцо
+NebTeleLine1.DisplayName: Телеграф
+NebTeleLine2.DisplayName: Телеграф
+CosmicEye_Beam2.DisplayName: Космический луч
+CosmicEye2.DisplayName: Космический Глаз
+CosmicEye3.DisplayName: Космический Глаз
+Dash_Tele2.DisplayName: Дэш Телеграф
+NebDefeat.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+NebFalling.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+StarBolt.DisplayName: Звездный болт
+StarFall_Proj2.DisplayName: Звездопад
+Starfall_Tele2.DisplayName: Телеграф
+PNebula1.DisplayName: Пронзающая туманность
+PNebula1_Tele.DisplayName: Телеграф
+PNebula2.DisplayName: Пронзающая туманность
+PNebula3.DisplayName: Пронзающая туманность
+Shout1.DisplayName: ""
+Shout10.DisplayName: ""
+Shout11.DisplayName: ""
+Shout2.DisplayName: ""
+Shout3.DisplayName: ""
+Shout4.DisplayName: ""
+Shout5.DisplayName: ""
+Shout6.DisplayName: ""
+Shout7.DisplayName: ""
+Shout8.DisplayName: ""
+Shout9.DisplayName: ""
+StarFall_Proj.DisplayName: Звездопад
+Starfall_Tele.DisplayName: Телеграф
+StationaryStar.DisplayName: Звездный самолет
+Transition.DisplayName: Переход
+OmegaMegaBeam.DisplayName: Уничтожающий луч
+OmegaPlasmaBall.DisplayName: Плазменная сфера Омега
+OO_BarrageMissile.DisplayName: Заградительная ракета
+OO_Crosshair.DisplayName: Перекрестие
+OO_Fingerflash.DisplayName: Вспышка пальца
+OO_GirusTalk.DisplayName: Зловещий голос
+OO_Laser.DisplayName: Омега Лазер
+OO_MissileBlast.DisplayName: Взрыв
+OO_NormalBeam.DisplayName: Омега Луч
+OO_StunBeam.DisplayName: Оглушающий луч
+CausticTear.DisplayName: Едкая слеза
+CausticTearBall.DisplayName: Едкая слеза
+EyeRadius_Tele.DisplayName: Телеграф
+EyeRadius_Tele2.DisplayName: Телеграф
+InfectiousBeat.DisplayName: Заразительный бит
+InfectiousBeat_Tele.DisplayName: Заразительный бит
+PoisonBeat.DisplayName: Ядовитый бит
+PoisonBeat_Tele.DisplayName: Ядовитый бит
+PZ_Blast.DisplayName: Ксениум Взрыв
+PZ_Kari_Laser.DisplayName: Ксениевый лазер
+PZ_Laser.DisplayName: Ксениевый лазер
+PZ_Miniblast.DisplayName: Ксениум Взрыв
+PZ_Tele.DisplayName: Телеграф
+TearOfInfection.DisplayName: Слеза инфекции
+TearOfInfectionBall.DisplayName: Слеза инфекции
+TearOfPain.DisplayName: Слеза боли
+TearOfPainBall.DisplayName: Слеза боли
+AdamPortal.DisplayName: Портал в другой мир (ни в коем случае...)
+InfectionDust.DisplayName: Инфекция
+SeedLaser.DisplayName: Ксеномитовый луч
+SoI_ShardShot.DisplayName: Осколочный выстрел
+SoI_SplitShard.DisplayName: Расщепляющийся осколок
+SoI_ToxicSludge.DisplayName: Токсичный ил
+SoI_XenomiteShot.DisplayName: Ксеномитовый выстрел
+StrangePortal.DisplayName: Странный портал
+StrangePortal2.DisplayName: "{$Mods.Redemption.Projectiles.StrangePortal.DisplayName}"
+CursedThornVile.DisplayName: Проклятые шипы
+LeechingThornSeed.DisplayName: Высасывающий жизнь шип
+ManaBarrier.DisplayName: Барьер маны
+ThornSeed.DisplayName: Семена шипа
+ThornTrap.DisplayName: Шиповая ловушка
+CoastScarabFall.DisplayName: "{$Mods.Redemption.NPCs.CoastScarab.DisplayName}"
+GrandLarvaFall.DisplayName: "{$Mods.Redemption.NPCs.GrandLarva.DisplayName}"
+TreeBugFall.DisplayName: "{$Mods.Redemption.NPCs.TreeBug.DisplayName}"
+Cockatrice_Ray.DisplayName: Окаменелый взгляд
+Cockatrice_Ray_Tele.DisplayName: Телеграф
+HeadlessChicken_Fire.DisplayName: Призрачный огонь
+KS3Sitting_Hologram.DisplayName: Голограмма
+SkullDiggerFriendly_FlailBlade.DisplayName: "{$Mods.Redemption.NPCs.SkullDigger.DisplayName}"
+AncientGladestonePillar_SS.DisplayName: "{$Mods.Redemption.Projectiles.AncientGladestonePillar.DisplayName}"
+LivingBloomRoot_SS.DisplayName: "{$Mods.Redemption.Projectiles.LivingBloomRoot.DisplayName}"
+MossyGoliath_SS_Screech.DisplayName: Рев
+MossyGoliath_SS_ToxicBreath.DisplayName: Токсичное дыхание
+SkeletonNoble_SS_HalberdProj.DisplayName: "{$Mods.Redemption.Items.NoblesHalberd.DisplayName}"
+SkeletonWanderer_SS_SpearProj.DisplayName: "{$Mods.Redemption.Projectiles.SkeletonWanderer_SpearProj.DisplayName}"
+SkullDigger_SS_FlailBlade.DisplayName: "{$Mods.Redemption.NPCs.SkullDigger.DisplayName}"
+SpiritwalkerIconFade.DisplayName: Дух Уокер
+WraithSlayer_Slash.DisplayName: Слэш
+PrototypeSilver_Hook.DisplayName: "{$Mods.Redemption.NPCs.PrototypeSilver.DisplayName}"
+PrototypeSilver_Shield.DisplayName: Пузырьковый щит
+SpacePaladin_GroundShock.DisplayName: Ударная волна
+GreenGas_Proj.DisplayName: Радиоактивный газ
+GreenGas_Tele.DisplayName: Телеграф
+GreenGloop_Proj.DisplayName: Глуп
+GreenGloop_Tele.DisplayName: Телеграф
+IB_GirusTalk.DisplayName: Зловещий голос
+Blisterface_Bubble.DisplayName: Токсичный пузырь
+BucketSplash.DisplayName: Вода
+JanitorBucket_Proj.DisplayName: Ведро
+JanitorMop_Proj.DisplayName: Швабра
+BigElectronade.DisplayName: Большая Электронада
+BigElectronade_TeslaField.DisplayName: Поле Тесла
+MACE_FireBlast.DisplayName: Огненный взрыв
+MACE_FlakBullet.DisplayName: Зенитная пуля
+MACE_Gemshot.DisplayName: Ксено Взрыв
+MACE_GroundShock.DisplayName: Электрическое извержение
+MACE_Laser.DisplayName: Ксениевый лазер
+MACE_Miniblast.DisplayName: Пылающий взрыв
+MACE_Orb.DisplayName: Ксениевая сфера
+MACE_OrbLaser.DisplayName: Ксениум Зап
+MACE_OrbLaser_Tele.DisplayName: Предупреждение
+MACE_Scrap.DisplayName: Лом
+TeslaBeam.DisplayName: Тесла Луч
+TeslaZapBeam.DisplayName: Тесла Зап Луч
+Volt_OrbProj.DisplayName: Электрический шар
+GolemEyeRay.DisplayName: Глазной луч
+RockPileSummon.DisplayName: Рок-куча
+RockSlash_Proj.DisplayName: Рок Слэш
+SkullDigger_FlailBlade.DisplayName: "{$Mods.Redemption.NPCs.SkullDigger.DisplayName}"
+SkullDigger_FlailBlade_Proj.DisplayName: "{$Mods.Redemption.Items.SkullDiggerFlail.DisplayName}"
+SkullDigger_FlailBlade_ProjF.DisplayName: "{$Mods.Redemption.Items.SkullDiggerFlail.DisplayName}"
+SkeletonNoble_HalberdProj.DisplayName: "{$Mods.Redemption.Items.NoblesHalberd.DisplayName}"
+SkeletonWanderer_SpearProj.DisplayName: Ржавое копье
+AncientGladestonePillar.DisplayName: Древний столб из полянки
+Android_Proj.DisplayName: Кулачная ракета
+Blood_Proj.DisplayName: Скопления крови
+CorpseWalkerBolt.DisplayName: Искупительная Искра
+DevilsTongueCloud.DisplayName: Пыльцевое облако
+LivingBloomRoot.DisplayName: Живой корень
+MutatedLivingBloomRoot.DisplayName: Мутировавший живой корень
+OozeBall_Proj.DisplayName: Слизняк
+PrototypeSilver_Beam.DisplayName: Глазной луч
+Bacteria_Proj.DisplayName: Бактерии
+CalciteWand_Proj.DisplayName: Кальцитовые сталагмиты
+CantripEmber.DisplayName: Эмбер Болт
+CantripEmberS.DisplayName: "{$Mods.Redemption.Projectiles.CantripEmber.DisplayName}"
+Constellations_Star.DisplayName: Созвездия
+ContagionShard_Proj.DisplayName: Ксеномитовый осколок
+DigestiveAcid_Mist.DisplayName: Кислотный туман
+DigestiveVat_Proj.DisplayName: Пищеварительная кислота
+Divinity_Crosshair.DisplayName: Перекрестие
+DragonSkull_Proj.DisplayName: Череп Дракона
+DragonSkullFlames_Proj.DisplayName: Пламя
+Dusksong_Proj.DisplayName: Темная душа
+Dusksong_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.Dusksong_Proj.DisplayName}"
+EaglecrestBoulder_Proj.DisplayName: Валун Орлиный Гребень
+Earthbind_Effect.DisplayName: Привязка Земли
+Earthbind_Proj.DisplayName: "{$Mods.Redemption.Projectiles.Earthbind_Effect.DisplayName}"
+GiantDandelionSeed.DisplayName: Гигантское семя одуванчика
+GiantMask.DisplayName: Гигантская маска
+GigapeiliBolt.DisplayName: Энергетический болт
+GigapeiliDrone.DisplayName: Гигапейли Дрон
+Hardlight_ManaDrone.DisplayName: Мана-дрон Mk.I
+HeatRay.DisplayName: Тепловой луч
+IceBolt.DisplayName: Ледяной болт
+Icefall_Mist.DisplayName: Ледяной туман
+Icefall_Proj.DisplayName: "{$Mods.Redemption.Items.Icefall.DisplayName}"
+LightOrb_Proj.DisplayName: Световой шар
+LightOrbRay_Proj.DisplayName: Световой луч
+MagnifyingGlassRay.DisplayName: Опаляющий луч
+Nanite_Proj.DisplayName: Нанит
+NaturePixie_Magic.DisplayName: Природа Пикси
+NoitaBombBlast.DisplayName: Взрыв
+Petridish_Proj.DisplayName: Петридиш
+PlutoniumNuke_Proj.DisplayName: Плутониевая ядерная бомба
+PoemTornado_Proj.DisplayName: Торнадо
+Pommisauva_Bomb.DisplayName: Поммисаува Бомба
+Rockslide_Proj.DisplayName: "{$Mods.Redemption.Items.Rockslide.DisplayName}"
+RockslidePebble_Proj.DisplayName: Галька
+SoulScepterCharge.DisplayName: Душевный заряд
+SoulScepterChargeS.DisplayName: "{$Mods.Redemption.Projectiles.SoulScepterCharge.DisplayName}"
+Sunshard.DisplayName: Искупительная Искра
+SunshardRay.DisplayName: Солнечный Осколок Рэй
+SynthNote_Proj.DisplayName: Синтетическая нота
+WaterOrb.DisplayName: Водяной шар
+WaterOrbS.DisplayName: "{$Mods.Redemption.Projectiles.WaterOrb.DisplayName}"
+XeniumBoom_Proj.DisplayName: Взрыв
+XeniumBubble_Proj.DisplayName: Ксениум Пузырь
+XeniumStaff_Proj.DisplayName: Ксениум Рэй
+XenomiteScepter_Proj.DisplayName: Спиральный болт
+ArcticWind_Proj.DisplayName: Арктический ветер
+BlindJustice_Aura.DisplayName: Святая Аура
+FireSlash_Proj.DisplayName: Тепловая волна
+Firestorm_Proj.DisplayName: Огненный шторм Офоса
+ForestSickle_Proj.DisplayName: Природный удар
+GravityHammer_GroundShock.DisplayName: Электрическое извержение
+Hacksaw_Heat_Proj.DisplayName: Тепловая волна
+KeepersClaw_BloodWave.DisplayName: Кровавая волна
+KS3_FistF.DisplayName: Кулачная ракета
+Lightmass.DisplayName: Легкая масса
+MiniSpaceship.DisplayName: Микрошип Мк.I
+MythrilsBaneSlash_Proj.DisplayName: Срез ветра
+NebulaSpark.DisplayName: Туманность Искра
+NebulaStar.DisplayName: Туманность Звезда
+PZGauntlet_Proj2.DisplayName: Заразительный кулак
+Spellsong_Beam.DisplayName: Чародейский луч
+SpellsongMirage_Proj.DisplayName: Мираж Песни Заклинаний
+SpellsongSlash_Proj.DisplayName: Чародейская волна
+StingerFriendlyMelee.DisplayName: Стингер
+SunInThePalm_EnergyBall.DisplayName: Солнечный взрыв
+UkonSpark_Proj.DisplayName: Юкон Спарк
+Ukonvasara_Fragments.DisplayName: Фрагменты Уконвасары
+UkonvasaraSword_Wave.DisplayName: Укон Слэш
+XeniumLanceSpark_Proj.DisplayName: Ксениум Искра
+AcornBomb_Proj.DisplayName: Желудевая бомба
+AcornBomb_Shard.DisplayName: Осколок желудя
+AndroidMinion_Fist.DisplayName: Кулачная ракета
+AndroidMinion_Proj.DisplayName: Андроид Миньон
+ChainsCosmicEye.DisplayName: Космический Глаз
+ChainsCosmicEye_Beam.DisplayName: Космический луч
+CorpseWalkerSkull.DisplayName: Череп трупохода
+CorpseWalkerSkull_Proj.DisplayName: Искупительная Искра
+Cystling.DisplayName: Цистлинг
+Forret.DisplayName: Форре
+GirusDischarge.DisplayName: Разряд
+GolemGuardian.DisplayName: Голем-защитник
+GraniteGuardian.DisplayName: Гранитный страж
+Hardlight_Magnet.DisplayName: Энергетический магнитный дрон Mk.I
+Hardlight_MagnetBeam.DisplayName: Магнитный луч
+Hardlight_MagnetPulse.DisplayName: Всплеск
+Hardlight_MissileDrone.DisplayName: Ракетный дрон Mk.I
+Hardlight_SlayerMissile.DisplayName: Дрон-ракета
+HiveCyst_Proj.DisplayName: Улей Киста
+HoloMinion.DisplayName: Голограмма
+HoloProjector.DisplayName: Голограммный проектор
+HolyBible_Ray.DisplayName: Святой Луч
+LogStaff_Proj.DisplayName: Журнал
+MagmaCube.DisplayName: Магмовый куб
+MicroshieldCore_Bolt.DisplayName: Энергетический болт
+MicroshieldCore_Proj.DisplayName: Ядро микрощита
+MicroshieldDrone.DisplayName: Микрощитовый дрон
+MoonflareGuardian.DisplayName: Страж лунного сияния
+MoonflareGuardian_Proj.DisplayName: Лунная стрела
+NaturePixie.DisplayName: Природа Пикси
+NaturePixie_Yell.DisplayName: Кричать
+NestWand_Proj.DisplayName: Куриное гнездо
+RowanTreeSummon.DisplayName: Рябина
+TeslaGenerator_Lightning.DisplayName: Молниеносная дуга
+TeslaGenerator_Proj.DisplayName: Генератор поля Тесла
+XeniumTurret.DisplayName: Ксениумная автотурель
+badtimekid.DisplayName: САНС?!
+BleachedSolution_Proj.DisplayName: Отбеленный спрей
+CelestialStar.DisplayName: Звезда
+ElementalCrystal.DisplayName: Стихийный кристалл
+GasCanister.DisplayName: Ядовитая граната
+GasCanister_Gas.DisplayName: Ядовитый газ
+InfectionShockwave_Proj.DisplayName: Пульс инфекции
+NukeShockwave.DisplayName: Ударная волна
+ProjDeath.DisplayName: Смерть
+SandDust_Proj.DisplayName: Пылевое облако
+ShockwaveBoom.DisplayName: Ударная волна
+ShockwaveBoom2.DisplayName: "{$Mods.Redemption.Projectiles.ShockwaveBoom.DisplayName}"
+ShockwaveBoom3.DisplayName: "{$Mods.Redemption.Projectiles.ShockwaveBoom.DisplayName}"
+SoulShockwave_Proj.DisplayName: Чародейский пульс
+StingerFriendly.DisplayName: Стингер
+ToxicGas_Proj.DisplayName: Токсичный газ
+XenomiteGas_Proj.DisplayName: Желчный газ
+AngelErhan_Proj.DisplayName: Анхель Эрхан
+BabyRockpile.DisplayName: Детская каменная куча
+BouquetOfThorns_Proj.DisplayName: Букет Шипов
+CleaverPet.DisplayName: Омини Кливер
+CuddlyTeratoma_Proj.DisplayName: Приятная Тератома
+DevilImp_Proj.DisplayName: Дьявол Имп
+DummyPet_Proj.DisplayName: Манекен-питомец
+HalPet.DisplayName: Хальм
+HalPetSPEEN.DisplayName: СПИН
+KS3Pet_Proj.DisplayName: Проектор Убийцы
+MiniGigapora.DisplayName: Мини Гигапора
+MiniGigapora_Body.DisplayName: "{$Mods.Redemption.Projectiles.MiniGigapora.DisplayName}"
+MiniGigapora_Core.DisplayName: "{$Mods.Redemption.Projectiles.MiniGigapora.DisplayName}"
+MiniGigapora_Tail.DisplayName: "{$Mods.Redemption.Projectiles.MiniGigapora.DisplayName}"
+NebPet_Proj.DisplayName: Чиби Небби
+Occie.DisplayName: Окси
+PetChicken.DisplayName: Домашняя курица
+TiedPet.DisplayName: Связанный
+ToasterPet_Proj.DisplayName: Бытовой обогреватель
+Xenoemia_Proj.DisplayName: Ксеномитовый кристалл
+XenomiteElementalPet.DisplayName: Питомец-ксеномит-элементаль
+BileLauncher_Gloop.DisplayName: Радиоактивная желчь
+CorruptedDoubleRifle_Beam.DisplayName: Омега Луч
+DAN_Bullet.DisplayName: ДЭН Пуля
+DAN_Laser.DisplayName: ДАН Лазер
+DAN_Rocket.DisplayName: ДАН Ракета
+DarkSteelArrow.DisplayName: Стрела из темной стали
+DarkSteelArrow_Tendril.DisplayName: Темный усик
+DrillRevolver_Bullet.DisplayName: Сверло
+EaglecrestSling_Proj.DisplayName: "{$Mods.Redemption.Items.EaglecrestSling.DisplayName}"
+FanOShivs_Proj.DisplayName: Шив
+FanOShivsPoison_Proj.DisplayName: Отравленный заточка
+FlakGrenade.DisplayName: Зенитная граната
+FlakGrenade_Bouncy.DisplayName: Прыгающая зенитная граната
+FlakGrenade_Frag.DisplayName: Фрагмент зенитной артиллерии
+FlakGrenade_Sticky.DisplayName: Липкая зенитная граната
+FrigidBolt.DisplayName: Холодный болт
+GhastlyRecurve_Proj.DisplayName: Ужасный дух
+Hardlight_MissileBlast.DisplayName: Взрыв
+Hardlight_SoSCrosshair.DisplayName: Перекрестие
+Hardlight_SoSMissile.DisplayName: SoS Ракета
+LunarShot_Proj.DisplayName: Лунная стрела
+MiniSpaceship_Laser.DisplayName: Мини Лазер
+MoonflareBatIllusion.DisplayName: Лунная летучая мышь
+PlasmaRound.DisplayName: Плазменный раунд
+PlasmaRound_Blast.DisplayName: Взрыв
+PlutoniumBeam.DisplayName: Плутоний пучок
+SilverwoodArrow.DisplayName: Сильвервудская стрела
+SpiritArrow_Proj.DisplayName: Духовная стрела
+SpiritArrow_Shard.DisplayName: Осколок духа
+SwarmGrowth_Proj.DisplayName: Стайный рост
+ThornArrow.DisplayName: Нагруженная семенами стрела
+ThornArrowSeed.DisplayName: Семена шипа
+ThornTrapSmall_Proj.DisplayName: Шиповая ловушка
+UkonArrowStrike.DisplayName: Молния Укко
+UkonvasaraArrow.DisplayName: Уконвасара Стрела
+Uranium_Proj.DisplayName: Урановый стержень
+UraniumRaygun_Proj.DisplayName: Урановое кольцо
+XeniumElectrolaser_Beam.DisplayName: Ксениевый лазер
+XeniumElectrolaser_Beam2.DisplayName: "{$Mods.Redemption.Projectiles.XeniumElectrolaser_Beam.DisplayName}"
+BolineFlower.DisplayName: Болинский цветок
+CursedThornVileF.DisplayName: Проклятые шипы
+HellfireCharge_Proj.DisplayName: Атака Адского Пламени
+CirclePulse_Visual.DisplayName: Пульс
+Explosion_Visual.DisplayName: Взрыв
+Ring_Visual.DisplayName: Кольцо
+BigMaceTurret_NPC.DisplayName: Лабораторная башня MACE
+SoulCandles_Proj.DisplayName: Очищающие свечи
+AncientGoldCoinPileBall.DisplayName: Антикварный Дорул
+IrradiatedSandBall.DisplayName: Облученный песчаный шарик
+ShadestoneRubbleBall.DisplayName: Щебень Теневого Камня
+Gigapora_CrossBombTele.DisplayName: Телеграф
+KS3_DroneKillCheck.DisplayName: ""
+BlackHoleSpell.DisplayName: Черная дыра
+BouncingBurstSpell.DisplayName: Прыгающий взрыв
+BubbleSparkSpell.DisplayName: Пузырьковая Искра
+ConcentratedLightSpell.DisplayName: Концентрированный свет
+DiscAfterimage.DisplayName: Остаточное изображение диска
+DiscSpell.DisplayName: Диск
+EnergySphereSpell.DisplayName: Энергетическая сфера
+GigaDiscSpell.DisplayName: Гига Диск
+GlowingLanceSpell.DisplayName: Светящееся копье
+LuminousDrillSpell.DisplayName: Светящаяся дрель
+MagicArrowSpell.DisplayName: Волшебная стрела
+OmegaDiscSpell.DisplayName: Омега Диск
+SpitterBoltSpell.DisplayName: Спиттер-болт
+TntSpell.DisplayName: ТНТ
+Calavia_SS_BladeOfTheMountain.DisplayName: "{$Mods.Redemption.Items.BladeOfTheMountain.DisplayName}"
+Calavia_SS_BladeOfTheMountain2.DisplayName: "{$Mods.Redemption.Items.BladeOfTheMountain.DisplayName}"
+Calavia_SS_BladeStab.DisplayName: "{$Mods.Redemption.Items.BladeOfTheMountain.DisplayName}"
+Calavia_ArcticWind.DisplayName: Арктический ветер
+Calavia_BladeOfTheMountain.DisplayName: "{$Mods.Redemption.Items.BladeOfTheMountain.DisplayName}"
+Calavia_BladeOfTheMountain2.DisplayName: "{$Mods.Redemption.Items.BladeOfTheMountain.DisplayName}"
+Calavia_BladeStab.DisplayName: "{$Mods.Redemption.Items.BladeOfTheMountain.DisplayName}"
+Calavia_Icefall.DisplayName: "{$Mods.Redemption.Items.Icefall.DisplayName}"
+Calavia_IcefallArena.DisplayName: "{$Mods.Redemption.Items.Icefall.DisplayName}"
+Calavia_IcefallMist.DisplayName: Ледяной туман
+Basan_Firebreath.DisplayName: Огненное дыхание
+Basan_HeatWave.DisplayName: Тепловая волна
+Chick_Proj.DisplayName: Цыпленок
+ChickendEgg_Proj.DisplayName: Куриное яйцо
+DawnHerald_Rooster.DisplayName: Петух-бустер
+BasanPet_Proj.DisplayName: Бэби Басан
+CockatricePet_Proj.DisplayName: Детский кокатрис
+EggPet_Proj.DisplayName: Яйцо
+SoI_ShardShot_Friendly.DisplayName: Осколочный выстрел
+EnergySphereSpell_Blast.DisplayName: Энергетическая сфера
+ZapField_Proj.DisplayName: Электрическое поле
+BlindingLight.DisplayName: Ослепляющий свет
+DreamsongLight_Visual2.DisplayName: "{$Mods.Redemption.Projectiles.DreamsongLight_Visual.DisplayName}"
+DreamsongLight_Visual.DisplayName: Селестина Лайт
+ManiacsLantern_Proj.DisplayName: Фонарь маньяка
+SoulScroll_Proj.DisplayName: Свиток души
+StatuetteOfFaith_Proj.DisplayName: Статуэтка Веры
+CageFlail_Ball.DisplayName: Клеточная дробилка
+DaggerOfOathkeeper_Proj.DisplayName: "{$Mods.Redemption.Items.DaggerOfOathkeeper.DisplayName}"
+DaggerOfOathkeeper_Proj2.DisplayName: "{$Mods.Redemption.Items.DaggerOfOathkeeper.DisplayName}"
+DaggerStab_Proj.DisplayName: "{$Mods.Redemption.Items.DaggerOfOathkeeper.DisplayName}"
+DarkStar_Proj.DisplayName: "{$Mods.Redemption.Items.DarkStar.DisplayName}"
+LightOfTheAbyss_Proj.DisplayName: "{$Mods.Redemption.Items.LightOfTheAbyss.DisplayName}"
+VesselDagger_Proj.DisplayName: "{$Mods.Redemption.Items.VesselDagger.DisplayName}"
+SlumberEel_Proj.DisplayName: "{$Mods.Redemption.Items.SlumberEel.DisplayName}"
+Keeper_SoullessDusksong.DisplayName: Темная душа
+KeeperDreadCoil_Soulless.DisplayName: Зловещая катушка
+ShadowBolt_Soulless.DisplayName: Теневая стрела
+SoullessDuelist_Slash_Proj.DisplayName: Легкий удар
+SoullessDuelist_Slash_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.SoullessDuelist_Slash_Proj.DisplayName}"
+Handyman_Hand.DisplayName: Рука разнорабочего
+TwinfaceSoulless_Slash_Proj.DisplayName: Гневный удар
+TwinfaceSoulless_Slash_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.TwinfaceSoulless_Slash_Proj.DisplayName}"
+ShadeJavelin_Proj.DisplayName: Теневое копье
+ShadeNote_Proj.DisplayName: "{$Mods.Redemption.Items.SongOfTheAbyss.DisplayName}"
+ShadeTreble_Proj.DisplayName: "{$Mods.Redemption.Items.SongOfTheAbyss.DisplayName}"
+SongDust.DisplayName: "{$Mods.Redemption.Items.SongOfTheAbyss.DisplayName}"
+VesselStaff_Proj.DisplayName: Тень
+VesselStaff_Proj2.DisplayName: Теневое кольцо
+CandleLight_Proj.DisplayName: Свеча Свет
+ShadeStab_Proj.DisplayName: Тень Удар
+VesselScythe_Proj.DisplayName: Теневая коса
+WhiteNeedle_Proj.DisplayName: Белая игла
+Echo_Friendly.DisplayName: "{$Mods.Redemption.NPCs.Echo.DisplayName}"
+ScorchedCoalBall.DisplayName: Обожженный угольный шар
+KeepHook_End.DisplayName: "{$Mods.Redemption.Items.KeepHook.DisplayName}"
+SlateRubbleBall.DisplayName: Шиферный щебень
+AncientAxeTrap.DisplayName: Древний топор
+AncientDart.DisplayName: Древний дротик
+AncientSpear_Tip.DisplayName: Древнее копье
+AncientSpikeBall.DisplayName: Древний шар с шипами
+DancingLights.DisplayName: Танцующие огни
+GoldZap_Proj.DisplayName: Энергия Зап
+RubbleHazard1.DisplayName: Сланцевый сталактит
+RubbleHazard2.DisplayName: Шиферный щебень
+RubbleHazard3.DisplayName: "{$Mods.Redemption.Projectiles.RubbleHazard2.DisplayName}"
+RubbleHazard4.DisplayName: "{$Mods.Redemption.Projectiles.RubbleHazard2.DisplayName}"
+BuzzsawBig_Proj.DisplayName: Древняя шестерня циркулярной пилы
+BuzzsawSmall_Proj.DisplayName: "{$Mods.Redemption.Projectiles.BuzzsawBig_Proj.DisplayName}"
+WallCogHazard.DisplayName: Эверголд Шестеренка
+WallCogHazard2.DisplayName: "{$Mods.Redemption.Projectiles.WallCogHazard.DisplayName}"
+CavalryLance_Proj.DisplayName: "{$Mods.Redemption.Items.CavalryLance.DisplayName}"
+HallowedKnightGhost.DisplayName: ""
+NebCutscene.DisplayName: ""
+EaglecrestGolem_ShockwaveSpawner.DisplayName: ""
+Golem_GroundShock.DisplayName: Ударная волна
+AquaductWaterfall.DisplayName: Водопад Акведук
+PumpkabooPet.DisplayName: Пампкабу
+MagnifyingGlassRayRemain.DisplayName: Опаляющий луч
+HydrasMaw_Ball.DisplayName: Сфера кислоты
+HydrasMaw_Gas.DisplayName: Гидра Газ
+HydrasMaw_Proj.DisplayName: Гидра Кислота
+HallowedKnightGhost_Cam.DisplayName: ""
+BloatedFaceMonster_Screech.DisplayName: Визг
+BloatedClinger_Gas.DisplayName: Желчный газ
+BeardedHatchet_Proj.DisplayName: "{$Mods.Redemption.Items.BeardedHatchet.DisplayName}"
+Bindeklinge_Slash.DisplayName: "{$Mods.Redemption.Items.Bindeklinge.DisplayName}"
+Godslayer_Proj.DisplayName: "{$Mods.Redemption.Items.Godslayer.DisplayName}"
+HeavenlyTouchHoldout.DisplayName: "{$Mods.Redemption.Items.HeavenlyTouch.DisplayName}"
+HeavenlyTouchLaser.DisplayName: Небесный лазер
+Godslayer_Fire.DisplayName: Пламя Богоубийцы
+PulseBlade_Proj.DisplayName: "{$Mods.Redemption.Items.PulseBlade.DisplayName}"
+KineticMine.DisplayName: Кинетическая плазменная мина
+KineticMine_Explosion.DisplayName: Кинетический взрыв
+KineticSlash.DisplayName: Кинетический удар
+ClockworkDrillHead.DisplayName: Заводная буровая головка
+ClockworkDrillSpearProj.DisplayName: "{$Mods.Redemption.Items.ClockworkDrillSpear.DisplayName}"
+BloodskullGhost_Shard.DisplayName: Осколок Кровавого Черепа
+VesselShadescytheCheck.DisplayName: ""
+VesselShadescytheProj.DisplayName: Судно Коса
+VesselShadescythe_Hold.DisplayName: "{$Mods.Redemption.Items.VesselShadescythe.DisplayName}"
+LightOfTheAbyssCandle.DisplayName: При свечах
+AutomatonDrill_Proj.DisplayName: "{$Mods.Redemption.Items.AutomatonDrill.DisplayName}"
+BlackholeDrill_Proj.DisplayName: "{$Mods.Redemption.Items.BlackholeDrill.DisplayName}"
+Blackhole.DisplayName: Черная дыра
+LamentUniteCheck.DisplayName: ""
+TileLine_Proj.DisplayName: ""
+Lament_MaskShard.DisplayName: Осколок маски
+CorruptedDoubleRifleHitcheck.DisplayName: ""
+CorruptedDoubleRifleNotHitcheck.DisplayName: ""
+LightningRodHoldout.DisplayName: "{$Mods.Redemption.Items.LightningRod.DisplayName}"
+LightningRodShoot.DisplayName: Молния Зап
+CorruptedDoubleRifle_Proj.DisplayName: "{$Mods.Redemption.Items.CorruptedDoubleRifle.DisplayName}"
+DragonSlayersBowHitcheck.DisplayName: ""
+NStatueLine_Proj.DisplayName: ""
+HKStatueLine_Proj.DisplayName: ""
+JStatueLine_Proj.DisplayName: ""
+KSStatueLine_Proj.DisplayName: ""
+LightstrikeHoldout.DisplayName: "{$Mods.Redemption.Items.Lightstrike.DisplayName}"
+ClockworkShotgun_Chain.DisplayName: Цепь
+ClockworkShotgun_Proj.DisplayName: "{$Mods.Redemption.Items.ClockworkShotgun.DisplayName}"
+TwinklestarRadius.DisplayName: ""
+BladeOfDawn_Proj.DisplayName: "{$Mods.Redemption.Items.BladeOfDawn.DisplayName}"
+DawnRay.DisplayName: Дон Рэй
+DawnRayLaunchCheck.DisplayName: ""
+StardashIconFade.DisplayName: Значок Stardash исчезает
+Ukonvasara_Hammer.DisplayName: "{$Mods.Redemption.Items.Ukonvasara.DisplayName}"
+XeniumGrenade.DisplayName: Ксениевая граната
+XeniumTrajectory.DisplayName: Ксениум Траектория
+Xenium_Gas.DisplayName: Ядовитый газ
+NebMirage_PiercingNebula.DisplayName: Небулей Мираж
+Neb2Mirage_PiercingNebula.DisplayName: Небулей Мираж
+Thunderbolt.DisplayName: Удар молнии
+Xenium_GasExplosion.DisplayName: Ядовитый газ
+EvergoldPistol_Proj.DisplayName: "{$Mods.Redemption.Items.EvergoldPistol.DisplayName}"
+EvergoldPistolBlankShot.DisplayName: "{$Mods.Redemption.Items.EvergoldPistol.DisplayName}"
+Neb_Moonbeam.DisplayName: Лунный луч
+Neb_Moonbeam_Tele.DisplayName: ""
+ShinkiteAxe.DisplayName: Синкитский топор
+ShinkiteGraze.DisplayName: Синкитская пастбища
+ShinkiteImp.DisplayName: Синкитский бес
+WardenShackle_Proj.DisplayName: "{$Mods.Redemption.Items.WardenShackle.DisplayName}"
+WardenShackle_Proj2.DisplayName: "{$Mods.Redemption.Items.WardenShackle.DisplayName}"
+WardenShackle_Proj2_End.DisplayName: "{$Mods.Redemption.Items.WardenShackle.DisplayName}"
+WardenShackle_Proj3.DisplayName: "{$Mods.Redemption.Items.WardenShackle.DisplayName}"
+MaskExplosion.DisplayName: Теневая маска
+Neb_Meteor.DisplayName: Метеор
+Neb_Meteor_Tele.DisplayName: Метеор
+DragonCleaverSkull_Proj.DisplayName: Череп Дракона
+CageExplosion_Visual.DisplayName: Взрыв
+Neb_Lightning.DisplayName: Космическая Фулгура
+Neb_Lightning_Tele.DisplayName: ""
+HolyHammer.DisplayName: Святой Молот
+Neb_Vortex.DisplayName: Космический вихрь
+Fallen_BeardedHatchet_Proj.DisplayName: "{$Mods.Redemption.Items.BeardedHatchet.DisplayName}"
+Zephos_SwordSlicer_Slash.DisplayName: "{$Mods.Redemption.Items.SwordSlicer.DisplayName}"
+DragonBreath.DisplayName: Дыхание Дракона
+DragonBreathStart.DisplayName: ""
+CreationDrill_Proj.DisplayName: "{$Mods.Redemption.Items.CreationDrill.DisplayName}"
+KingsEmeraldGreatblade_Parry.DisplayName: "{$Mods.Redemption.Items.KingsEmeraldGreatblade.DisplayName}"
+KingsEmeraldGreatblade_Proj.DisplayName: "{$Mods.Redemption.Items.KingsEmeraldGreatblade.DisplayName}"
+EvergoldDagger_Proj.DisplayName: "{$Mods.Redemption.Items.EvergoldDagger.DisplayName}"
+EmeraldOpus_Proj1.DisplayName: Изумрудный осколок
+EmeraldOpus_Proj2.DisplayName: Изумрудный Кристалл
+StrungGemstones_Proj.DisplayName: "{$Mods.Redemption.Items.StrungGemstones.DisplayName}"
+RubyRay.DisplayName: Руби Рэй
+SapphireShard.DisplayName: Сапфировый осколок
+StrungGemstonesMinion.DisplayName: Драгоценный камень
+WaraxeOfGabra_Proj.DisplayName: "{$Mods.Redemption.Items.WaraxeOfGabra.DisplayName}"
+Bone_Proj.DisplayName: Кость
+AdamantiteChisel_Slash.DisplayName: "{$Mods.Redemption.Items.AdamantiteChisel.DisplayName}"
+AdamantiteChiselExplosion_Visual.DisplayName: ""
+AntlerAthame_Slash.DisplayName: "{$Mods.Redemption.Items.AntlerAthame.DisplayName}"
+AntlerAthame_SlashClone.DisplayName: "{$Mods.Redemption.Items.AntlerAthame.DisplayName}"
+AccretionBlade_Slash.DisplayName: "{$Mods.Redemption.Items.AccretionBlade.DisplayName}"
+CobaltKama_Slash.DisplayName: "{$Mods.Redemption.Items.CobaltKama.DisplayName}"
+LihzahrdSpade_Slash.DisplayName: "{$Mods.Redemption.Items.LihzahrdSpade.DisplayName}"
+Mistilteinn_Slash.DisplayName: "{$Mods.Redemption.Items.Mistilteinn.DisplayName}"
+MythrilAthame_Slash.DisplayName: "{$Mods.Redemption.Items.MythrilAthame.DisplayName}"
+OrichalcumPetal.DisplayName: Лепесток орихалка
+OrichalcumSpork_Slash.DisplayName: "{$Mods.Redemption.Items.OrichalcumSpork.DisplayName}"
+OverclockOperandi_Slash.DisplayName: "{$Mods.Redemption.Items.OverclockOperandi.DisplayName}"
+PalladiumMisericorde_Slash.DisplayName: "{$Mods.Redemption.Items.PalladiumMisericorde.DisplayName}"
+PalladiumMisericordeExplosion_Visual.DisplayName: ""
+PirateHook_Chain.DisplayName: "{$Mods.Redemption.Items.PirateHook.DisplayName}"
+PirateHook_Slash.DisplayName: "{$Mods.Redemption.Items.PirateHook.DisplayName}"
+SageSlasher_Slash.DisplayName: "{$Mods.Redemption.Items.SageSlasher.DisplayName}"
+SpectralAthame_Slash.DisplayName: "{$Mods.Redemption.Items.SpectralAthame.DisplayName}"
+SpectralAthameCharge.DisplayName: Спектральный заряд
+TitaniumScalpel_Slash.DisplayName: "{$Mods.Redemption.Items.TitaniumScalpel.DisplayName}"
+XenomiteSecespita_Slash.DisplayName: "{$Mods.Redemption.Items.XenomiteSecespita.DisplayName}"
+EvilEye_Proj.DisplayName: Злой Глаз_Продж
+EvilEyeLaser.DisplayName: Лазер сглаза
+SoulUrn_Proj.DisplayName: Душа Урна_Продж
+SoulUrnBomb.DisplayName: Душевная урна-бомба
+SoulUrnExplosion.DisplayName: Взрыв Урны Души
+SoulUrnHoming.DisplayName: Урна для души
+WickerMan_Proj.DisplayName: Плетеный Человек_Продж
+WickerManEmber.DisplayName: Плетеный человек Эмбер
+WickerManEmberExplosion_Visual.DisplayName: Плетеный человек Ember Explosion_ Visual
+WickerManEmberExplosion.DisplayName: Плетеный человек Угольный взрыв
+WickerManEmberHoming.DisplayName: Плетеный человек Эмбер Хоминг
+EmpyreanUrn_Cloud.DisplayName: Облако
+EmpyreanUrn_Proj.DisplayName: "{$Mods.Redemption.Items.EmpyreanUrn.DisplayName}"
+EmpyreanUrnTornado.DisplayName: Урна Торнадо
+RenderCard_Proj.DisplayName: "{$Mods.Redemption.Items.RenderCard.DisplayName}"
+RenderCard_Slash.DisplayName: "{$Mods.Redemption.Items.RenderCard.DisplayName}"
+RenderCard_Slash2.DisplayName: "{$Mods.Redemption.Items.RenderCard.DisplayName}"
+DevilsPact_Proj.DisplayName: Циркулярная пила
+WaterSconce_Homing.DisplayName: Водяной шар
+WaterSconce_Proj.DisplayName: Водяной шар
+ButterflyKnife_Scale.DisplayName: Чешуя бабочки
+ButterflyKnife_Slash.DisplayName: "{$Mods.Redemption.Items.RenderCard.DisplayName}"
+ButterflyKnifeExplosion_Visual.DisplayName: ""
+TitaniumScalpel_Buff.DisplayName: ""
+UnicornShank_Slash.DisplayName: "{$Mods.Redemption.Items.UnicornShank.DisplayName}"
+BrainDigger_Holo.DisplayName: "{$Mods.Redemption.Items.BrainDigger.DisplayName}"
+BrainDigger_Lunge.DisplayName: "{$Mods.Redemption.Items.BrainDigger.DisplayName}"
+BrainDigger_Slash.DisplayName: "{$Mods.Redemption.Items.BrainDigger.DisplayName}"
+GrimKris_Charge.DisplayName: Теневой заряд души
+GrimKris_Slash.DisplayName: "{$Mods.Redemption.Items.GrimKris.DisplayName}"
+SonicScrewdriver_Slash.DisplayName: "{$Mods.Redemption.Items.SonicScrewdriver.DisplayName}"
+XeniumScalpel_Slash.DisplayName: "{$Mods.Redemption.Items.XeniumScalpel.DisplayName}"
+Butterfly_Gas.DisplayName: Бабочка Газ
+GlassPrism_Lance.DisplayName: Стеклянное копье
+GlassPrism_Lightmass.DisplayName: Стекло Лайтмасс
+GlassPrism_Slash.DisplayName: "{$Mods.Redemption.Items.GlassPrism.DisplayName}"
+TrickOTreater_Candy.DisplayName: Конфеты
+MoonflareLantern_Proj.DisplayName: "{$Mods.Redemption.Items.MoonflareLantern.DisplayName}"
+MoonflareLantern_Pulse.DisplayName: Лунный Пульс
+FireFountain.DisplayName: Огненный фонтан
+FireFountainBall.DisplayName: Огненный шар
+AggressiveShadeSoul.DisplayName: Агрессивная теневая душа
+ShadeConverter.DisplayName: Конвертер оттенков
+WanderingSoulLantern.DisplayName: Фонарь пропавших
+ShadowflameTalisman_Proj.DisplayName: "{$Mods.Redemption.Items.ShadowflameTalisman.DisplayName}"
+ThermalBattery_Graze.DisplayName: ""
+WarFireLantern_Proj.DisplayName: "{$Mods.Redemption.Items.WarFireLantern.DisplayName}"
+WarFireLantern_Pulse.DisplayName: Война Огня Импульс
+Kapala_Skull.DisplayName: "{$Mods.Redemption.Items.Kapala.DisplayName}"
+DarkStar_Main.DisplayName: "{$Mods.Redemption.Items.DarkStar.DisplayName}"
+BoundlessAstrolabe_Explosion.DisplayName: "{$Mods.Redemption.Items.BoundlessAstrolabe.DisplayName}"
+BoundlessAstrolabe_HoldOut.DisplayName: "{$Mods.Redemption.Items.BoundlessAstrolabe.DisplayName}"
+BoundlessAstrolabe_MainStar.DisplayName: Безграничная звезда
+BoundlessAstrolabe_Shard.DisplayName: Безграничный осколок
+BoundlessAstrolabe_SubStar.DisplayName: Безграничная звезда
+XeniumScalpel_Proj.DisplayName: "{$Mods.Redemption.Items.XeniumScalpel.DisplayName}"
+GravitationalLens_Jet.DisplayName: Астрофизический Джет
+GravitationalLens_JetCheck.DisplayName: ""
+GravitationalLens_Proj.DisplayName: "{$Mods.Redemption.Items.GravitationalLens.DisplayName}"
+GravitationalLensLaser.DisplayName: Гравитационный лазер
+KapalaBlood.DisplayName: Кровь
+WeightOfRegrets_Explosion.DisplayName: "{$Mods.Redemption.Items.WeightOfRegrets.DisplayName}"
+WeightOfRegrets_Proj.DisplayName: "{$Mods.Redemption.Items.WeightOfRegrets.DisplayName}"
+CriesOfGrief_HoldOut.DisplayName: "{$Mods.Redemption.Items.CriesOfGrief.DisplayName}"
+CriesOfGrief_Proj1.DisplayName: Тень
+CriesOfGrief_Proj2.DisplayName: Тень
+CriesOfGriefExplosion_Visual.DisplayName: ""
+VasaraRock_Proj.DisplayName: Васара Рок
+EchoOfDismay_Proj.DisplayName: "{$Mods.Redemption.Items.EchoOfDismay.DisplayName}"
+HikariteDagger_Slash.DisplayName: "{$Mods.Redemption.Items.HikariteDagger.DisplayName}"
+ShadowStake.DisplayName: Теневой кол
+ShadowStakeExplosion.DisplayName: Теневой кол
+EmeraldKnight_SlashWave.DisplayName: Изумрудный удар
+TacticalKnife_Slash.DisplayName: "{$Mods.Redemption.Items.TacticalKnife.DisplayName}"
+TacticalKnife_Tip.DisplayName: "{$Mods.Redemption.Items.TacticalKnife.DisplayName}"
+Shadeburst_Tele.DisplayName: ""
+Shadeburst_Tele2.DisplayName: ""
+Shadeburst1_Proj.DisplayName: Шейдбёрст
+ShadeFlames.DisplayName: Теневое пламя
+ShadeVortex.DisplayName: Теневой вихрь
+Warden_CandleHitbox.DisplayName: ""
+Warden_Death.DisplayName: ""
+Warden_FacesFront2.DisplayName: Маска
+Warden_FacesFront.DisplayName: Маска
+Warden_SwingHitbox.DisplayName: ""
+WardenBall.DisplayName: Серьга
+WardenBall_Fake.DisplayName: Серьга
+TruesightIconFade.DisplayName: Значок TrueSight исчезает
+VortiStar1.DisplayName: Ворти Стар
+VortiStar2.DisplayName: Ворти Стар
+VortiStar_Explosion.DisplayName: Сверхновая
+Shadeburst2_Proj.DisplayName: "{$Mods.Redemption.Projectiles.Shadeburst1_Proj.DisplayName}"
+Shadeburst3_Proj.DisplayName: "{$Mods.Redemption.Projectiles.Shadeburst1_Proj.DisplayName}"
+WardenCandle.DisplayName: Свеча
+ShadeGust_Tele.DisplayName: ""
+Scream.DisplayName: Ударная волна
+PlayerSoul_Proj.DisplayName: Часть души
+Warden_GiantMask.DisplayName: Гигантская маска
+Warden_GiantMask_Mini.DisplayName: Мини Маска
+ShadowMaw.DisplayName: Теневая пасть
+EmpPet.DisplayName: Гумдрамон
+TerraBombaCorruption_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TerraBombaCrimson_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TerraBombaGlowingMushroom_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TerraBombaHallow_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TerraBombaPurity_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TerraBombaDirt_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TerraBombaSand_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TerraBombaSnow_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+TinyWarden_Proj.DisplayName: Уиттл Страж
+VortiStar_Shockwave.DisplayName: Сверхновая
+TormentorsMaul_Explosion.DisplayName: Молот мучителей_ Взрыв
+TormentorsMaul_Proj.DisplayName: Мучители Maul_ Proj
+BLTPet.DisplayName: Ситцевый кот
+BLTSandwichPet.DisplayName: Б.Л.Т. Сэндвич
+EmeraldDance_SlashProj.DisplayName: "{$Mods.Redemption.Items.EmeraldDance.DisplayName}"
+EmeraldDance_SlashImpact.DisplayName: ""
+DeathMetal_Pulse.DisplayName: "{$Mods.Redemption.Items.DeathMetal.DisplayName}"
+DeathCoil_Proj.DisplayName: Лик Смерти
+ClockworkClock.DisplayName: Часы с кукушкой
+ClockworkClock_Wave.DisplayName: Ударная волна
+ShadowForm.DisplayName: Теневая форма
+Ukkonen.DisplayName: Укконен
+MiniDigger.DisplayName: Мини-экскаватор
+UraniumRaygun_Proj_Classic.DisplayName: "{$Mods.Redemption.Projectiles.UraniumRaygun_Proj.DisplayName}"
+WickedGrimoire_Proj.DisplayName: "{$Mods.Redemption.Items.WickedGrimoire.DisplayName}"
+WickedGrimoire_Proj_Alt.DisplayName: "{$Mods.Redemption.Items.WickedGrimoire.DisplayName}"
+AccretionBlade_Charge.DisplayName: Аккреционный заряд
+ElderWoodBolt.DisplayName: Старший Вуд Болт
+ElderWoodBolt_Shard.DisplayName: Осколок болта Древнего Дерева
+SpaceMech_Bolt.DisplayName: Космический болт
+AsteroidBasePointer.DisplayName: ""
+GoldOrb_Proj.DisplayName: Золотая сфера охотника
+FerrymansLantern_Fire.DisplayName: Огонь паромщика
+FerrymansLantern_Held.DisplayName: "{$Mods.Redemption.Items.FerrymansLantern.DisplayName}"
+FerrymansLantern_Slash.DisplayName: "{$Mods.Redemption.Items.FerrymansLantern.DisplayName}"
+SludgeSpoon_Proj.DisplayName: "{$Mods.Redemption.NPCs.OozeBlob.DisplayName}"
+Hardlight_VacuumDrone.DisplayName: Вакуумный дрон Mk.I
+SpinSlashWarning.DisplayName: ""
+AlrokEyeBolt.DisplayName: Рым-болт
+Marionette.DisplayName: Марионетка
+MarionetteHomingShadeSoul.DisplayName: Возвращение Шейдесула
+EmeraldCutter_Proj.DisplayName: Изумрудный осколок
+EmeraldCutter_Slash.DisplayName: "{$Mods.Redemption.Items.EmeraldCutter.DisplayName}"
+AsterisPet.DisplayName: Чиби Астерис
+CloudCallerPet.DisplayName: Облачная собачка
+HauntedChains_Proj.DisplayName: Голова Алрока
+Neb_GG.DisplayName: ""
+OmegaTechBlaster_Proj.DisplayName: "{$Mods.Redemption.Items.OmegaTechBlaster.DisplayName}"
+OmegaMagnetDrone_Beam.DisplayName: "{$Mods.Redemption.Projectiles.OmegaMegaBeam.DisplayName}"
+OmegaMagnetDroneMinion.DisplayName: Магнитный дрон Омега Mk.I
+Egg_Proj.DisplayName: "{$Mods.Redemption.Items.ChickenEgg.DisplayName}"
+MagnetDrone_Laser.DisplayName: Магнитный Дрон Лазер
+FadedVoice_Proj.DisplayName: ""
+DarkLightChakram_Holo.DisplayName: Тёмный Свет Шакрам Холо
+DarkLightChakram_Proj.DisplayName: "{$Mods.Redemption.Items.DarkLightChakram.DisplayName}"
+ToyAutomaton_Proj.DisplayName: Игрушечный автомат
+OmegaTechBlaster_Bolt1.DisplayName: "{$Mods.Redemption.Projectiles.KS3_EnergyBolt.DisplayName}"
+OmegaTechBlaster_Bolt2.DisplayName: "{$Mods.Redemption.Projectiles.KS3_EnergyBolt.DisplayName}"
+PicketBolt_Proj.DisplayName: Изумрудный болт
+GuidingStranger_Proj.DisplayName: Путеводный незнакомец
+Hourglass_Blast.DisplayName: Взрыв времени
+SilverwoodHourglass_Proj.DisplayName: Песочные часы Сильвервуда
+MortalCoil_Laser.DisplayName: Лазер Смертельной Катушки
+MortalCoil_Proj.DisplayName: "{$Mods.Redemption.Projectiles.MortalCoil.DisplayName}"
+DiamondZap_Proj.DisplayName: Алмазный Зап
+TimeCrosshair_Proj.DisplayName: ""
+FoolBoss_SlateRocks.DisplayName: Сланец Рок
+FoolBoss_SlateSpike3.DisplayName: Шиферный шип
+KingSword_Skewer.DisplayName: Большой королевский клинок
+PureIronHammer_IceSpike.DisplayName: Ледяной шип
+PureIronHammer_Proj.DisplayName: "{$Mods.Redemption.Items.PureIronHammer.DisplayName}"
+WaterSconce_Pulse.DisplayName: Водяной Пульс
+IceSpike_Mist.DisplayName: "{$Mods.Redemption.Projectiles.Icefall_Mist.DisplayName}"
+IceSpikeShard.DisplayName: Ледяной осколок
+FoolBoss_CrystalShard.DisplayName: "{$Mods.Redemption.Projectiles.EmeraldOpus_Proj1.DisplayName}"
+FoolBoss_GleamCharge.DisplayName: Сияющая энергия
+FoolBoss_CrystalShard2.DisplayName: "{$Mods.Redemption.Projectiles.EmeraldOpus_Proj1.DisplayName}"
+FoolBoss_EmeraldWave.DisplayName: Изумрудная волна
+FoolBoss_Pillar.DisplayName: Шиферный столб
+FoolBoss_AsteroidGate.DisplayName: Астероидные Врата
+FoolBoss_EmeraldAsteroid.DisplayName: Изумрудный астероид
+FoolBoss_Pillar2.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_Pillar.DisplayName}"
+FoolBoss_CrystalPillar.DisplayName: Хрустальный столб
+ClockworkWhirligig_Proj.DisplayName: "{$Mods.Redemption.Items.ClockworkWhirligig.DisplayName}"
+PZGauntlet_Explosion.DisplayName: Взрыв
+LightningStoneMinion.DisplayName: Камень молний
+HomingShadeSoul.DisplayName: Самонаводящаяся душа тени
+SacredDagger_Slash.DisplayName: "{$Mods.Redemption.Items.SacredDagger.DisplayName}"
+Rockpile.DisplayName: Каменная куча
+RockpilePebble.DisplayName: Каменная галька
+Snaggletooth_Slash.DisplayName: "{$Mods.Redemption.Items.Snaggletooth.DisplayName}"
+Snaggletooth_Jaw.DisplayName: Кривозубая челюсть
+Thorn_ClawSlash.DisplayName: Удар когтями
+Thorn_SlashFlash.DisplayName: Вспышка
+Thorn_ArcaneBolt.DisplayName: Чародейская стрела
+NozasWhip_Proj.DisplayName: "{$Mods.Redemption.Items.NozasWhip.DisplayName}"
+NozasWhip_Ember.DisplayName: Уголь Нозы
+Thorn_Splinter.DisplayName: Осколок
+Thorn_SplinterBall.DisplayName: Осколочный шар
+AntlerAthame_Proj.DisplayName: "{$Mods.Redemption.Items.AntlerAthame.DisplayName}"
+TacticalKnife_Chain.DisplayName: Цепь
+XenomiteSecespita_Proj.DisplayName: "{$Mods.Redemption.Items.XenomiteSecespita.DisplayName}"
+NebPet2_Proj.DisplayName: Небби
+FoldedShotgun_Proj.DisplayName: "{$Mods.Redemption.Items.FoldedShotgun.DisplayName}"
+AldersStaff_Proj.DisplayName: "{$Mods.Redemption.Items.AldersStaff.DisplayName}"
+ArcaneBolt.DisplayName: "{$Mods.Redemption.Projectiles.Thorn_ArcaneBolt.DisplayName}"
+DusksongWeak_Proj.DisplayName: "{$Mods.Redemption.Projectiles.Dusksong_Proj.DisplayName}"
+BlightedClaw_ClawDance.DisplayName: ""
+BlightedClaw_Slash.DisplayName: "{$Mods.Redemption.Projectiles.Thorn_ClawSlash.DisplayName}"
+KeepersKnife_AfterImage.DisplayName: "{$Mods.Redemption.Items.KeepersKnife.DisplayName}"
+EaglecrestGolem_Boulder.DisplayName: "{$Mods.Redemption.Projectiles.EaglecrestBoulder_Proj.DisplayName}"
+BoundlessAstrolabe_Spark.DisplayName: Безграничная искра
+KalevanPuukko_Slash.DisplayName: "{$Mods.Redemption.Items.KalevanPuukko.DisplayName}"
+EmeraldKnight_SlashWave_SS.DisplayName: "{$Mods.Redemption.Projectiles.EmeraldKnight_SlashWave.DisplayName}"
+AdamantiteChiselCrack_Visual.DisplayName: ""
+ShadowBlob_Chain.DisplayName: Теневая цепь
+ShadowBlob_Handyman_Hand.DisplayName: Рука странника
+ShadowBlob_Tendril.DisplayName: Теневой усик
+ShadowBlob_Handyman_Hand2.DisplayName: "{$Mods.Redemption.Projectiles.ShadowBlob_Handyman_Hand.DisplayName}"
+GlassCutter_Slash.DisplayName: "{$Mods.Redemption.Items.GlassCutter.DisplayName}"
+VV_Spotlight.DisplayName: Прожектор
+Snaggletooth_Clone.DisplayName: "{$Mods.Redemption.Items.Snaggletooth.DisplayName}"
+VV_AudienceMask.DisplayName: "{$Mods.Redemption.NPCs.LaughingMaskBig.DisplayName}"
+VV_AudiencePuppet.DisplayName: "{$Mods.Redemption.NPCs.SoullessMarionette_Doll.DisplayName}"
+StarryNight_Explosion.DisplayName: Взрыв
+StarryNight_Hold.DisplayName: "{$Mods.Redemption.Items.StarryNight.DisplayName}"
+StarryNight_Moonbeam.DisplayName: Звездный лунный луч
+StarryNight_Proj.DisplayName: Звездная комета
+LaughingMask_Bolt.DisplayName: Смеющийся болт
+VV_ActionArrow.DisplayName: Стрелка
+HoloWrench_Slash.DisplayName: "{$Mods.Redemption.Items.HoloWrench.DisplayName}"
+HoloWrench_Laser.DisplayName: Турельный лазер
+HoloWrench_Sentry.DisplayName: Голографическая турель
+LastLight_Proj.DisplayName: "{$Mods.Redemption.Items.LastLight.DisplayName}"
+PicketBolt_Proj_SS.DisplayName: "{$Mods.Redemption.Projectiles.PicketBolt_Proj.DisplayName}"
+ClockworkWhirligig_Buzzsaw.DisplayName: Пила Лезвие
+CoffinSkeleton_RibHook.DisplayName: Ребристый крючок
+CoffinSkeleton_RibHook_SS.DisplayName: "{$Mods.Redemption.Projectiles.CoffinSkeleton_RibHook.DisplayName}"
+GravitationalLens_Laser.DisplayName: Гравитационный лазер
+WarFireLantern_Ember.DisplayName: Война Огня Эмбер
+WarFireLantern_Explosion.DisplayName: Война Огонь Взрыв
+OpenFacedDefibrillator_HoldOut.DisplayName: "{$Mods.Redemption.Projectiles.OpenFacedDefibrillator.DisplayName}"
+OpenFacedDefibrillator_Lightning.DisplayName: "{$Mods.Redemption.Projectiles.OpenFacedDefibrillator.DisplayName}"
+OpenFacedDefibrillator_Proj1.DisplayName: "{$Mods.Redemption.Projectiles.OpenFacedDefibrillator.DisplayName}"
+VV_ShadeRain.DisplayName: Тень Дождя
+HauntedSkull_Beam.DisplayName: Призрачный луч черепа
+HauntedSkull_Breath.DisplayName: Призрачное дыхание черепа
+HauntedSkull_Fireball.DisplayName: Огненный шар призрачного черепа
+HauntedSkull_HoldOut.DisplayName: "{$Mods.Redemption.Items.HauntedSkull.DisplayName}"
+HauntedSkull_Explosion.DisplayName: Взрыв
+VV_Buzzsaw.DisplayName: Циркулярная пила Evergold
+StarryNight_Meteor.DisplayName: Звездный метеор
+StarryNight_Shard.DisplayName: Звездный осколок
+SoulUrn_Explosion.DisplayName: Взрыв души
+SoulUrn_Shard.DisplayName: Осколок души
+WickerMan_Explosion.DisplayName: Плетеный взрыв
+WickerMan_Homing.DisplayName: Эмбер
+ButterflyKnife_Explosion.DisplayName: Взрыв бабочки
+SoulUrn_Bomb.DisplayName: Душевная бомба
+WickerMan_Ember.DisplayName: Эмбер
+SanguineShell_BloodOrb.DisplayName: Кровавая сфера
+SanguineShell_Hold.DisplayName: "{$Mods.Redemption.Items.SanguineShell.DisplayName}"
+SanguineShell_Homing.DisplayName: Кровавая сфера
+SanguineShell_Stream.DisplayName: Поток крови
+VV_ShadowMaw.DisplayName: Теневая пасть
+OS_Bullet.DisplayName: Омега Пуля
+OS_PistolBoolet.DisplayName: Омега Пуля
+OS_RifleBolt.DisplayName: Омега Болт
+HauntedSkull_Laser.DisplayName: Лазер с призрачным черепом
+VV_KingPuppet_Angry.DisplayName: "{$Mods.Redemption.NPCs.VV_KingPuppet.DisplayName}"
+VV_SpinningMask.DisplayName: "{$Mods.Redemption.NPCs.LaughingMaskBig.DisplayName}"
+Warden_SpinningGiantMask.DisplayName: Гигантская маска
+Forret_Proj.DisplayName: Форре
+VV_ShadowMaw2.DisplayName: Теневая пасть
+MoonflareForce_Proj.DisplayName: Сила Лунного сияния
+GravitationalLens_Explosion.DisplayName: Гравитационный взрыв
+HookedDaggerfish_Bubble.DisplayName: Облученный пузырь
+HookedDaggerfish_Slash.DisplayName: "{$Mods.Redemption.Items.HookedDaggerfish.DisplayName}"
+PandorasPot_HoldOut.DisplayName: "{$Mods.Redemption.Items.PandorasPot.DisplayName}"
+PhantasmalEye_Laser.DisplayName: Фантазмальный лазер
+PhantasmalEye_Minion.DisplayName: Призрачный глаз
+PhantasmalEye_Sphere.DisplayName: Фантазмическая сфера
+SpacePaladin_Slash.DisplayName: "{$Mods.Redemption.NPCs.SpacePaladin.DisplayName}"
+CorpseWalkerBolt_SS.DisplayName: "{$Mods.Redemption.Projectiles.CorpseWalkerBolt.DisplayName}"
+MoonflareForce_Proj_SS.DisplayName: "{$Mods.Redemption.Projectiles.MoonflareForce_Proj.DisplayName}"
+PuppeteerGlove_Proj.DisplayName: "{$Mods.Redemption.Items.PuppeteerGlove.DisplayName}"
+WaterRelicWeapon_Proj.DisplayName: "{$Mods.Redemption.Items.WaterRelicWeapon.DisplayName}"
+WaterRelicWeapon_Pulse.DisplayName: Водяной Пульс
+AnglonicLongsword_Proj.DisplayName: "{$Mods.Redemption.Items.AnglonicLongsword.DisplayName}"
+ClockworkTuningFork_Slash.DisplayName: "{$Mods.Redemption.Items.ClockworkTuningFork.DisplayName}"
+AnglonicHalberd_Proj.DisplayName: "{$Mods.Redemption.Items.AnglonicHalberd.DisplayName}"
+SanguineShell_HoldOut.DisplayName: "{$Mods.Redemption.Items.SanguineShell.DisplayName}"
+SoulUrn_HoldOut.DisplayName: "{$Mods.Redemption.Items.SoulUrn.DisplayName}"
+WickerMan_HoldOut.DisplayName: "{$Mods.Redemption.Items.WickerMan.DisplayName}"
+EaglecrestEffigy_Pebble.DisplayName: Галька
+EaglecrestEffigy_Proj.DisplayName: "{$Mods.Redemption.Items.EaglecrestEffigy.DisplayName}"
+EaglecrestEffigy_Spark.DisplayName: "{$Mods.Redemption.Items.EaglecrestEffigy.DisplayName}"
+SacredDagger_Proj.DisplayName: "{$Mods.Redemption.Items.SacredDagger.DisplayName}"
+PalladiumMisericorde_Tip.DisplayName: "{$Mods.Redemption.Items.PalladiumMisericorde.DisplayName}"
+RenderCard_Sword.DisplayName: "{$Mods.Redemption.Items.RenderCard.DisplayName}"
+AntlerAthame_Ice.DisplayName: Лед
+OrichalcumSpork_Petal.DisplayName: Лепесток орихалка
+PoemTornado_Rock.DisplayName: Ильматар Рок
+ObliterationDrive_Dash.DisplayName: "{$Mods.Redemption.Items.ObliterationDrive.DisplayName}"
+CriesOfGrief_Explosion.DisplayName: "{$Mods.Redemption.Items.CriesOfGrief.DisplayName}"
+SpectralUrn_HoldOut.DisplayName: "{$Mods.Redemption.Items.SpectralUrn.DisplayName}"
+DigestiveVat_HoldOut.DisplayName: "{$Mods.Redemption.Items.DigestiveVat.DisplayName}"
+EmeraldJavelin_Eruption.DisplayName: Земляное извержение
+EmeraldJavelin_Proj.DisplayName: "{$Mods.Redemption.Items.EmeraldJavelin.DisplayName}"
+ClockworkTuningFork_Gear.DisplayName: Заводной механизм
+SpectralUrn_Explosion.DisplayName: Взрыв души
+SpectralUrn_Proj.DisplayName: Ракета Души
+XenomiteSmoke.DisplayName: Ксеномитовый дым
+HellstoneBallista_Bolt.DisplayName: Адский болт
+HellstoneBallista_Top.DisplayName: Адская баллиста
+Twinklestar_HoldOut.DisplayName: "{$Mods.Redemption.Items.Twinklestar.DisplayName}"
+GodslayerSlash_Proj.DisplayName: "{$Mods.Redemption.Items.Godslayer.DisplayName}"
+Twinklestar_ShootingStar.DisplayName: Падающая звезда
+Twinklestar_TinyStar.DisplayName: Крошечная Звезда
+ClockworkSpringbot_Proj.DisplayName: Заводной Спрингбот_Продж
+ClockworkSpringbot_HeldProj.DisplayName: "{$Mods.Redemption.Items.ClockworkSpringbot.DisplayName}"
+ClockworkSpringbot_Bolt.DisplayName: Заводной болт
+SpiritDrillHead.DisplayName: Духовая буровая головка
+SilverwoodScepter_HoldOut.DisplayName: "{$Mods.Redemption.Items.SilverwoodScepter.DisplayName}"
+SilverwoodScepter_Tree.DisplayName: Механически улучшенное серебряное дерево
+SilverwoodScepter_Tree_Root.DisplayName: Сверлильная головка Silverwood
+ClockworkDrillHead_ShockwaveSpawner.DisplayName: ""
+ClockworkDrillSpear_GroundShock.DisplayName: Ударная волна
+ArchpriestsStaff_HoldOut.DisplayName: "{$Mods.Redemption.Items.ArchpriestsStaff.DisplayName}"
+ArchpriestFeather_Proj.DisplayName: Протоиерей Перо
+HikariteHolySword_Proj.DisplayName: Хикаритский Святой Меч
+HikariteHolySword_Slash.DisplayName: "{$Mods.Redemption.Projectiles.HikariteHolySword_Proj.DisplayName}"
+Snaggletooth_Indicator.DisplayName: ""
+ArchpriestHand_Proj.DisplayName: Рука Ангела
+ArchpriestBeam_Proj.DisplayName: Ангельский луч
+KS3_BlasterGore.DisplayName: Гипер-Технический Бластер
+KS3_Lightning.DisplayName: Молния
+WeirdBloomPet.DisplayName: Странное Блум
+OnyxwoodSword_Proj.DisplayName: "{$Mods.Redemption.Items.OnyxwoodSword.DisplayName}"
+SilverwoodSword_Proj.DisplayName: "{$Mods.Redemption.Items.SilverwoodSword.DisplayName}"
+FoolBoss_MagmaPillar.DisplayName: Магмовый столб
+GravityZone.DisplayName: Гравитационная зона
+RenounceDarkness_Effect.DisplayName: Откажись от тьмы
+RockpileBolt_Proj.DisplayName: Глазной лазер
+ElderWoodStaff_Proj.DisplayName: "{$Mods.Redemption.Items.ElderWoodStaff.DisplayName}"
+AncientPixie_Proj.DisplayName: Древний Пикси
+BlueFly_Proj.DisplayName: Синяя муха
+XenoSplat.DisplayName: Ксено Сплат
+XenoSplat_Small.DisplayName: "{$Mods.Redemption.Projectiles.XenoSplat.DisplayName}"
+Tanto_Slash.DisplayName: "{$Mods.Redemption.Items.Tanto.DisplayName}"
+OpenFacedDefibrillator_Spark.DisplayName: "{$Mods.Redemption.Items.OpenFacedDefibrillator.DisplayName}"
+WarImpFireSickle_Proj.DisplayName: Огненный серп
+WarImpFireball_Proj.DisplayName: Огненный шар
+HollowfireSun_Crosshair.DisplayName: Перекрестие
+HollowfireSun_Proj.DisplayName: Полое огненное солнце
+HollowfireSunCharge_Proj.DisplayName: Солнечный заряд пустого огня
+HollowfireBlast_Proj.DisplayName: Тепловой удар
+TemplarArrow_Proj.DisplayName: Деревянная стрела
+TemplarBolt_Proj.DisplayName: Стрела тамплиера
+LightOrb_NPCProj.DisplayName: "{$Mods.Redemption.Projectiles.LightOrb_Proj.DisplayName}"
+SacredEmber_Eruption.DisplayName: Извержение Священного Пламени
+SacredEmber_Proj.DisplayName: Священный Эмбер
+OrichalcumSpork_Stab.DisplayName: "{$Mods.Redemption.Items.OrichalcumSpork.DisplayName}"
+TrickOTreater_Explosion.DisplayName: "{$Mods.Redemption.Items.TrickOTreater.DisplayName}"
+GuiltyGutter_Slash.DisplayName: "{$Mods.Redemption.Items.GuiltyGutter.DisplayName}"
+SpiritBanjo_Joe.DisplayName: Спирит Джо
+Shadowflame_WickerMan_Explosion.DisplayName: Плетеный взрыв Теневого Пламени
+Shadowflame_WickerMan_Homing.DisplayName: Эмбер теневого пламени
+Shadowflame_WickerMan_Proj.DisplayName: "{$Mods.Redemption.Items.ShadowflameWickerMan.DisplayName}"
+CriesOfGrief_Proj3.DisplayName: "{$Mods.Redemption.Items.CriesOfGrief.DisplayName}"
+VolcanoPet_Proj.DisplayName: УБИЙЦА ВЫСШЕЙ СМЕРТИ
+BalancedBlades_Slash.DisplayName: "{$Mods.Redemption.Items.BalancedBlades.DisplayName}"
+VenomousFangs_SelfStab.DisplayName: "{$Mods.Redemption.Items.VenomousFangs.DisplayName}"
+VenomousFangs_Slash.DisplayName: "{$Mods.Redemption.Items.VenomousFangs.DisplayName}"
+CogworkFly_Proj.DisplayName: Заводной жук
+InfectedBoneSaw_Slash.DisplayName: "{$Mods.Redemption.Items.InfectedBoneSaw.DisplayName}"
+FoolBoss_GleamChargeFakeOut.DisplayName: Сияющая энергия
+MythrilAthame_SelfStab.DisplayName: "{$Mods.Redemption.Items.MythrilAthame.DisplayName}"
+TitaniumScalpel_SelfStab.DisplayName: "{$Mods.Redemption.Items.TitaniumScalpel.DisplayName}"
+GarethsHand_Proj.DisplayName: Исцеляющая аура Гарета
+ArcaneBarrier_Proj.DisplayName: Чародейский барьер
+WindGust_Proj.DisplayName: Порыв ветра
+ThornCircletSplinter.DisplayName: Осколок
+LeechingThornSeed_Friendly.DisplayName: Высасывающий жизнь шип
+Noza_Debris_Proj.DisplayName: Синкитовый мусор
+Noza_GroundShock_Proj.DisplayName: Красный чародейский шок
+Noza_BigBlast_Proj.DisplayName: Наземный взрыв
+FancyExplosion_Visual.DisplayName: Необычный взрыв_ визуальный
+IrradiatedSandBallFalling.DisplayName: "{$Mods.Redemption.Projectiles.IrradiatedSandBall.DisplayName}"
+IrradiatedSandBallGun.DisplayName: "{$Mods.Redemption.Projectiles.IrradiatedSandBall.DisplayName}"
+Noza_MagmaPillar.DisplayName: Заманчивый магмовый столб
+Noza_Whip.DisplayName: "{$Mods.Redemption.Items.NozasWhip.DisplayName}"
+Noza_Fireball_Proj.DisplayName: Огненный шар
+ScarletSkewer_Proj.DisplayName: "{$Mods.Redemption.Items.ScarletSkewer.DisplayName}"
+ScarletSkewer_Proj2.DisplayName: "{$Mods.Redemption.Items.ScarletSkewer.DisplayName}"
+OmegaPlasmaBall_Explosion.DisplayName: Взрыв
+FlakGrenade_Bee.DisplayName: Зенитная Бинаде
+TemplarPriest_Light.DisplayName: Свет Франциска
+CursedStake_Mallet.DisplayName: Проклятый молоток
+CursedStake_Stake.DisplayName: Проклятый кол
+AncientTrepinine_SelfStab.DisplayName: "{$Mods.Redemption.Items.AncientTrepinine.DisplayName}"
+AncientTrepinine_Slash.DisplayName: "{$Mods.Redemption.Items.AncientTrepinine.DisplayName}"
+Eymen_IntroNoza.DisplayName: Ноза
+AngelEymen_Proj.DisplayName: Анхель Эймен
+DevilNoza_Proj.DisplayName: Дьявол Ноза
+ChlorophyteDagger_Slash.DisplayName: "{$Mods.Redemption.Items.ChlorophyteDagger.DisplayName}"
+BranchOfRauni_Hold.DisplayName: "{$Mods.Redemption.Items.BranchOfRauni.DisplayName}"
+BranchOfRauni_Branch.DisplayName: "{$Mods.Redemption.Items.BranchOfRauni.DisplayName}"
+BranchOfRauni_BranchBurst.DisplayName: "{$Mods.Redemption.Items.BranchOfRauni.DisplayName}"
+BranchOfRauni_BranchPiece.DisplayName: "{$Mods.Redemption.Items.BranchOfRauni.DisplayName}"
+Neb_KS3Revival_Cutscene.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+Eymen_Feather_Proj.DisplayName: Сияющее перо
+HikariteSpiritWeapon_Laser.DisplayName: Сияющий луч
+HikariteSpiritWeapon_Orb.DisplayName: "{$Mods.Redemption.Projectiles.Lightmass.DisplayName}"
+HikariteSpiritWeapon_Proj.DisplayName: "{$Mods.Redemption.Items.HikariteSpiritWeapon.DisplayName}"
+TimeBubble_Proj.DisplayName: "{$Mods.Redemption.NPCs.TimeBubble.DisplayName}"
+EvergoldenBobber.DisplayName: Эверголден Боббер
+CommonGuardFlag_Proj.DisplayName: Сплоченный флаг
+VagrantsLanternPet.DisplayName: Фонарь Бродяги
+OO_Mount_NormalBeam.DisplayName: "{$Mods.Redemption.Projectiles.OO_NormalBeam.DisplayName}"
+OO_Mount_Crosshair.DisplayName: "{$Mods.Redemption.Projectiles.OO_Crosshair.DisplayName}"
+OO_Mount_Missile.DisplayName: "{$Mods.Redemption.Projectiles.OO_BarrageMissile.DisplayName}"
+OO_Mount_MissileBlast.DisplayName: "{$Mods.Redemption.Projectiles.OO_MissileBlast.DisplayName}"
+OO_Mount_EnergyBall.DisplayName: "{$Mods.Redemption.Projectiles.SunInThePalm_EnergyBall.DisplayName}"
+GravitationalLens_Jet_old.DisplayName: Гравитационная линза_ Jet_old
+Shadowflame_WickerMan_StaticFlame.DisplayName: "{$Mods.Redemption.Projectiles.Shadowflame_WickerMan_Homing.DisplayName}"
+WickerMan_StaticFlame.DisplayName: "{$Mods.Redemption.Projectiles.WickerMan_Ember.DisplayName}"
+Icefall_HeldProj.DisplayName: "{$Mods.Redemption.Items.Icefall.DisplayName}"
+Eymen_SplittingSlash_Proj.DisplayName: Разделяющий слэш
+Eymen_Spear_Proj.DisplayName: "{$Mods.Redemption.Projectiles.HolySpear_Proj.DisplayName}"
+Eymen_Spear_Tele.DisplayName: "{$Mods.Redemption.Projectiles.HolySpear_Tele.DisplayName}"
+OuijaBoard_Proj.DisplayName: Блуждающий дух
+OuijaBoard_Pulse.DisplayName: "{$Mods.Redemption.Projectiles.OuijaBoard_Proj.DisplayName}"
+Eymen_Phalanx_Proj.DisplayName: "{$Mods.Redemption.Projectiles.HolyPhalanx_Proj.DisplayName}"
+Eymen_GroundSpear_Proj.DisplayName: "{$Mods.Redemption.Projectiles.HolySpear_Proj.DisplayName}"
+Eymen_SpearSpawner.DisplayName: ""
+DigestiveVat_Sound.DisplayName: "{$Mods.Redemption.Items.DigestiveVat.DisplayName}"
+DigestiveVat_Smoke.DisplayName: "{$Mods.Redemption.Items.DigestiveVat.DisplayName}"
+CinderWitnessBolt_Proj.DisplayName: Пепельный болт
+HeavensCore_Proj.DisplayName: "{$Mods.Redemption.Items.HeavensCore.DisplayName}"
+BleedingSun_Ball.DisplayName: Кровоточащий солнечный заряд
+BleedingSun_Proj.DisplayName: "{$Mods.Redemption.Items.BleedingSun.DisplayName}"
+BleedingSun_Sun.DisplayName: "{$Mods.Redemption.Items.BleedingSun.DisplayName}"
+BleedingSun_Crosshair.DisplayName: Перекрестие
+JudgementCross_Proj.DisplayName: "{$Mods.Redemption.Items.JudgementCross.DisplayName}"
+RulgonParasite.DisplayName: Рул'гонский паразит
+DragonTooth_Slash.DisplayName: "{$Mods.Redemption.Items.DragonTooth.DisplayName}"
+PureIronParryingDagger_Parry.DisplayName: "{$Mods.Redemption.Items.PureIronParryingDagger.DisplayName}"
+PureIronParryingDagger_Slash.DisplayName: "{$Mods.Redemption.Items.PureIronParryingDagger.DisplayName}"
+MiniWitness.DisplayName: Мини-Свидетель
+MiniWitnessBolt_Proj.DisplayName: Пепельный болт
+MortalCoil_HoldOut.DisplayName: "{$Mods.Redemption.Items.MortalCoil.DisplayName}"
+DaggerOfOathkeeper_SelfStab.DisplayName: "{$Mods.Redemption.Items.DaggerOfOathkeeper.DisplayName}"
+CrystalSkull_Held.DisplayName: "{$Mods.Redemption.Items.CrystalSkull.DisplayName}"
+CrystalSkull_Laser.DisplayName: Кристальный лазер
+CrystalSkull_Orb.DisplayName: Хрустальная сфера
+InfectedEye_Ball.DisplayName: "{$Mods.Redemption.Items.InfectedEye.DisplayName}"
+InfectedEye_Ball2.DisplayName: "{$Mods.Redemption.Items.InfectedEye.DisplayName}"
+SunInThePalm_Explosion.DisplayName: Взрыв
+SunInThePalm_Proj2.DisplayName: "{$Mods.Redemption.Items.SunInThePalm.DisplayName}"
+SunPalmFlare_Proj.DisplayName: Солнечная вспышка пальмы
+HikariteSpiritWeapon_Spear.DisplayName: "{$Mods.Redemption.Items.HikariteSpiritWeapon.DisplayName}"
+Blisterface_GirusTalk.DisplayName: Зловещий голос
+BloodBeckonerMinion.DisplayName: ???
+Blisterface_Drip_Proj.DisplayName: Капля осадка
+SoulSucker_Proj.DisplayName: "{$Mods.Redemption.Items.SoulSucker.DisplayName}"
+BloodBeckonerMinion_Tendril.DisplayName: ???
+BloodBeckonerMinion_Fist.DisplayName: ???
+CinderShivEmber.DisplayName: Зола Эмбер
+CinderShivHeld.DisplayName: "{$Mods.Redemption.Items.CinderShiv.DisplayName}"
+DiamondExplosion.DisplayName: Алмазный взрыв
+EmeraldJavelin_Meteor.DisplayName: Изумрудный метеор
+Sesshoseki_HoldOut.DisplayName: "{$Mods.Redemption.Items.Sesshoseki.DisplayName}"
+Sesshoseki_Explosion.DisplayName: Взрыв
+Sesshoseki_FireWall.DisplayName: Противопожарная стена
+Sesshoseki_Flame.DisplayName: Сэссосэки Пламя
+Sesshoseki_Proj.DisplayName: "{$Mods.Redemption.Items.Sesshoseki.DisplayName}"
+SmolderingCenser_HoldOut.DisplayName: "{$Mods.Redemption.Items.SmolderingCenser.DisplayName}"
+SmolderingCenser_Proj.DisplayName: "{$Mods.Redemption.Items.SmolderingCenser.DisplayName}"
+SmolderingCenser_Laser.DisplayName: Тлеющий лазер
+SmolderingCenser_Proj2.DisplayName: "{$Mods.Redemption.Items.SmolderingCenser.DisplayName}"
+OS_Shield.DisplayName: Пузырьковый щит
+CogRailBig_Proj.DisplayName: "{$Mods.Redemption.Projectiles.WallCogHazard.DisplayName}"
+CogRailSmall_Proj.DisplayName: "{$Mods.Redemption.Projectiles.WallCogHazard.DisplayName}"
+ErhanMagnifyingGlass_HoldOut.DisplayName: "{$Mods.Redemption.Items.ErhanMagnifyingGlass.DisplayName}"
+OS_ReboundShot.DisplayName: Омега рикошетный выстрел
+HikariteHolyShield.DisplayName: Хикаритский Святой Щит
+OS_RocketFist.DisplayName: Омега Ракетный Кулак
+OS_Reflect.DisplayName: Поглотительный щит
+ShadowForm_Explosion.DisplayName: Взрыв
+OS_MagnetBeam.DisplayName: "{$Mods.Redemption.Projectiles.KS3_MagnetBeam.DisplayName}"
+OS_MagnetPulse.DisplayName: "{$Mods.Redemption.Projectiles.KS3_MagnetPulse.DisplayName}"
+LightningRod_Conductor.DisplayName: Проводник стержень
+LightningRod_Discharge.DisplayName: "{$Mods.Redemption.Items.LightningRod.DisplayName}"
+OS_Missile.DisplayName: "{$Mods.Redemption.Projectiles.SlayerMissile.DisplayName}"
+OS_MissileBlast.DisplayName: "{$Mods.Redemption.Projectiles.KS3_MissileBlast.DisplayName}"
+OS_SoSCrosshair.DisplayName: "{$Mods.Redemption.Projectiles.KS3_SoSCrosshair.DisplayName}"
+OS_SoSMissile.DisplayName: "{$Mods.Redemption.Projectiles.KS3_SoSMissile.DisplayName}"
+OS_BeamCell.DisplayName: "{$Mods.Redemption.Projectiles.KS3_BeamCell.DisplayName}"
+FeatherOfLight_Proj.DisplayName: "{$Mods.Redemption.Items.FeatherOfLight.DisplayName}"
+HoneycombStaff_Proj.DisplayName: Соты Улей
+CorruptedSentryBase_Proj.DisplayName: "{$Mods.Redemption.Items.CorruptedSentryBase.DisplayName}"
+SongbookOfHymns_HoldOut.DisplayName: "{$Mods.Redemption.Items.SongbookOfHymns.DisplayName}"
+SongbookOfHymns_Proj.DisplayName: "{$Mods.Redemption.Items.SongbookOfHymns.DisplayName}"
+OS_PlasmaBall.DisplayName: "{$Mods.Redemption.Projectiles.OmegaPlasmaBall.DisplayName}"
+OS_LaserBolt.DisplayName: Уничтожающий болт
+OS_RailBlast.DisplayName: Уничтожение Железнодорожного Взрыва
+OS_BigGun_Beam.DisplayName: Гиперлуч уничтожения
+OS_Crosshair.DisplayName: "{$Mods.Redemption.Projectiles.OO_Crosshair.DisplayName}"
+OS_ChainCurrents.DisplayName: Цепные токи Омеги
+OS_BallLightning.DisplayName: Омега Шаровая Молния
+OS_BallLightning_Currents.DisplayName: "{$Mods.Redemption.Projectiles.OS_ChainCurrents.DisplayName}"
+OS_BallLightning_Explosion.DisplayName: "{$Mods.Redemption.Projectiles.OS_BallLightning.DisplayName}"
+OSXBomb.DisplayName: Омега-Х-Бомба
+OSXBomb_Laser.DisplayName: "{$Mods.Redemption.Projectiles.OSXBomb.DisplayName}"
+SongbookOfHymns_Brass_Proj.DisplayName: Латунь Саундвейв
+SongbookOfHymns_Keyboard_Proj.DisplayName: Фортепианная нота
+SongbookOfHymns_Percussion_Proj.DisplayName: Вибрация барабана
+SongbookOfHymns_String_Proj.DisplayName: Строковая нота
+SongbookOfHymns_WoodWind_Proj.DisplayName: Дыхание деревянных духовых инструментов
+GhastlyRecurve_HoldOut.DisplayName: "{$Mods.Redemption.Items.GhastlyRecurve.DisplayName}"
+OS_Wheelkick_Holo.DisplayName: "{$Mods.Redemption.NPCs.OS.DisplayName}"
+AkkaRosePortal.DisplayName: Портал Красной Розы
+AkkaRosePortal_Proj.DisplayName: Красная Роза Шип
+AncientPortal.DisplayName: Древний портал
+AncientPortal_Proj.DisplayName: Древний снаряд
+CreedRing_Laser.DisplayName: Крид Лазер
+SkullOfBloodstone_Proj.DisplayName: "{$Mods.Redemption.Items.SkullOfBloodstone.DisplayName}"
+BurningEyeRing_Proj.DisplayName: Огненный шар горящего глаза
+BewitchedFoxglove_Proj.DisplayName: "{$Mods.Redemption.Items.BewitchedFoxglove.DisplayName}"
+VisualTileDebris.DisplayName: Визуальный мусор плитки
+Lament_Conditions.DisplayName: ""
+Lament_GiantMask.DisplayName: Гигантская маска
+Lament_HoldOut.DisplayName: "{$Mods.Redemption.Items.Lament.DisplayName}"
+XeniumGrenadeCannon_Gas.DisplayName: Ядовитый газ
+XeniumGrenadeCannon_Proj.DisplayName: Ксениевая граната
+XeniumGrenadeCannon_Trajectory.DisplayName: ""
+HolyBible_Spirit_Proj.DisplayName: "{$Mods.Redemption.Projectiles.HolyBible_Proj.DisplayName}"
+CantripStaff_Blank_Proj.DisplayName: Чародейская стрела
+CantripStaff_Cold_Proj.DisplayName: Ледяная стрела
+CantripStaff_Life_Proj.DisplayName: Природный болт
+SoulScepter_Charge.DisplayName: "{$Mods.Redemption.Projectiles.KeeperSoulCharge.DisplayName}"
+SoulScepter_Charge_Mournful.DisplayName: "{$Mods.Redemption.Projectiles.KeeperSoulCharge.DisplayName}"
+SoulScepter_ChargeS.DisplayName: "{$Mods.Redemption.Projectiles.KeeperSoulCharge.DisplayName}"
+SunshardRay_Heavy.DisplayName: "{$Mods.Redemption.Projectiles.SunshardRay.DisplayName}"
+HolyBible_Force_Proj.DisplayName: "{$Mods.Redemption.Projectiles.HolyBible_Proj.DisplayName}"
+HolyBible_Force_Pulse.DisplayName: Святой Пульс
+Spellsong_Spirit_Proj.DisplayName: "{$Mods.Redemption.Projectiles.Spellsong_Proj.DisplayName}"
+EmeraldKnight_SlashWave_Alt.DisplayName: "{$Mods.Redemption.Projectiles.EmeraldKnight_SlashWave.DisplayName}"
+GroundShock.DisplayName: Удар земли
+GroundShock_Spawner.DisplayName: ""
+LightPillar.DisplayName: Световой столб
+FoolBoss_P2_RapidStabs_Shockwave.DisplayName: "{$Mods.Redemption.NPCs.FoolBoss_P2.DisplayName}"
+FoolBoss_P2_LineTelegraph.DisplayName: ""
+FoolBoss_P2_CrystalShard.DisplayName: Изумрудный осколок
+FoolBoss_P2_Emerald_Slab.DisplayName: Изумрудная плита
+OS_OblitBeam.DisplayName: "{$Mods.Redemption.Projectiles.OmegaMegaBeam.DisplayName}"
+OS_PhantomCleaver.DisplayName: "{$Mods.Redemption.Projectiles.PhantomCleaver.DisplayName}"
+OS_BallLightning2.DisplayName: "{$Mods.Redemption.Projectiles.OS_BallLightning.DisplayName}"
+FoolBoss_P2_WardTrap.DisplayName: Уорд-ловушка
+OS_Esplodes.DisplayName: Омега Сурдж Зап
+FoolBoss_P2_EmeraldGreatblade.DisplayName: "{$Mods.Redemption.Items.KingsEmeraldGreatblade.DisplayName}"
+FoolBoss_P2_SplittingSlash_Proj.DisplayName: Разделяющий слэш
+FoolBoss_P2_TimeBubble.DisplayName: Пузырь времени
+ClockworkSword_Hold.DisplayName: "{$Mods.Redemption.Items.ClockworkSword.DisplayName}"
+ClockworkSword_Parry.DisplayName: "{$Mods.Redemption.Items.ClockworkSword.DisplayName}"
+FoolBoss_P2_GleamCharge.DisplayName: Сияющая энергия
+FoolBoss_P2_Basalt.DisplayName: Базальт
+FoolBoss_P2_MagmaBall.DisplayName: Магмовый шар
+FoolBoss_P2_GiantCrystalPillar.DisplayName: Гигантский Изумрудный Столп
+XenoSplat_Strong.DisplayName: "{$Mods.Redemption.Projectiles.XenoSplat.DisplayName}"
+XenoSplat_Tiny.DisplayName: "{$Mods.Redemption.Projectiles.XenoSplat.DisplayName}"
+FoolBoss_P2_GiantCrystalPillar_Horizontal.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P2_GiantCrystalPillar.DisplayName}"
+FoolBoss_P2_CrystalSpike.DisplayName: Изумрудный шип
+FoolBoss_P2_ChronoArmada.DisplayName: Хроно Армада
+FoolBoss_P2_SplittingSlash_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P2_SplittingSlash_Proj.DisplayName}"
+ShadowZap_Proj.DisplayName: Тень Зап
+FoolBoss_P2_ChronoBlitz.DisplayName: Хроно Блиц
+HikariteKnightMinion.DisplayName: Хикарите Чемпион
+LavaSalamander.DisplayName: Крылатая саламандра
+LavaSalamander_Spit.DisplayName: Нефтяная коса
+HikariteKnight_Arrow.DisplayName: Стрела Света
+OmegaTechPistols_Held.DisplayName: "{$Mods.Redemption.Items.OmegaTechPistols.DisplayName}"
+OmegaTechPistols_Proj.DisplayName: "{$Mods.Redemption.Items.OmegaTechPistols.DisplayName}"
+OS_PistolBoolet_F.DisplayName: "{$Mods.Redemption.Projectiles.OS_PistolBoolet.DisplayName}"
+EvergoldBullet_Proj.DisplayName: "{$Mods.Redemption.Items.EvergoldBullet.DisplayName}"
+HyperCleaver_Slash.DisplayName: "{$Mods.Redemption.Items.HyperCleaver.DisplayName}"
+HyperCleaver_Spin.DisplayName: "{$Mods.Redemption.Items.HyperCleaver.DisplayName}"
+SunderMaracas_Firework.DisplayName: Маракас Фейерверк
+SunderMaracas_Proj.DisplayName: "{$Mods.Redemption.Items.SunderMaracas_Proj.DisplayName}"
+OmegaTechBlaster_BigLaser.DisplayName: "{$Mods.Redemption.Projectiles.OmegaMegaBeam.DisplayName}"
+OmegaTechBlaster_Orbitals.DisplayName: Омега-плазменные орбитали
+OmegaTechBlaster_HitscanLaser.DisplayName: Омега Лазер
+OS_HolyKnight_Sword.DisplayName: Меч Палача
+RuneChipBullet.DisplayName: Рунический чип
+SuperZapLaser_Proj.DisplayName: Супер Лазер
+OmegaZapLaser_Proj.DisplayName: Омега Гипер Болт
+WoodenStake_Slash.DisplayName: "{$Mods.Redemption.Items.WoodenStake.DisplayName}"
+ObliteratorCannon_Held.DisplayName: "{$Mods.Redemption.Items.ObliteratorCannon.DisplayName}"
+OS_LaserBolt_F.DisplayName: "{$Mods.Redemption.Projectiles.OS_LaserBolt.DisplayName}"
+OS_BigGun_Beam_F.DisplayName: "{$Mods.Redemption.Projectiles.OS_BigGun_Beam.DisplayName}"
+OS_BallLightning_Currents_F.DisplayName: "{$Mods.Redemption.Projectiles.OS_BallLightning_Currents.DisplayName}"
+OS_BallLightning_F.DisplayName: "{$Mods.Redemption.Projectiles.OS_BallLightning.DisplayName}"
+Volt_BallLightning.DisplayName: Шаровая молния
+Volt_BallLightning_Currents.DisplayName: Цепные токи
+TeslaCannon_Held.DisplayName: "{$Mods.Redemption.Items.TeslaCannon.DisplayName}"
+Volt_BallLightning_Currents_F.DisplayName: "{$Mods.Redemption.Projectiles.Volt_BallLightning_Currents.DisplayName}"
+Volt_BallLightning_F.DisplayName: "{$Mods.Redemption.Projectiles.Volt_BallLightning.DisplayName}"
+OmegaGrenadeLauncher_Bomb.DisplayName: "{$Mods.Redemption.Projectiles.OSXBomb.DisplayName}"
+OmegaGrenadeLauncher_Held.DisplayName: "{$Mods.Redemption.Items.OmegaGrenadeLauncher.DisplayName}"
+OmegaGrenadeLauncher_Laser.DisplayName: "{$Mods.Redemption.Projectiles.OSXBomb.DisplayName}"
+SlotSword_Parry.DisplayName: "{$Mods.Redemption.Items.SlotSword.DisplayName}"
+SlotSword_Slash.DisplayName: "{$Mods.Redemption.Items.SlotSword.DisplayName}"
+SlotSword_UI.DisplayName: "{$Mods.Redemption.Items.SlotSword.DisplayName}"
+CogworkGauche_Parry.DisplayName: "{$Mods.Redemption.Items.CogworkGauche.DisplayName}"
+CogworkGauche_Slash.DisplayName: "{$Mods.Redemption.Items.CogworkGauche.DisplayName}"
+BloodThresher_Tail.DisplayName: Хвост кровавого молотилки
+FoolBoss_P2_Clock.DisplayName: "{$Mods.Redemption.Projectiles.ClockworkClock.DisplayName}"
+FoolBoss_P2_SplittingSlash_Proj3.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P2_SplittingSlash_Proj.DisplayName}"
+MiniRadian_Proj.DisplayName: Сувенир Радиан
+ScaryLuigi.DisplayName: Страшный Луиджи
+ScarySoulless.DisplayName: Страшный бездушный
+ScaryFool.DisplayName: Страшный дурак
+FoolBoss_EmeraldWave_SS.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_EmeraldWave.DisplayName}"
+GoldZap_Proj_SS.DisplayName: "{$Mods.Redemption.Projectiles.GoldZap_Proj.DisplayName}"
+FoolBoss_P2_EmeraldShock.DisplayName: Изумрудный шок
+KyrethaBear_Proj.DisplayName: Большой Ледяной Медведь
+LabDroneMinion.DisplayName: Лабораторный дрон
+FoolBoss_P2_SlateSpike.DisplayName: Шиферный шип
+SeaAngel_Pulse.DisplayName: Водяной Пульс
+SeaAngelMinion.DisplayName: Морской ангел
+OmegaJellyfishDrone.DisplayName: Омега-медуза-дрон
+FoolBoss_P2_GiantCrystalPillar_Desperation.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P2_GiantCrystalPillar.DisplayName}"
+ShadestoneShackle_Proj.DisplayName: "{$Mods.Redemption.Items.ShadestoneShackle.DisplayName}"
+ShadestoneShackle_Proj2.DisplayName: "{$Mods.Redemption.Items.ShadestoneShackle.DisplayName}"
+ShadestoneShackle_Proj2_End.DisplayName: "{$Mods.Redemption.Items.ShadestoneShackle.DisplayName}"
+ShadestoneShackle_Shock.DisplayName: Кандалы Шок
+FoolBoss_P2_EmeraldWave.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_EmeraldWave.DisplayName}"
+ObsidianWatcher_Scythe.DisplayName: Демоническая коса
+FoolBoss_P2_SplittingSlash_Proj4.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P2_SplittingSlash_Proj.DisplayName}"
+ObsidianWatcher_Beam.DisplayName: Обсидиановый луч
+FoolBoss_P2_FinalGleamCharge.DisplayName: Сияющая энергия
+FoolBoss_P2_FinalTimeBubble.DisplayName: "{$Mods.Redemption.NPCs.TimeBubble.DisplayName}"
+FoolBoss_P2_Emerald_SlabF.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P2_Emerald_Slab.DisplayName}"
+WatcherImpPet.DisplayName: Питомец-смотрящий бес
+ObsidianWatcher_Fireball.DisplayName: Огненный шар
+TimeArtifact.DisplayName: Артефакт времени

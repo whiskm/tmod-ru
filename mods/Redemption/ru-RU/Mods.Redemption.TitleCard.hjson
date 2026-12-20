@@ -1,0 +1,169 @@
+FowlEmperor: {
+	Name: Император птиц
+	Modifier: Напыщенный петух
+}
+
+Erhan: {
+	Name: Эрхан
+	Modifier: Англонский первосвященник
+}
+
+Thorn: {
+	Name: Торн
+	Modifier: Погибель леса
+}
+
+SoI: {
+	Name: Семя заразы
+	Modifier: Заражающий нарост
+}
+
+Keeper: {
+	Name: Хранительница
+	Modifier: Октавия фон Гайлон
+}
+
+KeeperSpirit: {
+	Name: Эхо Хранительницы
+	Modifier: Неугасимая сущность
+}
+
+SkullDigger: {
+	Name: Черепокопатель
+	Modifier: Первое творение Хранительницы
+}
+
+Calavia: {
+	Name: Калавия
+	Modifier: Воительница Железного королевства
+}
+
+Golem: {
+	Name: Голем Орлиного Гребня
+	Modifier: Страж Лугов Орлиного Гребня
+}
+
+KS3: {
+	Name: Цареубийца III
+	Modifier: Прототип «Мультиум»
+}
+
+Behemoth: {
+	Name: Облучённый гигант
+	Modifier: Несчастный учёный
+}
+
+Blisterface: {
+	Name: Пузырёморд
+	Modifier: Несчастная золотая рыбка
+}
+
+Janitor: {
+	Name: Уборщик
+	Modifier: Уборщик
+}
+
+Volt: {
+	Name: Защитник Вольт
+	Modifier: Командир дивизиона «Омега»
+}
+
+MACE: {
+	Name: Проект «Булава»
+	Modifier: Незавершённая боевая машина
+}
+
+Cleaver: {
+	Name: Тесак «Омега»
+	Modifier: 1-й прототип «Омеги»
+}
+
+Gigapora: {
+	Name: Омега-Гигапора
+	Modifier: 2-й прототип «Омеги»
+}
+
+OO: {
+	Name: Омега-Облитератор
+	Modifier: 3-й прототип «Омеги»
+}
+
+PZ: {
+	Name: Кари Йоханссон
+	Modifier: Нулевой пациент
+}
+
+Ukko: {
+	Name: Укко
+	Modifier: Древний бог погоды
+}
+
+Akka: {
+	Name: Акка
+	Modifier: Древняя богиня природы
+}
+
+Neb: {
+	Name: Небулей
+	Modifier: Ангел Космоса
+	Ultimate: Высшая форма
+}
+
+Automaton: {
+	Name: Древний автомат
+	Modifier: Живая машина
+}
+
+Alrok: {
+	Name: Алрок
+	Modifier: Изумрудный рыцарь
+}
+
+Warden: {
+	Name: Смотритель
+	Modifier: Оболочка скорби
+}
+
+WardenEcho: {
+	Name: Эхо Смотрителя
+	Modifier: Неугасимая сущность
+}
+
+Fool.Name: Шут
+
+Fool2: {
+	Name: Дилит
+	Modifier: Защитник Эпидотры
+}
+
+Stage3Scientist: {
+	Name: Заражённый учёный (стадия 3)
+	Modifier: Кристальный ужас
+}
+
+VoidVentriloquist: {
+	Name: Пустотный чревовещатель
+	Modifier: Властелин нитей
+}
+
+Noza: {
+	Name: Ноза
+	Modifier: Укротительница зла
+}
+
+Eymen: {
+	Name: Эймен
+	Modifier: Жнец проклятых
+}
+
+EymenEcho: {
+	Name: Эхо Эймена
+	Modifier: Неугасимая сущность
+}
+
+OS: {
+	Name: Омега-Истребитель
+	Modifier: Финальный прототип
+	Name2: Гирус
+	Modifier2: Радиан и
+}

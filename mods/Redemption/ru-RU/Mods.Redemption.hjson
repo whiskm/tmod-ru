@@ -1,0 +1,380 @@
+# Hello translater people, some things to mention:
+# In .Cutscene there are things in [] brackets, such as [0.1], [@a], [1] etc.
+# DON'T touch the stuff inside those brackets as they are for either pausing text or triggering an event
+#
+# Some NPCs say words in their own made-up language sometimes, these include Calavia, Spirit Assassion, Spirit Druid, and most Demons
+# You don't have to translate those made-up words (assuming you knew what they meant in the first place)
+#
+# Quite a lot of NPCs use rather obscure older English words, such as "alas", "thus", "thee", "thou", etc.
+# I'm not sure how other languages would interpret them, so you'd probably just convert them to their modern meaning,
+# However, Erhan speaks in a comically over-the-top Old English way, which is part of his character, so if your own language has an equivalent to his speech, I recommend using it
+#
+# We thank you for your dedication.
+
+Emotes: {
+	AdamTownNPCEmote.Command: морадам
+	DaerelTownNPCEmote.Command: Мордерель
+	ForestNymphTownNPCEmote.Command: морфорестнимфа
+	HappinsTownNPCEmote.Command: морхаппины
+	NewbTownNPCEmote.Command: дурак
+	OkvotTownNPCEmote.Command: мороквот
+	TenvonTownNPCEmote.Command: Мортенвон
+	ZephosTownNPCEmote.Command: Морзефос
+	RagnosTownNPCEmote.Command: Моррагнос
+}
+
+Currencies: {
+	AntiqueDorulCurrency: старинные дорулы
+	RuneChipCurrency: рунические фишки
+}
+
+GenericTerms: {
+	Words: {
+		Fighting: бой
+		Slaying: убийство
+		Herb: Трава
+	}
+
+	Choice: {
+		Yes: Да
+		No: Нет
+		CallDraw: Ничья
+		Continue: Продолжить
+		Spare: Пощадить
+		Fight: бой
+		Refuse: Отказаться
+		Accept: Принять
+		Decline: Отклонить
+		Sorry: Прости
+	}
+}
+
+Biomes: {
+	WastelandPurityBiome: {
+		DisplayName: Пустошь
+		TownNPCDialogueName: Пустошь
+	}
+
+	WastelandSnowBiome: {
+		DisplayName: Снежная Пустошь
+		TownNPCDialogueName: Снежную Пустошь
+	}
+
+	WastelandDesertBiome: {
+		DisplayName: Пустынная Пустошь
+		TownNPCDialogueName: Пустынную Пустошь
+	}
+
+	WastelandCorruptionBiome: {
+		DisplayName: Порочная Пустошь
+		TownNPCDialogueName: Коррумпированная Пустошь
+	}
+
+	WastelandCrimsonBiome: {
+		DisplayName: Багряная Пустошь
+		TownNPCDialogueName: Багровая Пустошь
+	}
+
+	LabBiome: {
+		DisplayName: Заброшенная лаборатория
+		TownNPCDialogueName: Заброшенную лабораторию
+	}
+
+	SlayerShipBiome: {
+		DisplayName: Разбитый крейсер Цареубийцы
+		TownNPCDialogueName: Разбитый крейсер Цареубийцы
+	}
+
+	LidenBiome: {
+		DisplayName: Лидэн
+		TownNPCDialogueName: Лидэн
+	}
+
+	LidenBiomeAlpha: {
+		DisplayName: «Альфа»
+		TownNPCDialogueName: «Альфа»
+	}
+
+	LidenBiomeOmega: {
+		DisplayName: «Омега»
+		TownNPCDialogueName: «Омега»
+	}
+
+	FowlMorningBiome: {
+		DisplayName: Куриное утро
+		TownNPCDialogueName: Птичье утро
+	}
+
+	BlazingBastionBiome: {
+		DisplayName: Пылающий бастион
+		TownNPCDialogueName: Пылающий бастион
+	}
+
+	SoullessBiome: {
+		DisplayName: Пещеры Бездушных
+		TownNPCDialogueName: Пещеры Бездушных
+	}
+
+	SpaceBiome: {
+		DisplayName: Глубокий космос
+		TownNPCDialogueName: Глубокий космос
+	}
+
+	RuinedKingdomBiome: {
+		DisplayName: Разрушенное королевство
+		TownNPCDialogueName: Разрушенное королевство
+	}
+
+	TemplarCampBiome: {
+		DisplayName: Лагерь тамплиеров
+		TownNPCDialogueName: Лагерь тамплиеров
+	}
+
+	InnerSewerBiome: {
+		DisplayName: Магмовые ходы
+		TownNPCDialogueName: Магмовые ходы
+	}
+
+	SpiritRealmBiome: {
+		DisplayName: Мир Духов
+		TownNPCDialogueName: Мир Духов
+	}
+}
+
+Prefixes: {
+	CruxHealthTooltip: "{0:+0;-#}% здоровья"
+	CruxDefenseTooltip: "{0:+0;-#}% защиты"
+	SpiritExtractTooltip: "{0:+0;-#}% масштаба извлечения спирта"
+	HealthyPrefix.DisplayName: Здоровый
+	DepressedPrefix.DisplayName: Подавленный
+	CrestfallenPrefix.DisplayName: Удрученный
+	DeterminedPrefix.DisplayName: Решительный
+	FrenziedPrefix.DisplayName: Бешеный
+	GladPrefix.DisplayName: Рад
+	GlumPrefix.DisplayName: Мрачный
+	HardyPrefix.DisplayName: Харди
+	IrkedPrefix.DisplayName: Раздраженный
+	JovialPrefix.DisplayName: Веселый
+	LoyalPrefix.DisplayName: Верный
+	StalwartPrefix.DisplayName: Стойкий
+	UnyieldingPrefix.DisplayName: Непреклонный
+	VexedPrefix.DisplayName: Раздосадованный
+	BlasphemousPrefix.DisplayName: Кощунственный
+	CovertPrefix.DisplayName: Тайный
+	ForbiddenPrefix.DisplayName: Запрещено
+	OccultPrefix.DisplayName: Оккультный
+	RustedPrefix.DisplayName: Ржавый
+	SpectralPrefix.DisplayName: Спектральный
+	SpellbindingPrefix.DisplayName: Завораживающий
+	StainedPrefix.DisplayName: Окрашенный
+	VerbotenPrefix.DisplayName: Верботен
+	BloodthirstyPrefix.DisplayName: Кровожадный
+	ChillingPrefix.DisplayName: Охлаждение
+	ClandestinePrefix.DisplayName: Тайный
+	EtherealPrefix.DisplayName: Эфирный
+	ForgottenPrefix.DisplayName: Забытый
+	HauntingPrefix.DisplayName: Призрачный
+	ProfanePrefix.DisplayName: Нечестивый
+	ReverentPrefix.DisplayName: Почтительный
+	RunicPrefix.DisplayName: Рунический
+	SacrilegiousPrefix.DisplayName: Кощунственный
+	SinisterPrefix.DisplayName: Зловещий
+	UncannyPrefix.DisplayName: Сверхъестественный
+}
+
+Subworlds: {
+	SoullessSub: {
+		DisplayName: Второе Измерение Хаоса
+		LoadingName: ??? — Второе Измерение Хаоса
+		LoadingName2: Рёга — Второе Измерение Хаоса
+	}
+
+	SpaceSub.DisplayName: Глубокий космос
+	CSub.DisplayName: Чистилище
+	Memory: Погружение в воспоминание...
+
+	MemoryVoices: {
+		0: Беги
+		1: Уходи
+		2: Помоги нам
+		3: Они идут
+		4: Нам нельзя здесь оставаться
+		5: Нам пора уходить
+		6: Не обижай их
+		7: Пожалуйста, не трогай нас
+		8: Что это за чудовище?
+		9: Как до этого дошло?
+		10: Я не смог их спасти
+		11: Я никого не смог спасти
+		12: Всё так безнадёжно
+		13: Спаси нас, Верховный жрец
+		14: Спасите нас, о Ангелы
+		15: Они все мертвы
+	}
+}
+
+DamageClasses: {
+	RitualistClass.DisplayName: Ритуальный урон
+	RitualistDaggerClass.DisplayName: Ритуальный урон
+	HikaritePickaxeClass.DisplayName: Урон в ближнем бою
+}
+
+Keybinds: {
+	SpecialAbilityKey.DisplayName: Клавиша особой способности
+	SpiritWalkerKey.DisplayName: Клавиша Ходока Духов
+	SkipDialogueKey.DisplayName: "[DEBUG] Клавиша пропуска диалога"
+	DashAbilityKey.DisplayName: Клавиша рывка
+}
+
+Conditions: {
+	DownedThorn: После победы над Торном
+	DownedErhan: После победы Эрхана
+	DownedADD: После победы над Ancient Diety Duo
+	DownedBehemoth: После победы над Облученным Бегемотом
+	DownedBlisterface: После победы над Блистерфейсом
+	DownedEaglecrestGolem: После победы над Големом Орлиного Гребня
+	DownedFowlEmperor: После победы над Императором Птиц
+	DownedFowlMorning: После победы над Фаул Морнингом
+	DownedJanitor: После победы над Дворником
+	DownedKeeper: После победы над Хранителем
+	DownedMACE: После поражения проекта MACE
+	DownedNebuleus: После победы над Небулеем
+	DownedOmega1: После победы над Тесак «Омега»ом
+	DownedOmega2: После победы Омеги Гигапоры
+	DownedOmega3: После победы над Омега Облитератором
+	DownedPZ: После победы над Нулевым Пациентом
+	DownedSeed: После победы над Семенем Инфекции
+	DownedSkullDigger: После победы над Skull Digger
+	DownedVolt: После победы над Защитником Вольтом
+	DownedSlayer: После победы над King Slayer
+	DownedBuck: Если Цепеш Бак убит
+	BroughtCat: Пока у меня есть кот
+	IsTBotHead: Нося голову T-Bot
+	IsJanitor: В костюме Дворника
+	KeycardGiven: После получения ключ-карты
+	NukeDropped: После создания Пустоши
+	NukeDroppedOrDownedMechBossAll: После создания доступна Пустошь или Лаборатория.
+	IsFinlandDay: Пока сегодня День независимости Финляндии
+	IsNotFinlandDay: Хотя это не День независимости Финляндии
+	InMoonlight: Пока в лунном свете
+	RepairedByFallen: Восстановлено Падшими
+	RepairedByHollowfire: Отремонтировано Анр'тре
+	RepairedByBuck: Отремонтировано Баком
+	ForgedByHollowfire: Выкован Анр'тре
+	ForgedByTemplar: Создано Эртелем
+	ForgedByCalavia: Создано Калавиа
+	DownedEarlyGameBossAndMoR: После победы над любым боссом в начале игры
+	DownedEoCOrBoCOrKeeper: После победы над любым боссом среднего уровня до хардмода.
+	DownedSkeletronOrSeed: После победы над любым боссом позднего предхардмодного режима.
+	HasSpiritWalker: После того, как Spirit Walker разблокирован
+	DeadRingerGiven: После нахождения Звона смерти
+	InSoullessCaverns: В Бездушных пещерах
+	ForestNymphTrust: Имея доверие Лесной нимфы
+	OldTophat: Пока висячий скелет исчез
+	CosmicLocketCutscene: Увидев, как кто-то пришел из Золотых Врат
+	ElementBookObtained: После того, как Странник дал книгу
+	ElementBookQuest: После показа Путнику заполненной Книги Бонусов.
+	InSavanna: Пока в саванне
+	NotInSavanna: Пока не в Саванне
+	MetJoe: После встречи со Спиритом Джо
+	InDeepSpace: Находясь в глубоком космосе
+	PocketOpusGiven: После нахождения Карманного Опуса
+	TemplarsLeft: После ухода тамплиеров
+	DownedOmega4: После победы над Финальным прототипом
+	DownedDemonSpirit: После победы над Мстительным Духом Демона
+	DownedSpiritZealot: После победы над Spirit Zealot
+	DownedBobTheBlob: После победы над Бобом-каплей
+	DownedOrSavedGorbav: После того, как Привратник Горбав убит или спасен
+	DownedHandyman: После падения Разнорабочего
+	DownedWanderer: После того, как Спектральное Дерево полностью перезажжено
+	DownedTheCoffin: После победы над Гробом
+	DownedTimeshifter: После победы над Реганом Timeshifter
+	FinishedAqueducts: После побега из Бездушных акведуков
+	DownedTwinfaceSoulless: После того, как Twinface Soulless побеждён во второй раз
+	DownedVV: После победы над Чревовещателем Бездны
+	DownedSpacePaladin: После победы над Космическим Паладином
+	DownedEntombedAutomaton: После победы над Entombed Automaton
+	DownedPriestAutomaton: После победы над церковным автоматом
+	DownedErthel: После победы Эртеля
+	DownedErthelOrTemplarsLeft: После победы над Эртелем или исчезновения тамплиеров
+	NeverTrue: Только мерцание
+	AlwaysTrue: Всегда
+}
+
+BossChecklistIntegration: {
+	AbandonedLaboratory: {
+		SpawnInfo: Найдите заброшенную лабораторию глубоко под поверхностью и победите первых трех мини-боссов внутри. Требуется победить всех боссов мехов.
+		EntryName: Заброшенная лаборатория
+	}
+
+	AbandonedLaboratory2: {
+		SpawnInfo: Используйте [i:Redemption/Keycard] для доступа к дальнейшим разделам лаборатории, полученным от дрона после победы над Мунлордом. Остерегайтесь того, что ждет за пределами.
+		EntryName: Повторное посещение заброшенной лаборатории
+	}
+
+	FowlMorning: {
+		SpawnInfo: Используйте [i:Redemption/FowlWarHorn] до полудня.
+		EntryName: Куриное утро
+	}
+
+	HikariteAmbush: {
+		SpawnInfo: Примите второй квест Эймена или Нозы.
+		EntryName: Хикаритовая засада
+	}
+
+	Raveyard: {
+		SpawnInfo: Используйте [i:Redemption/SpookyPopper] до полуночи. Естественно происходит на 6-ю ночь. В дальнейшем это с вероятностью 1/8 произойдет раз в 3 ночи, начиная с 10-й ночи. Перестает происходить в хардмоде.
+		EntryName: Рейверард
+	}
+}
+
+Origins: {
+	Ritualist: {
+		DisplayName: Культист
+		Flavor: Набожный отшельник, обладающий силой души и духа.
+		Description: Начинается с полного комплекта солдата душ, изношенного кинжала и урны душ.
+	}
+
+	SkySquire: {
+		DisplayName: Небесный оруженосец
+		Flavor: Солдат Южного Итона, наткнувшийся на золотые ворота. Они придут и узнают, что пути назад нет.
+		Description: Начинается с полного тщеславия небесного оруженосца и облака в бутылке на вершине плавучего острова с золотыми воротами.
+	}
+
+	SpiritWalker: {
+		DisplayName: Дух Уокер
+		Flavor: Загляните в царство удовлетворения, и вы обязательно найдете друзей.
+		Description: Начинается с максимального здоровья 80, плаща-невидимки, ключевой карты, набора основных карт, 50 потерянных душ, 25 костяных факелов и способности духовного странника у подземного портала.
+	}
+
+	Madman: {
+		DisplayName: Безумец
+		Flavor: Вы просыпаетесь из своей могилы в неизвестном мире.
+		Description: Начинается с 60 максимального здоровья, закатного шлема, лишенного фонаря, цвайхандера, инструментов из могильной стали и 20 старинных дорулов в гатической гробнице.
+	}
+
+	FacilityGuard: {
+		DisplayName: Охрана объекта
+		Flavor: '''«О, великолепно! Куда это существо отправило меня в ЭТОТ раз»?'''
+		Description: Начинается с максимального здоровья 120, без маны и инструментов, с полным набором предметов для охраны объекта, 3 наспех собранными пистолетами, GPS, локатором очагов, 3 серебряными пулями и 99 цепями.
+	}
+}
+
+Achievements: {
+	FowlEmperorKilled: {
+		FriendlyName: Моя яичница!
+		Description: Развенчайте Птичьего Императора, напыщенного патриарха домашней птицы.
+	}
+
+	OSKilled: {
+		FriendlyName: Конец сумерек
+		Description: Победите 4-й прототип Омеги.
+	}
+}
+
+InfoDisplays: {
+	LifeRegenInfoDisplay: {
+		DisplayName: Регенерация жизни в секунду
+		LifeRegenText: "{0} регенерация жизни в секунду"
+	}
+}

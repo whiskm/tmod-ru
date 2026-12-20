@@ -1,0 +1,953 @@
+Akka.DisplayName: Акка
+
+EaglecrestGolem2: {
+	DisplayName: "{$Mods.Redemption.NPCs.EaglecrestGolem.DisplayName}"
+
+	BossChecklistIntegration: {
+		SpawnInfo:
+			'''
+			[c/FFD800:Один из трех вариантов, с которыми вы можете сражаться после Мунлорда.]
+			Поместите и заключите [i:Redemption/GolemEye] в камнях его происхождения, и его истинная сила проявится.
+			'''
+		EntryName: Матч-реванш с Орлиный Гребень Големом
+	}
+}
+
+EaglecrestRockPile2.DisplayName: "{$Mods.Redemption.NPCs.EaglecrestRockPile.DisplayName}"
+
+Ukko: {
+	DisplayName: Укко
+
+	BossChecklistIntegration: {
+		SpawnInfo:
+			'''
+			[c/FFD800:Один из трех вариантов, с которыми вы можете сражаться после Мунлорда.]
+			Используйте [i:Redemption/AncientSigil] в течение дня.
+			'''
+		EntryName: Дуэт древних божеств
+	}
+}
+
+OmegaCleaver: {
+	DisplayName: Тесак «Омега»
+
+	BossChecklistIntegration: {
+		SpawnInfo: Используйте [i:Redemption/OmegaTransmitter] ночью после победы над Плантерой.
+		EntryName: 1-й прототип «Омеги»
+	}
+}
+
+Wielder.DisplayName: Владелец Бот
+Bible_Platform.DisplayName: Платформа
+Bible_Platform2.DisplayName: Платформа
+
+Erhan: {
+	DisplayName: Эрхан, англонинский первосвященник
+	ShortName: Эрхан
+	Title: Англонский первосвященник
+
+	BossChecklistIntegration: {
+		DespawnMessage: Эрхан смело улетел...
+		SpawnInfo: Используйте [i:Redemption/DemonScroll]. Можно найти у наземного портала.
+		EntryName: Эрхан
+	}
+}
+
+ErhanSpirit.DisplayName: Дух Эрхана
+
+PalebatImp: {
+	DisplayName: Палебатский бес
+	BossChecklistIntegration.SpawnInfo: Используйте [i:Redemption/DemonScroll]. Можно найти у наземного портала.
+}
+
+Chickadier.DisplayName: Чикадье
+Chickenvoy.DisplayName: Чик посланник
+CoopCrate.DisplayName: Купальный ящик
+
+FowlEmperor: {
+	DisplayName: Император птиц
+
+	BossChecklistIntegration: {
+		DespawnMessage: Императору надоели ваши махинации...
+		SpawnInfo:
+			'''
+			[c/FFD800:Секретный мини-босс]
+			Используйте [i:Redemption/EggCrown] в течение дня.
+			'''
+	}
+}
+
+FowlEmperor_Crown.DisplayName: Очень эффектная корона
+
+Gigapora: {
+	DisplayName: Омега-Гигапора
+
+	BossChecklistIntegration: {
+		SpawnInfo: Используйте [i:Redemption/OmegaTransmitter] ночью после победы над Големом.
+		EntryName: 2-й прототип «Омеги»
+	}
+}
+
+Gigapora_BodySegment.DisplayName: Омега-Гигапора
+Gigapora_ShieldCore.DisplayName: Ядро щита
+Porakone.DisplayName: "{$Mods.Redemption.NPCs.Wielder.DisplayName}"
+
+Keeper: {
+	DisplayName: Хранительница
+	BossChecklistIntegration.SpawnInfo: Используйте [i:Redemption/WeddingRing] ночью или шанс 1/4 каждую ночь после победы над Оком Ктулху.
+}
+
+KeeperSpirit.DisplayName: Эхо Хранительницы
+
+KS3: {
+	DisplayName: Цареубийца III
+	BossChecklistIntegration.SpawnInfo: Используйте [i:Redemption/CyberTech] или атакуйте андроидов на поверхности и позвольте им телепортироваться.
+}
+
+KS3_Clone: {
+	DisplayName: Цареубийца III...?
+	DefeatName: Клон Убийцы Королей III
+}
+
+KS3_Magnet.DisplayName: Энергетический магнитный дрон Mk.I
+KS3_MissileDrone.DisplayName: Ракетный дрон Mk.I
+KS3_ScannerDrone.DisplayName: Сканер-дрон Mk.I
+SpaceKeeper.DisplayName: Хранитель космоса
+Nebuleus_Clone.DisplayName: Небулей Мираж
+Nebuleus2_Clone.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus_Clone.DisplayName}"
+
+Nebuleus: {
+	DisplayName: Небулей, Ангел Космоса
+	ShortName: Небулей
+	Title: Ангел Космоса
+	Transform: Небулей трансформируется!
+
+	BossChecklistIntegration: {
+		SpawnInfo: Носите [i:Redemption/CosmicLocket] ночью в особом храме.
+		EntryName: Небулей
+	}
+}
+
+Nebuleus2.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+
+OO: {
+	DisplayName: Омега-Облитератор
+
+	BossChecklistIntegration: {
+		SpawnInfo: Используйте [i:Redemption/OmegaTransmitter] ночью после победы над Лунным Лордом.
+		EntryName: 3-й прототип «Омеги»
+	}
+}
+
+PZ: {
+	DisplayName: Нулевой пациент
+	BossChecklistIntegration.SpawnInfo:
+		'''
+		[c/FFD800:Один из трех вариантов, с которыми вы можете сражаться после Мунлорда.]
+		Ударьте по закрытому глазу Нулевого Пациента в Заброшенной лаборатории. Используйте [i:Redemption/LabHologramDevice] на арене, чтобы возобновить вызов.
+		'''
+}
+
+PZ_Body_Holo.DisplayName: "{$Mods.Redemption.NPCs.PZ.DisplayName}"
+PZ_Kari.DisplayName: Кари Йоханссон
+SeedGrowth.DisplayName: Рост улья
+
+SoI: {
+	DisplayName: Семя заразы
+	BossChecklistIntegration.SpawnInfo: Используйте [i:Redemption/AnomalyDetector].
+}
+
+Thorn: {
+	DisplayName: Торн, Погибель леса
+	ShortName: Торн
+	Title: Погибель леса
+	XmasName: Эверторн, Проклятие праздников
+	FireResist: +Сопротивление огню
+
+	BossChecklistIntegration: {
+		DespawnMessage: Торн вернулся в свой разрушенный лес...
+		SpawnInfo: Используйте [i:Redemption/HeartOfThorns] в течение дня. Можно найти на поверхности рядом со спавном.
+		EntryName: Торн
+	}
+}
+
+AntiJohnSnail.DisplayName: АНТИ ДЖОН УЛИТКА
+BoneSpider.DisplayName: Костяной паук
+Chicken.DisplayName: Курица
+ChickenGold.DisplayName: Золотая курица
+ChickenSpawner.DisplayName: Куриный спаунер
+CoastScarab.DisplayName: Береговой скарабей
+Fly.DisplayName: Летать
+GrandLarva.DisplayName: Гранд Личинка
+
+JohnSnail: {
+	DisplayName: Джон Улитка
+	DisplayName2: Джон Слейер
+	DisplayName3: Омега Джон Убийца
+}
+
+Kabucra.DisplayName: Кабукра
+KabucraSpawner.DisplayName: Создатель Кабукры
+LongChicken.DisplayName: Длинная курица
+MoonflareBat.DisplayName: Лунная летучая мышь
+SandskinSpider.DisplayName: Песчаный паук
+SpiderSwarmer.DisplayName: Паук-роевик
+TreeBug.DisplayName: Древесный жук
+ChickenBomber.DisplayName: Куриный бомбардировщик
+ChickenScratcher.DisplayName: Куриный когтеточка
+
+Cockatrice: {
+	DisplayName: Кокатрис
+	BossChecklistIntegration.SpawnInfo: Появляется в последних трёх волнах «Птичьего утра».
+}
+
+Haymaker.DisplayName: Хеймейкер
+HeadlessChicken.DisplayName: Курица без головы
+RoosterBooster.DisplayName: Петух-бустер
+AnglonPortal.DisplayName: Таинственные врата
+Chalice_Intro.DisplayName: Чаша Мировоззрения
+
+Daerel: {
+	DisplayName: Странник
+
+	TownNPCMood: {
+		Content: Я сейчас вполне доволен.
+		NoHome: Мне бы хотелось крышу под головой, если ты не против.
+		FarFromHome: Не могли бы вы вернуть меня обратно в мой дом? Эта земля довольно страшная.
+		LoveSpace: Мне нравится здесь пространство, много места, чтобы попрактиковаться в стрельбе из лука.
+		DislikeCrowded: Я в некотором роде интроверт, поэтому все эти люди рядом со мной очень нервируют.
+		HateCrowded: Я в некотором роде интроверт, поэтому все эти люди рядом со мной очень нервируют.
+		LoveBiome: Я думаю, что {BiomeName} идеален, спокоен и умиротворен.
+		LikeBiome: Я думаю, что {BiomeName} — очень красивое место, там, откуда я родом, снега почти не видно.
+		DislikeBiome: Мне не очень нравится {BiomeName}, мне не хотелось бы столкнуться со смертельным существом!
+		HateBiome: Я ненавижу это место.
+		LoveNPC: Я и {NPCName} большие друзья, спасибо, что позволили нам жить в одном городе.
+		LikeNPC: "{NPCName} — хорошая компания, она тоже отлично делает мне прическу... Это не странно, правда?"
+		DislikeNPC: "{NPCName} продолжает пытаться заставить меня купить его компромат."
+		HateNPC: Тсс, не могла бы ты отойти {NPCName} подальше от меня, я и так уже совсем сломлен.
+		LikeNPC_Princess: Мне нравится {NPCName}.
+		Princess_LovesNPC: Мне нравится {NPCName}.
+	}
+
+	Census.SpawnCondition: Иметь подходящий дом в мире Crimson после встречи с ним у наземного портала после первой ночи.
+}
+
+Daerel_Intro.DisplayName: Даэрел
+
+Fallen: {
+	DisplayName: Падший
+
+	TownNPCMood: {
+		Content: Миленькое местечко, которое ты попал сюда.
+		NoHome: Я бы предпочел иметь дом.
+		FarFromHome: Не могли бы вы отвезти меня обратно в мой дом?
+		LoveSpace: Это место немного просторное, но не жалуюсь, мне оно очень нравится.
+		DislikeCrowded: От всех этих людей у ​​меня трясутся кости.
+		HateCrowded: От всех этих людей у ​​меня трясутся кости.
+		LoveBiome: Пещеры идеально подходят для нас, Падших, сюда приходят и уходят не так много людей.
+		LikeBiome: Ааа, {BiomeName} напоминает мне то время, когда я был еще жив в Гатураме. Хорошие времена были.
+		DislikeBiome: Я остаюсь в {BiomeName}? Это не мое любимое место для жизни, мне бы не хотелось иметь дело с агрессивными людьми!
+		HateBiome: Я ненавижу это здесь, в {BiomeName} есть какая-то святая энергия, от которой у меня мурашки по коже.
+		LoveNPC: "{NPCName} продает отличные гаджеты, а еще умеет обворовывать людей. Мне нравится, что."
+		LikeNPC: "{NPCName} Есть в нем что-то, что мне нравится."
+		DislikeNPC: "{NPCName} продолжает смотреть на меня с подозрением. Наверное, хочет меня «очистить»."
+		HateNPC: "{NPCName} продолжает думать, что я какой-то умирающий старик, и настаивает, что она меня исцелит. Пожалуйста, забери меня от нее."
+		LikeNPC_Princess: Мне нравится {NPCName}, с ней все в порядке.
+		Princess_LovesNPC: Мне нравится {NPCName}, он напоминает мне старика.
+	}
+
+	Census.SpawnCondition: Победите Хранителя и получите подходящий дом.
+}
+
+ForestNymph_Friendly: {
+	DisplayName: "{$Mods.Redemption.NPCs.ForestNymph.DisplayName}"
+	Census.SpawnCondition:
+		'''
+		Используйте [i:Redemption/KingsOakStaff], чтобы завоевать доверие Лесной нимфы. Требуется положительное мировоззрение.
+		Требуется +3 мировоззрения, если была убита древеснокорая дриада.
+		'''
+}
+
+GathuramPortal.DisplayName: Таинственные врата
+GiftDrone.DisplayName: Подарочный дрон
+GiftDrone2.DisplayName: "{$Mods.Redemption.NPCs.GiftDrone.DisplayName}"
+GiftDrone3.DisplayName: "{$Mods.Redemption.NPCs.GiftDrone.DisplayName}"
+GoldenPortal.DisplayName: Золотые Ворота
+HazmatCorpse_Ghost.DisplayName: Хазмат Призрак
+KS3Sitting.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
+LostSoulNPC.DisplayName: Потерянная душа
+
+Newb: {
+	DisplayName: Шут
+
+	TownNPCMood: {
+		Content: Мне здесь нравится!
+		NoHome: Где дом?
+		FarFromHome: Я так заблудился... можешь ли ты вернуть меня обратно?
+		LoveSpace: Такие маленькие люди, ура!
+		DislikeCrowded: Слишком много лиц!
+		HateCrowded: Слишком много лиц!
+		LoveBiome: Я люблю {BiomeName}! Это вызывает у меня приятные воспоминания о... ухх...
+		LikeBiome: Мне нравится {BiomeName}. Зеленый — это хорошо.
+		DislikeBiome: Здесь слишком скучно, я ненавижу песок!
+		HateBiome: ...{BiomeName} мне почему-то грустно.
+		LoveNPC: "{NPCName} знает магию, как и я!"
+		LikeNPC: Мне нравится {NPCName}!
+		DislikeNPC: Я чувствую зло внутри {NPCName}, очень плохо!
+		HateNPC: Моя ненависть к {NPCName} находится за пределами вашего смертного понимания.
+		LikeNPC_Princess: "{NPCName} чем-то напоминает мне... меня! Она мне нравится."
+		Princess_LovesNPC: "{NPCName} глупый, он мне нравится!"
+	}
+
+	Census.SpawnCondition: Выкопайте насыпь земли под порталом на поверхность.
+}
+
+Newb_Intro.DisplayName: Шут
+SkullDiggerFriendly.DisplayName: "{$Mods.Redemption.NPCs.SkullDigger.DisplayName}"
+SkullDiggerFriendly_Spirit.DisplayName: Дух копателя черепов
+SoullessPortal.DisplayName: Врата Теневой Души
+SpiritAssassin.DisplayName: Дух-убийца
+
+SpiritCommonGuard: {
+	DisplayName: Дух общей гвардии
+	ShortName: Клео
+}
+
+SpiritCurrent.DisplayName: Духовный поток
+SpiritDruid.DisplayName: Дух Друид
+
+SpiritGathicMan: {
+	DisplayName: Старый Духовный Человек
+	ShortName: Бромал
+}
+
+SpiritNiricLady.DisplayName: Старая Духовная Леди
+AncientGladestoneGolem_SS.DisplayName: "{$Mods.Redemption.NPCs.AncientGladestoneGolem.DisplayName}"
+Asher_SS.DisplayName: Ашер
+EpidotrianSkeleton_SS.DisplayName: "{$Mods.Redemption.NPCs.EpidotrianSkeleton.DisplayName}"
+ForestNymph_SS.DisplayName: "{$Mods.Redemption.NPCs.ForestNymph.DisplayName}"
+MossyGoliath_SS.DisplayName: Мшистый Голиаф
+SkeletonAssassin_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonAssassin.DisplayName}"
+SkeletonDuelist_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonDuelist.DisplayName}"
+SkeletonFlagbearer_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonFlagbearer.DisplayName}"
+SkeletonNoble_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonNoble.DisplayName}"
+SkeletonWanderer_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonWanderer.DisplayName}"
+SkeletonWarden_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonWarden.DisplayName}"
+SkullDigger_SS.DisplayName: "{$Mods.Redemption.NPCs.SkullDigger.DisplayName}"
+SpiritWalkerMan.DisplayName: Дух-незнакомец
+SpiritwalkerSoul.DisplayName: Потерянная душа
+
+TBot: {
+	DisplayName: Дружественный Ти-Бот
+
+	TownNPCMood: {
+		Content: Чувствую себя вполне довольным, спасибо, что спросили.
+		NoHome: Я не люблю подвергаться воздействию стихии. Есть ли у вас жилье или приют, в котором я мог бы сейчас жить?
+		FarFromHome: ... Я считаю, что мы очень заблудились. Я не знаком с нашим окружением.
+		LoveSpace: Здесь довольно тихо.
+		DislikeCrowded: Ваши жильцы недовольны скученностью. Вам следует исправить эту проблему.
+		HateCrowded: Ваши жильцы недовольны скученностью. Вам следует исправить эту проблему.
+		LoveBiome: Оживленность этого места весьма приятна.
+		LikeBiome: Окружающая среда красивая, но незнакомая магия и звери вызывают у меня беспокойство.
+		DislikeBiome: Песок абразивен по отношению к моим более деликатным материалам. Переместите меня в другое место, пожалуйста.
+		HateBiome: Из всех мест, куда меня поселить... Переселите меня как можно скорее, пожалуйста.
+		LoveNPC: "{NPCName} часто спрашивает мое второе мнение. Я рад помочь."
+		LikeNPC: "{NPCName} и у меня есть талант возиться с механикой. Мы хорошо ладим."
+		DislikeNPC: "Физиология {NPCName} меня смущает."
+		HateNPC: Эта... штука. Киборг. Это беспокоит меня до глубины души.
+		LikeNPC_Princess: "{NPCName} просит у меня леденцы после осмотра. Напоминает мне о ком-то, о ком я заботился. Хех."
+		Princess_LovesNPC: Мне нравится {NPCName}.
+	}
+
+	Census.SpawnCondition: Победите Семя Инфекции и получите подходящий дом.
+}
+
+TBot_Intro.DisplayName: Адам
+
+TreebarkDryad: {
+	DisplayName: Дриада-древокорка
+	Title: " древеснокорая дриада"
+	Name1: Джентлвуд
+	Name2: Бландвуд
+	Name3: Эльмшейд
+	Name4: Вайнвуд
+	Name5: Горькая Шипа
+	Name6: Железная ветвь
+	Name7: Тапио
+	Name1Willow: Ивовая кора
+	Name1Sakura: Черрисплинтер
+	Name2Sakura: Цветущий лес
+	Name1Acacia: Сухая древесина
+	Name2Acacia: Игольница
+	Name3Acacia: муравейник
+	Name4Acacia: Сапварден
+	Name5Acacia: Камрут
+}
+
+WraithSlayer_Samurai.DisplayName: Проклятый самурай
+
+Zephos: {
+	DisplayName: Странник
+
+	TownNPCMood: {
+		Content: Я в порядке.
+		NoHome: Эй, не возражаешь, если ты дашь мне дом, в котором я смогу остаться?
+		FarFromHome: Эй, я не могу найти свой дом, хочешь мне помочь?
+		LoveSpace: Это очень просторное место, подходящее для занятий фехтованием!
+		DislikeCrowded: Здесь тесно что ли!
+		HateCrowded: Здесь тесно что ли!
+		LoveBiome: Пребывание в {BiomeName} напоминает мне о том, как я сбежал от своей команды и встретил Даэрела! Лучший момент в моей жизни!
+		LikeBiome: Я думаю, что {BiomeName} — это здорово, я слышу пение птиц и цветение цветов.
+		DislikeBiome: Здесь так холодно, я дрожу в сапогах!
+		HateBiome: Это место отстой!
+		LoveNPC: "{NPCName} и я большие друзья, так что жить рядом друг с другом — это здорово!"
+		LikeNPC: "{NPCName} — это круто! Мне нравится смотреть, как он разносит вещи вдребезги!"
+		DislikeNPC: "{NPCName} приносит неприятные воспоминания и неприятный запах!"
+		HateNPC: "{NPCName} никогда не возьмет мои деньги! НИКОГДА!!"
+		LikeNPC_Princess: Мне нравится {NPCName}.
+		Princess_LovesNPC: Мне нравится {NPCName}.
+	}
+
+	Census.SpawnCondition: Иметь подходящий дом в мире Порчи после встречи с ним у наземного портала после первой ночи.
+}
+
+Zephos_Intro.DisplayName: Зефос
+
+Android: {
+	DisplayName: Андроид Мк.I
+	ApidroidName: Апидроид Мк.I
+}
+
+PrototypeSilver.DisplayName: Прототип Серебряного Mk.I
+SlayerSpawner.DisplayName: Создатель убийц
+SpacePaladin.DisplayName: Космический Паладин Мк.I
+IrradiatedBehemoth.DisplayName: Облучённый гигант
+IrradiatedBehemoth_Holo.DisplayName: "{$Mods.Redemption.NPCs.IrradiatedBehemoth.DisplayName}"
+BlisteredScientist.DisplayName: Вздутый учёный
+BlisteredFish.DisplayName: Волдыриная рыба
+BlisteredFish2.DisplayName: "{$Mods.Redemption.NPCs.BlisteredFish.DisplayName}"
+Blisterface.DisplayName: Пузырёморд
+Blisterface_Holo.DisplayName: "{$Mods.Redemption.NPCs.Blisterface.DisplayName}"
+BloatedScientist.DisplayName: Раздутый учёный
+CraneOperator.DisplayName: Крановщик
+JanitorBot.DisplayName: Уборщик
+JanitorBot_Cleaning.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
+JanitorBot_Defeated.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
+JanitorBot_Holo.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
+JanitorBot_NPC.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
+LabSentryDrone.DisplayName: Лабораторный дрон
+MACEProject.DisplayName: Проект «Булава»
+MACEProject_Holo.DisplayName: "{$Mods.Redemption.NPCs.MACEProject.DisplayName}"
+MACEProject_Off.DisplayName: "{$Mods.Redemption.NPCs.MACEProject.DisplayName}"
+OozeBlob.DisplayName: Слизистая капля
+OozingScientist.DisplayName: Сочащийся учёный
+ProtectorVolt.DisplayName: Защитник Вольт
+ProtectorVolt_NPC.DisplayName: "{$Mods.Redemption.NPCs.ProtectorVolt.DisplayName}"
+ProtectorVolt_Start.DisplayName: "{$Mods.Redemption.NPCs.ProtectorVolt.DisplayName}"
+
+EaglecrestGolem: {
+	DisplayName: Голем Орлиного Гребня
+	BossChecklistIntegration.SpawnInfo: Естественно появляется на поверхности в течение дня, после победы над Пожирателем Миров/Мозгом Ктулху.
+}
+
+EaglecrestGolem_Sleep.DisplayName: Спящие камни
+EaglecrestRockPile.DisplayName: Каменная куча Орлиный Гребень
+
+SkullDigger: {
+	DisplayName: Черепокопатель
+	BossChecklistIntegration.SpawnInfo: Бросается по пещерам в поисках мести...
+}
+
+BabbyDragonBody.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
+BabbyDragonHead.DisplayName: Звездный Змей
+BabbyDragonLeg.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
+BabbyDragonTail1.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
+BabbyDragonTail2.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
+ShadesoulNPC.DisplayName: Тень
+AncientGladestoneGolem.DisplayName: Древний полянистый голем
+Blobble.DisplayName: Блоббл
+CavernSkeletonSpawner.DisplayName: Создатель пещерных скелетов
+CorpseWalkerPriest.DisplayName: Жрец-Трупоход
+DancingSkeleton.DisplayName: Танцующий скелет
+DevilsTongue.DisplayName: Язык Дьявола
+
+EpidotrianSkeleton: {
+	DisplayName: Эпидотрийский скелет
+	SoulfulPrefix: "Душевный "
+	GreedyPrefix: "Жадный "
+}
+
+ForestNymph.DisplayName: Лесная нимфа
+GathicTomb_Spawner.DisplayName: Создатель гробниц Гатика
+JollyMadman.DisplayName: Веселый безумец
+
+LivingBloom: {
+	DisplayName: Живой Блум
+	FlyeName: Питательное цветение
+}
+
+RaveyardSkeleton.DisplayName: Танцующий скелет
+RaveyardSkeletonSpawner.DisplayName: Создатель скелетов Raveyard
+SkeletonAssassin.DisplayName: Скелет-убийца
+
+SkeletonDuelist: {
+	DisplayName: Скелет-дуэлянт
+	SpecialName: Скрытый дуэлянт
+}
+
+SkeletonFlagbearer.DisplayName: Скелет-знаменосец
+SkeletonNoble.DisplayName: Скелет Благородный
+SkeletonWanderer.DisplayName: Скелет-странник
+SkeletonWarden.DisplayName: Скелет-хранитель
+SurfaceSkeletonSpawner.DisplayName: Создатель поверхностных скелетов
+VagrantSpirit.DisplayName: Бродячий дух
+BloatedGhoul.DisplayName: Раздутый гуль
+BloatedGoldfish.DisplayName: Раздутая золотая рыбка
+BloatedGrub.DisplayName: Раздутая личинка
+BloatedSwarmer.DisplayName: Раздутый роевик
+BobTheBlob.DisplayName: Боб-капля
+HazmatBunny.DisplayName: Хазмат Банни
+HazmatZombie.DisplayName: Хазмат Зомби
+MutatedLivingBloom.DisplayName: Мутировавший живой цветок
+NuclearShadow.DisplayName: Ядерная тень
+NuclearSlime.DisplayName: Ядерная слизь
+RadioactiveJelly.DisplayName: Радиоактивные физалии
+RadioactiveSlime.DisplayName: Радиоактивная слизь
+SickenedBunny.DisplayName: Отвратительный кролик
+SickenedDemonEye.DisplayName: Отвратительный демонический глаз
+SicklyPenguin.DisplayName: Болезненный пингвин
+SicklyWolf.DisplayName: Болезненный волк
+SneezyFlinx.DisplayName: Чихливый Снежный Флинкс
+KS3_Start.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
+Neb_Start.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
+PZ_Inactive.DisplayName: "{$Mods.Redemption.NPCs.PZ.DisplayName}"
+IrradiatedBehemoth_Inactive.DisplayName: "{$Mods.Redemption.NPCs.IrradiatedBehemoth.DisplayName}"
+Blisterface_Inactive.DisplayName: "{$Mods.Redemption.NPCs.Blisterface.DisplayName}"
+JustANormalToaster.DisplayName: ""
+Calavia_SS.DisplayName: Кирета
+
+Calavia: {
+	DisplayName: Калавия
+	BossChecklistIntegration.SpawnInfo: Появляется у Подземного портала через некоторое время после победы над Скелетроном.
+}
+
+Calavia_Intro.DisplayName: "{$Mods.Redemption.NPCs.Calavia.DisplayName}"
+Calavia_NPC.DisplayName: "{$Mods.Redemption.NPCs.Calavia.DisplayName}"
+
+Basan: {
+	DisplayName: Басан
+	BossChecklistIntegration.SpawnInfo: Появляется в последней волне «Птичьего утра».
+}
+
+GhostfireChicken.DisplayName: Призрачно-огненная курица
+
+Keeper_Soulless: {
+	DisplayName: "{$Mods.Redemption.NPCs.Keeper.DisplayName}"
+
+	BossChecklistIntegration: {
+		SpawnInfo: Используйте [i:Redemption/WeddingRing] на Храме потерянного любовника. Работает только после того, как Хранителя куда-то увезли...
+		EntryName: Бездушный хранитель
+	}
+}
+
+Echo.DisplayName: Эхо
+LaughingMaskBig.DisplayName: Смеющаяся маска
+LaughingMaskMedium.DisplayName: "{$Mods.Redemption.NPCs.LaughingMaskBig.DisplayName}"
+
+LaughingMaskSmall: {
+	DisplayName: "{$Mods.Redemption.NPCs.LaughingMaskBig.DisplayName}"
+	SpecialName: Масклинг
+}
+
+LostLight.DisplayName: Потерянный Свет
+RuhRoh.DisplayName: Гигантская маска
+Shadebug.DisplayName: Тенежук
+ShadestoneLift.DisplayName: Лифт Теневого Камня
+ShadestoneLift2.DisplayName: "{$Mods.Redemption.NPCs.ShadestoneLift.DisplayName}"
+ShadestoneLiftBig.DisplayName: "{$Mods.Redemption.NPCs.ShadestoneLift.DisplayName}"
+SoullessAssassin.DisplayName: Бездушный убийца
+SoullessDuelist.DisplayName: Бездушный дуэлянт
+SoullessMarionette_Cross.DisplayName: Марионетка Крест
+SoullessMarionette_Doll.DisplayName: Бездушная марионетка
+SoullessWanderer.DisplayName: Бездушный странник
+SpookyEyes.DisplayName: Жуткие глаза
+SpookyEyes2.DisplayName: "{$Mods.Redemption.NPCs.SpookyEyes.DisplayName}"
+StalkingEyes.DisplayName: Преследующие глаза
+Handyman.DisplayName: Разнорабочий
+Handyman_Fake.DisplayName: Разнорабочий?
+TwinfaceSoulless.DisplayName: Твинфейс бездушный
+AndroidSitting.DisplayName: "{$Mods.Redemption.NPCs.Android.DisplayName}"
+SlayerBaseLift.DisplayName: Платформа
+SlayerBaseLift2.DisplayName: Платформа
+SlayerBaseLift3.DisplayName: Платформа
+SpiritJoe.DisplayName: Спирит Джо
+
+AncientAutomaton: {
+	DisplayName: Древний автомат
+	BossChecklistIntegration.SpawnInfo: Исследуйте Бездушные пещеры и найдите разрушенное королевство. Найдите погребенный автомат под затонувшим городом.
+}
+
+AncientAutomaton_Start.DisplayName: "{$Mods.Redemption.NPCs.AncientAutomaton.DisplayName}"
+StrangeRubble.DisplayName: Странный щебень
+NebStanding.DisplayName: "{$Mods.Redemption.TitleCard.Neb.Name}"
+BloatedClinger.DisplayName: Раздутый клингер
+BloatedDiggerBody.DisplayName: "{$Mods.Redemption.NPCs.BloatedDiggerHead.DisplayName}"
+BloatedDiggerHead.DisplayName: Раздутый землекоп
+BloatedDiggerTail.DisplayName: "{$Mods.Redemption.NPCs.BloatedDiggerHead.DisplayName}"
+BloatedFaceMonster.DisplayName: Монстр с раздутым лицом
+BloodskullGhost.DisplayName: Появление крови
+
+GarethGhost: {
+	DisplayName: Гарет Нежный
+	ShortName: Гарет
+}
+
+MurotanSpirit: {
+	DisplayName: Муротан Могучий
+	ShortName: Муротан
+}
+
+BloodBludgeon.DisplayName: Кровавая дубинка
+SpineTentacle_Large.DisplayName: Костяной усик
+SpineTentacle_Small.DisplayName: "{$Mods.Redemption.NPCs.SpineTentacle_Large.DisplayName}"
+BloodAmalgam.DisplayName: Кровавая амальгама
+BloodSkeleton.DisplayName: Кровавый скелет
+SoullessPortal2.DisplayName: "{$Mods.Redemption.NPCs.SoullessPortal.DisplayName}"
+StardashSoul.DisplayName: Звездная душа
+SlateLift.DisplayName: Шиферный подъемник
+FoolBoss_Stalk.DisplayName: Скрытая фигура
+
+EmeraldKnight: {
+	DisplayName: Алрок, Изумрудный рыцарь
+	ShortName: Алрок
+	Title: Изумрудный рыцарь
+
+	BossChecklistIntegration: {
+		SpawnInfo: Просверлите сланец, используя [i:Redemption/AutomatonDrill], чтобы войти в шахты королевства. Найдите труп рыцаря в самых глубоких глубинах.
+		EntryName: Алрок
+	}
+}
+
+EmeraldKnight_Corpse.DisplayName: ""
+EmeraldKnight_Head.DisplayName: "{$Mods.Redemption.NPCs.EmeraldKnight.DisplayName}"
+EmeraldKnight_MagicChain.DisplayName: Волшебная цепь
+
+DemonSpirit: {
+	DisplayName: Мстительный дух демона
+	ShortName: Дух Демона
+	BossChecklistIntegration.SpawnInfo: Найдите разрушенный форт недалеко от подземного мира и Мертвое кольцо, череп демона в его центре.
+}
+
+Demon_SS.DisplayName: "{$NPCName.Demon}"
+RedDevil_SS.DisplayName: "{$NPCName.RedDevil}"
+CloakedSpectre.DisplayName: Скрытый призрак
+Keeper_Saved.DisplayName: "{$Mods.Redemption.NPCs.Keeper.DisplayName}"
+
+Warden: {
+	DisplayName: Смотритель
+
+	BossChecklistIntegration: {
+		SpawnInfo:
+			'''
+			[c/FFD800:Один из трех вариантов, с которыми вы можете сражаться после Мунлорда.]
+			Используйте [i:Redemption/ShadesoulGateway], чтобы войти в Бездушные пещеры. Щелкните правой кнопкой мыши Алтарь Стража в храме.
+			'''
+		EntryName: Смотритель
+	}
+}
+
+Warden_Faces: {
+	DisplayName: Маска шока
+	MaskName1: Маска гнева
+	MaskName2: Маска борьбы
+	MaskName3: Маска скорби
+	MaskName4: Маска спокойствия
+}
+
+Warden_Fake.DisplayName: "{$Mods.Redemption.NPCs.Warden.DisplayName}"
+Warden_Saved.DisplayName: "{$Mods.Redemption.NPCs.Warden.DisplayName}"
+TruesightSoul.DisplayName: Истинная душа
+CagedSoul.DisplayName: Часть души в клетке
+Marionette_Player.DisplayName: Марионетка Крест
+Chalice_GG.DisplayName: "{$Mods.Redemption.NPCs.Chalice_Intro.DisplayName}"
+AlrokBridge.DisplayName: Платформа
+SpiritAutomaton.DisplayName: Дух-автомат
+GustMask.DisplayName: Гигантская маска
+Keeper_Soulless_Echo.DisplayName: Эхо Хранительницы
+Warden_Echo.DisplayName: Эхо Смотрителя
+Warden_Echo_Fake.DisplayName: "{$Mods.Redemption.NPCs.Warden_Echo.DisplayName}"
+KS3_Revival.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
+
+SpaceMech: {
+	DisplayName: Орбитальный погрузчик Mk.II
+	RightClick:
+		'''
+
+		Щелкните правой кнопкой мыши, чтобы пилотировать
+		'''
+	PingText: Щелкните правой кнопкой мыши, чтобы проверить расположение баз астероидов.
+}
+
+AlrokSpirit: {
+	DisplayName: Алрок Адепт
+	ShortName: Алрок
+}
+
+Button_GustRoom.DisplayName: ""
+EmeraldKnight_Spirit.DisplayName: "{$Mods.Redemption.NPCs.EmeraldKnight.DisplayName}"
+SlateLift2.DisplayName: Шиферный подъемник
+BloodAmalgam_SS.DisplayName: "{$Mods.Redemption.NPCs.BloodAmalgam.DisplayName}"
+BloodSkeleton_SS.DisplayName: "{$Mods.Redemption.NPCs.BloodSkeleton.DisplayName}"
+KeepPicket.DisplayName: Пикетный автомат
+
+FoolBoss: {
+	DisplayName: Шут
+
+	BossChecklistIntegration: {
+		SpawnInfo: Приведите в действие древнюю плавильную печь в шахтах, чтобы открыть ворота крепости. Войдите в крепость и доберитесь до тронного зала. Он ждет вас там.
+		EntryName: Защитник Эпидотры
+	}
+}
+
+RyoganTimeshifter.DisplayName: Рёган Сдвигатель Времени
+TimeBubble.DisplayName: Пузырь времени
+FoolBoss_Intro.DisplayName: ""
+ViciousChicken.DisplayName: Злой цыпленок
+CorruptChicken.DisplayName: Коррумпированная курица
+JohnGrail.DisplayName: Джон Грааль
+Stage3Scientist.DisplayName: Заражённый учёный (стадия 3)
+BrambleTrap.DisplayName: Ежевичная ловушка
+SpectralTree.DisplayName: Спектральное дерево
+SoullessCritterSpawner.DisplayName: Создатель бездушных тварей
+Ghostwing.DisplayName: Призрачная бабочка
+WispBug.DisplayName: Огонек-жук
+ShadowBlob_Deer.DisplayName: •
+ShadowBlob_Player.DisplayName: "{$Mods.Redemption.NPCs.ShadowBlob_Deer.DisplayName}"
+SpiritRyoganLady.DisplayName: Старая Духовная Леди
+EmeraldKnight_SS.DisplayName: "{$Mods.Redemption.NPCs.EmeraldKnight.DisplayName}"
+AbyssLevi_Body.DisplayName: Глубинный Левиафан
+AbyssLevi_Tail.DisplayName: Глубинный Левиафан
+AbyssLevi.DisplayName: Глубинный Левиафан
+
+VoidVentriloquist: {
+	DisplayName: Пустотный чревовещатель
+	BossChecklistIntegration.SpawnInfo: Используйте [i:Redemption/ShadesoulGateway], чтобы войти в Бездушные пещеры. Выйдите на театральную сцену в храме.
+}
+
+ShadowBlob_Restrained.DisplayName: "{$Mods.Redemption.NPCs.ShadowBlob_Deer.DisplayName}"
+ShadowBlob_Handyman.DisplayName: "{$Mods.Redemption.NPCs.ShadowBlob_Deer.DisplayName}"
+ShadowBlob_Handyman2.DisplayName: "{$Mods.Redemption.NPCs.ShadowBlob_Deer.DisplayName}"
+ShadowBlob_Small.DisplayName: "{$Mods.Redemption.NPCs.ShadowBlob_Deer.DisplayName}"
+SpiritScribeAutomaton.DisplayName: Дух-писец
+VoidVentriloquist_Hand.DisplayName: Пустотный чревовещатель
+MaskOfSorrows_Scapegoat.DisplayName: Печальный козел отпущения
+RKCritterSpawner.DisplayName: Создатель тварей разрушенного королевства
+EvergoldCentipede.DisplayName: Эверзолотая многоножка
+SlateBug.DisplayName: Верминожка
+KeepPicket_SS.DisplayName: "{$Mods.Redemption.NPCs.KeepPicket.DisplayName}"
+CoffinSkeleton.DisplayName: Гроб
+BloodGoober.DisplayName: Кровавый Крипер
+BloodGoober_SS.DisplayName: "{$Mods.Redemption.NPCs.BloodGoober.DisplayName}"
+CoffinSkeleton_SS.DisplayName: "{$Mods.Redemption.NPCs.CoffinSkeleton.DisplayName}"
+VV_PuppetCross.DisplayName: "{$Mods.Redemption.NPCs.SoullessMarionette_Cross.DisplayName}"
+VV_PuppetCage.DisplayName: Марионетка
+VV_KingPuppet.DisplayName: Король-марионетка
+VV_Platform.DisplayName: Платформа
+
+OS: {
+	DisplayName: Четвертый прототип Омеги
+	TrueName: Омега-Истребитель
+	P3Name: Омега-убийца..?
+	CloneName: Клон Омега-убийцы
+
+	BossChecklistIntegration: {
+		SpawnInfo: Используйте [i:Redemption/OmegaTransmitter] ночью. Он будет готов на следующую ночь после победы над Небулеем.
+		EntryName: Четвертый прототип Омеги
+	}
+}
+
+OS_Ragnos_Choking.DisplayName: Сквайр
+OSStart.DisplayName: ""
+VV_PlayerCross.DisplayName: Марионетка Крест
+Forret.DisplayName: Форре
+MoonflareSkeleton.DisplayName: Заклинатель лунного сияния
+SunkenCaptain_SS.DisplayName: "{$Mods.Redemption.NPCs.SunkenCaptain.DisplayName}"
+SunkenCaptain.DisplayName: Затонувший капитан
+SunkenDeckhand_SS.DisplayName: Затонувший матрос
+SunkenParrot_SS.DisplayName: Затонувший попугай
+Ragnos.DisplayName: Сквайр
+Ragnos_Intro.DisplayName: Рагнос
+
+SpiritZealot: {
+	DisplayName: Дух фанатик
+	BossChecklistIntegration.SpawnInfo: Получите [i:Redemption/ElderKey] от Рагноса и используйте его на запертом сундуке в Зале Героев.
+}
+
+CorpseWalkerPriest_SS.DisplayName: "{$Mods.Redemption.NPCs.CorpseWalkerPriest.DisplayName}"
+MoonflareSkeleton_SS.DisplayName: "{$Mods.Redemption.NPCs.MoonflareSkeleton.DisplayName}"
+Ragnos_DHN.DisplayName: "{$Mods.Redemption.NPCs.Ragnos_Intro.DisplayName}"
+Balvath_DHN.DisplayName: Балват
+ElderBalvath_DHN.DisplayName: Старейшина Балват
+Buck.DisplayName: Цепеш Бак
+
+Buck_DHN: {
+	DisplayName: "{$Mods.Redemption.NPCs.Buck.DisplayName}"
+	BossChecklistIntegration.SpawnInfo: Поговорите с ним в руинах на поверхности с отрицательным мировоззрением.
+}
+
+AnglonTemplar_DHN.DisplayName: Англонский тамплиер
+TemplarChef.DisplayName: Повар-тамплиер
+TemplarPriest.DisplayName: Тамплиер-протоиерей
+Skivix.DisplayName: Скивикс
+
+Eymen_NPC: {
+	DisplayName: Эймен
+	BookName: Планы битвы
+}
+
+Eymen: {
+	DisplayName: Эймен, англоязычный верховный тамплиер
+	ShortName: Эймен
+	Title: Англонский верховный тамплиер
+
+	BossChecklistIntegration: {
+		SpawnInfo: Выполните все задания Нозы в Пылающем бастионе.
+		EntryName: Эймен
+	}
+}
+
+TemplarSmith.DisplayName: Тамплиер-кузнец
+TemplarSmith_DHN.DisplayName: "{$Mods.Redemption.NPCs.TemplarSmith.DisplayName}"
+KS3_Friendly.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
+TreebarkDryad_Savanna.DisplayName: "{$Mods.Redemption.NPCs.TreebarkDryad.DisplayName}"
+DemonDealer.DisplayName: Торговец демонами
+
+DemonBarGoer: {
+	DisplayName: Демон Бар Гоер
+	DisplayName2: '''"Демон" Посетитель бара'''
+}
+
+DemonBartender: {
+	DisplayName: Демон-бармен
+	Title: " Бармен"
+	Name1: Виски
+	Name2: Вив
+}
+
+Noza_Sitting: {
+	DisplayName: Ноза, Укротитель Зла
+	ShortName: Ноза
+}
+
+Noza: {
+	DisplayName: "{$Mods.Redemption.NPCs.Noza_Sitting.DisplayName}"
+	ShortName: "{$Mods.Redemption.NPCs.Noza_Sitting.ShortName}"
+	Title: Укротительница зла
+
+	BossChecklistIntegration: {
+		SpawnInfo: Выполните все квесты, данные Эйменом в Лагере тамплиеров.
+		EntryName: Ноза
+	}
+}
+
+BalvathBouncer: {
+	DisplayName: Балват-вышибала
+	Title: " вышибала"
+	Name1: Рулек
+	Name4: Тот'тоз
+}
+
+ElderBalvath_Gatekeeper: {
+	DisplayName: Привратник Горбав
+	ShortName: Горбав
+}
+
+SpiritTemplar.DisplayName: Дух тамплиера
+ShadyDemon.DisplayName: Демон-мошенник
+AnglonTemplar_SS.DisplayName: "{$Mods.Redemption.NPCs.AnglonTemplar_DHN.DisplayName}"
+Balvath_SS.DisplayName: "{$Mods.Redemption.NPCs.Balvath_DHN.DisplayName}"
+HikariteGem.DisplayName: Хикарит Драгоценный камень
+WarImp.DisplayName: Боевой бес
+
+HollowfireDemon: {
+	DisplayName: Полый огненный демон
+	YamiName: Демон Теневого Огня
+}
+
+DemonPortal.DisplayName: Портал Демонов
+DemonPortal2.DisplayName: Портал Демонов
+Eymen_NPC_Watchtower.DisplayName: "{$Mods.Redemption.NPCs.Eymen_NPC.DisplayName}"
+KeepForge.DisplayName: ""
+FoolBoss_NPC.DisplayName: Шут
+StageCurtains.DisplayName: Сценические шторы
+BeetleBird.DisplayName: Доси Долгостранник
+Cragfish.DisplayName: Раковая рыба
+GhostCrabNPC.DisplayName: Призрачный краб
+RKWaterCritterSpawner.DisplayName: ""
+EvergoldBug.DisplayName: Золотой Жук
+EvilCragfish.DisplayName: Кровавый рак
+VolcanoMinion.DisplayName: УБИЙЦА ВЫСШЕЙ СМЕРТИ
+
+NozasCage: {
+	DisplayName: Клетка высокомерия
+	ShortName: Ноза
+}
+
+DemonSeal.DisplayName: Демоническая печать
+DemonSnail.DisplayName: Лавовый кулик
+DemonShopkeeper.DisplayName: Попси
+HollowfireSmith.DisplayName: Анр'тре
+ImpTailor.DisplayName: Тай'гор
+Skivix_Sitting.DisplayName: "{$Mods.Redemption.NPCs.Skivix.DisplayName}"
+Viv.DisplayName: Вив
+Whiskey.DisplayName: Виски
+DemonYapper.DisplayName: Демон-прозелитист
+Eymen_Bouncer_Cutscene.DisplayName: "{$Mods.Redemption.NPCs.Eymen.DisplayName}"
+SmokerDemon.DisplayName: Демоница VIP
+VagrantSpirit_Ferryman.DisplayName: Бродячий паромщик
+Puppetina_NPC.DisplayName: Марионетка
+VoidVentriloquist_NPC.DisplayName: "{$Mods.Redemption.NPCs.VoidVentriloquist.DisplayName}"
+SpiritSheep.DisplayName: Духовная овца
+CinderWitness.DisplayName: Пепельный свидетель
+Eymen_Spirit.DisplayName: Эхо Эймена
+EymenGrave_NPC.DisplayName: ...
+AnglonTemplar_Bobert_BestiaryDummy.DisplayName: Боберт
+AnglonTemplar_David_BestiaryDummy.DisplayName: Убийца Демонов Дэвид
+AnglonTemplar_Reid_BestiaryDummy.DisplayName: Рид
+RK_BackObjects.DisplayName: ""
+OS_Start.DisplayName: ???
+OS_Magnet.DisplayName: Энергетический магнитный дрон Mk.I
+OS_MissileDrone.DisplayName: Ракетный дрон Mk.I
+Springlet.DisplayName: Спринглет
+KeepGuardian.DisplayName: Держите стража
+GoldbellyFrog.DisplayName: Златобрюхая лягушка
+
+ChurchAutomaton: {
+	DisplayName: Церковный автомат
+	BossChecklistIntegration.SpawnInfo: Приведите в действие древнюю плавильную печь в шахтах, чтобы открыть ворота крепости. Войдите в крепость и доберитесь до часовни.
+}
+
+RyoganTimeshifter_Sitting: {
+	DisplayName: "{$Mods.Redemption.NPCs.RyoganTimeshifter.DisplayName}"
+	ShortName: Таймшифтер
+}
+
+FoolBoss_P2.DisplayName: Дилит, защитница Эпидотры
+OS_Radian.DisplayName: Радиан
+DocetGrub.DisplayName: Досет Груб
+Docet.DisplayName: Досет
+DociWaterstrider.DisplayName: Доси Пондстрайдер
+KS3_Standing.DisplayName: ???
+OS_HolyKnight.DisplayName: ???
+EntombedAutomaton.DisplayName: Погребенный автомат
+KeepGuardian_SS.DisplayName: "{$Mods.Redemption.NPCs.KeepGuardian.DisplayName}"
+AbyssStingerNPC.DisplayName: Бездна Стингер
+InkEel.DisplayName: Чернильный угорь
+OS_GirusTalk.DisplayName: Подарочный дрон
+
+ObsidianWatcher: {
+	DisplayName: Обсидиановый наблюдатель
+	BossChecklistIntegration.SpawnInfo: Находится в Пылающем бастионе подземного мира.
+}
+
+AncientStatueTile_TimeMother_NPC.DisplayName: ...

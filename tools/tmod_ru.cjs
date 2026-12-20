@@ -56,6 +56,24 @@ function pack(origFile, replaceDir, outFile) {
       e.newLength = e.length; e.newRaw = m.buf.slice(e.offset, e.offset + e.compressedLength); e.changed = false;
     }
   });
+  // новые файлы из replaceDir, которых не было в оригинале (например Localization/ru-RU/*.hjson)
+  if (replaceDir) {
+    const known = new Set(m.entries.map(e => e.name.toLowerCase()));
+    const walk = (dir, rel) => {
+      for (const f of fs.readdirSync(dir)) {
+        const fp = path.join(dir, f), r = rel ? rel + '/' + f : f;
+        if (fs.statSync(fp).isDirectory()) walk(fp, r);
+        else if (!known.has(r.toLowerCase())) {
+          const data = fs.readFileSync(fp);
+          let stored = data;
+          if (data.length > 1024) { const z = zlib.deflateRawSync(data, { level: 9 }); if (z.length < data.length * 0.9) stored = z; }
+          m.entries.push({ name: r, newLength: data.length, newRaw: stored, changed: true, added: true });
+          known.add(r.toLowerCase());
+        }
+      }
+    };
+    walk(replaceDir, '');
+  }
   const parts = [];
   parts.push(Buffer.from('TMOD', 'latin1'), wstr(m.loaderVer));
   parts.push(Buffer.alloc(20), m.sig, Buffer.alloc(4));

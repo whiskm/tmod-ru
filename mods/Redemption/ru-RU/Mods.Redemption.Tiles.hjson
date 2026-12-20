@@ -1,0 +1,555 @@
+ElderWoodChestTile: {
+	ContainerName: Сундук Старейшины Дерева
+	MapEntry0: Сундук Старейшины Дерева
+	MapEntry1: Запертый сундук из Старейшего Дерева
+	MapEntry: Сундук Старейшины Дерева
+}
+
+HolochestTile: {
+	ContainerName: Холочест
+	MapEntry0: Холочест
+	MapEntry1: Запертый голочест
+}
+
+LabChestTileLocked: {
+	ContainerName: Ящик строгого режима
+	MapEntry0: Ящик строгого режима
+	MapEntry1: Запертый ящик строгого режима
+}
+
+LabChestTileLocked2: {
+	ContainerName: Ящик строгого режима
+	MapEntry0: Ящик строгого режима
+	MapEntry1: Запертый ящик строгого режима
+}
+
+PetrifiedWoodChestTile: {
+	ContainerName: Окаменелый деревянный сундук
+	MapEntry: Окаменелый деревянный сундук
+}
+
+ShadestoneChestTile: {
+	ContainerName: Сундук из темного камня
+	MapEntry: Сундук из темного камня
+}
+
+StandardLabLockerTile: {
+	ContainerName: Стандартный шкафчик безопасности
+	MapEntry: Стандартный шкафчик безопасности
+}
+
+ElderWoodDresserTile: {
+	ContainerName: Комод из старейшего дерева
+	MapEntry: Комод из старейшего дерева
+}
+
+PetrifiedWoodDresserTile: {
+	ContainerName: Комод из окаменевшего дерева
+	MapEntry: Комод из окаменевшего дерева
+}
+
+ShadestoneDresserTile: {
+	ContainerName: Комод из темного камня
+	MapEntry: Комод из темного камня
+}
+
+HolochestTile_Locked.MapEntry: Запертый голочест
+LabChestTileLocked_Locked.MapEntry: Запертый ящик строгого режима
+LabChestTileLocked2_Locked.MapEntry: Запертый ящик строгого режима
+ArchclothThroneTile.MapEntry: Трон из архткани
+BabyHiveTile.MapEntry: Улей детской инфекции
+BigMaceTurretTile.MapEntry: Лабораторная башня MACE
+BiohazardSignTile.MapEntry: Знак биологической опасности
+BotHangerTile.MapEntry: Бот Вешалка
+BrokenLabBackDoor2Tile.MapEntry: Сломанная дверь лаборатории
+BrokenLabBackDoorTile.MapEntry: Сломанная дверь лаборатории
+ElectricitySignTile.MapEntry: Знак электричества
+EmptyBotHangerTile.MapEntry: Пустая вешалка для ботов
+GirusCorruptorTile.MapEntry: Гирус Осквернитель
+HazmatCorpseTile.MapEntry: Хазмат Труп
+HospitalBedTile.MapEntry: Больничная койка
+InfectedCorpse1Tile.MapEntry: Зараженный труп
+InfectedCorpse2Tile.MapEntry: Зараженный труп
+InfectedCorpse3Tile.MapEntry: Зараженный труп
+JanitorEquipmentTile.MapEntry: Дворниковое оборудование
+KariBedTile.MapEntry: Больничная койка Кари
+LabBackDoor2Tile.MapEntry: Лабораторная дверь
+LabBackDoorTile.MapEntry: Лабораторная дверь
+LabBossDoorTile.MapEntry: Усиленная дверь
+LabBossDoorTileH.MapEntry: Усиленная дверь
+LabCabinetTile.MapEntry: Лабораторный кабинет
+LabCeilingLampTile.MapEntry: Лабораторный потолочный светильник
+LabCeilingMonitorTile.MapEntry: Лабораторный потолочный монитор
+LabComputerTile.MapEntry: Лабораторный компьютер
+LabCrate2Tile.MapEntry: Усиленный лабораторный ящик
+LabCrateTile.MapEntry: Лабораторный ящик
+LabIntercomTile.MapEntry: Лабораторный интерком
+LabKeycardDoorClosed.MapEntry: Ключ-карта двери
+LabKeycardDoorOpen.MapEntry: Ключ-карта двери
+LabPhotoTile.MapEntry: Сломанное фото
+LabRailTile_L.MapEntry: Лабораторные перила
+LabRailTile_Mid.MapEntry: Лабораторные перила
+LabRailTile_R.MapEntry: Лабораторные перила
+LabReactorTile.MapEntry: Лабораторный реактор
+LabReceptionCouchTile.MapEntry: Лабораторный диван для приема
+LabReceptionDeskTile.MapEntry: Рецепция лаборатории
+LabReceptionMonitorsTile.MapEntry: Лабораторные приемные мониторы
+LabWallFanTile.MapEntry: Лабораторный настенный вентилятор
+LabWorkbenchTile.MapEntry: Лабораторный рабочий стол
+MossTubeTile.MapEntry: Мшистая лабораторная трубка
+RadiationPillTile.MapEntry: Таблетка от радиации
+RadioactiveSignTile.MapEntry: Радиоактивный знак
+ServerCabinetTile.MapEntry: Серверный шкаф
+SewerHoleTile.MapEntry: Канализационная дыра
+SkullSignTile.MapEntry: Знак Черепа
+Stage3CorpseTile.MapEntry: Кристаллизованный труп
+TestTubesTile.MapEntry: Пробирки
+WideLabConsoleTile.MapEntry: Широкая лабораторная консоль
+XeniumRefineryTile.MapEntry: Ксениум НПЗ
+XeniumSmelterTile.MapEntry: Ксениевый завод
+AncientAltarTile.MapEntry: Древний Алтарь
+AnglonPortalTile.MapEntry: Англонский портал
+BorealStatuetteTile.MapEntry: Бореальная статуэтка
+ChickenCoopTile.MapEntry: Курятник
+DoppelsSwordTile.MapEntry: Стальной меч Доппеля
+EaglecrestGolemPlushTile.MapEntry: Плюшевый голем Орлиного гребня
+EnergyStationTile.MapEntry: Энергетическая станция
+GathicCryoFurnaceTile.MapEntry: Крио-печь Gathic
+GathuramPortalTile.MapEntry: Портал Гатурама
+GoldenGatewayTile.MapEntry: Золотые Ворота
+HangingTiedTile.MapEntry: Висит Связанный
+KingChessPieceTile.MapEntry: Шахматная фигура Мраморного короля
+NirinCogBigTile.MapEntry: Нирик Ког
+NirinCogMediumTile.MapEntry: Нирик Ког
+NozaCageHangingTile.MapEntry: Клетка
+NozaCageLargeTile.MapEntry: Клетка
+NozaCageSmallTile.MapEntry: Клетка
+NozaCageTile.MapEntry: Клетка
+NuclearWarheadTile.MapEntry: Ядерная боеголовка
+SlayerMedalTile.MapEntry: Медаль
+SoulCandlesTile.MapEntry: Свечи души
+ThornPlushTile.MapEntry: Торн Плюшевый
+TrojanChickenTile.MapEntry: Реплика троянского цыпленка
+PetrifiedCrateTile.MapEntry: Окаменелый ящик
+ShadesteelGateClose.MapEntry: Ворота Теневой Стали
+ShadesteelGateOpen.MapEntry: Ворота Теневой Стали
+ShadesteelHangingCell2Tile.MapEntry: Подвесная клетка
+ShadesteelHangingCellTile.MapEntry: Подвесная клетка
+ShadesteelPortcullisClose.MapEntry: Решетка из теневой стали
+ShadesteelPortcullisClose_Unlocked.MapEntry: Решетка из теневой стали
+ShadesteelPortcullisOpen.MapEntry: Решетка из теневой стали
+ShadestoneCrateTile.MapEntry: Ящик с теневым камнем
+ShadestoneGateClose.MapEntry: Ворота Теневого Камня
+ShadestoneGateOpen.MapEntry: Ворота Теневого Камня
+ShadestoneMirrorTile.MapEntry: Зеркало из темного камня
+WaxCandlesTile.MapEntry: Восковые Свечи
+AndroidInactiveTile.MapEntry: Неактивный Android Mk.I
+BiocontainerTile.MapEntry: Биоконтейнер Life Fruit
+ChessTable4DTile.MapEntry: 4D шахматный стол
+DroneShelfTile.MapEntry: Полки для дронов
+PrototypeSilverInactiveTile.MapEntry: Неактивный прототип Silver Mk.I
+SlayerChairTile.MapEntry: Игровое кресло Slayer
+SlayerFabricatorTile.MapEntry: Кибер-фабрикатор
+SolarPanelTile.MapEntry: Солнечные панели
+CryoCrystalTile.MapEntry: Гатик Крио-Кристалл
+DemonScrollTile.MapEntry: Запретный Ритуал
+GrubNestTile.MapEntry: Личиночное гнездо
+NewbMound.MapEntry: Курган дурака
+NiricAutomatonRemainsTile.MapEntry: Останки автомата
+ShadePots.MapEntry: горшок
+SkeletonRemainsTile1.MapEntry: Скелетные останки
+SkeletonRemainsTile1_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile2.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile3.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile3_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile4.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile4_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile5.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile5_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile6.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile7.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile7_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+XenomiteCrystalBigTile.MapEntry: Кристаллы ксеномита
+XenomiteCrystalTile.MapEntry: Ксеномит
+DragonLeadOre2Tile.MapEntry: Камень?
+DragonLeadOreTile.MapEntry: Свинцово-драконья руда
+MasksTile.MapEntry: Фрагменты сосуда
+PlutoniumTile.MapEntry: Плутоний
+SolidCoriumTile.MapEntry: Твердый кориум
+UraniumTile.MapEntry: Уран
+XenomiteShardTile.MapEntry: Ксеномитовый осколок
+AnglonicMysticBlossomTile.MapEntry: Англонский мистический цвет
+HeartOfThornsTile.MapEntry: Сердце шипов
+BedrockTile.MapEntry: Коренная порода
+BlackHardenedSludgeTile.MapEntry: Черная затвердевшая грязь
+HardenedSludgeTile.MapEntry: Затвердевшая грязь
+JunkMetalTile.MapEntry: Киберскрап
+PlantMatterTile.MapEntry: Растительное вещество
+PrisonBarsBeamTile.MapEntry: Тюремные решетки
+PrisonBarsTile.MapEntry: Тюремные решетки
+ShadestoneBrickMossyTile.MapEntry: Мшистый кирпич из темного камня
+ShadestoneBrickTile.MapEntry: Кирпич из темного камня
+ShadestoneMossyTile.MapEntry: Мшистый теневой камень
+ShadestoneRubbleTile.MapEntry: Щебень Теневого Камня
+ShadestoneSlabTile.MapEntry: Луч Теневого Камня
+ShadestoneTile.MapEntry: Теневой камень
+ElderSapling.MapEntry: Старейшина Саженец
+IrradiatedBorealSapling.MapEntry: Окаменелый северный саженец
+IrradiatedPalmSapling.MapEntry: Окаменелый саженец пальмы
+IrradiatedPuritySapling.MapEntry: Окаменелый саженец
+SilverwoodChestTile.MapEntry: Сильвервудский сундук
+AngelStatue_SC.MapEntry: Статуя Ангела Глубин
+CelestineDreamsongTile.MapEntry: Селестина Песнь снов
+DreambinderElixirTile.MapEntry: Эликсир хранителя снов
+
+ShadesteelLeverTile: {
+	MapEntry: Рычаг из теневой стали
+	HoverText: Вызов лифта
+}
+
+ShadesteelPortcullis2Close.MapEntry: Решетка из теневой стали
+ShadesteelPortcullis2Close_Unlocked.MapEntry: Решетка из теневой стали
+ShadesteelPortcullis2Open.MapEntry: Решетка из теневой стали
+ShadestoneMirrorTile2.MapEntry: Зеркало из темного камня
+ShadestoneMonolith1Tile.MapEntry: Монолит Теневого Камня
+ShadestoneMonolith2Tile.MapEntry: Монолит Теневого Камня
+SielukaivoShadowbinderTile.MapEntry: Сиелукайво Теневязец
+SongOfTheAbyssTile.MapEntry: Песня Бездны
+StalkerGateTile.MapEntry: Решетка из теневой стали
+SilverwoodCrateTile.MapEntry: Ящик Сильвервуда
+SilverwoodDresserTile.MapEntry: Сильвервудский комод
+SilverwoodPewTile.MapEntry: Сильвервуд Пью
+CyberTeleporterTile.MapEntry: Кибер-телепорт
+KSBattlestationTile.MapEntry: Станция обсерватории
+VesselChamberTile.MapEntry: Камера сосуда
+SoullessRemainsTile.MapEntry: Бездушные останки
+SoullessRemainsTile2.MapEntry: Бездушные останки
+PaleBrittlecapTile.MapEntry: Бледная хрупкая шапка
+PaleBrittlecapTile2.MapEntry: Бледная хрупкая шапка
+ToxicAngel2Tile.MapEntry: Очищенный токсичный ангел
+ToxicAngelTile.MapEntry: Токсичный ангел
+CeilingBrazierTile.MapEntry: Потолочная жаровня
+GroundBrazierTile.MapEntry: Земляная жаровня
+Lucerna.MapEntry: Люцерна
+WallBrazierTile.MapEntry: Настенная жаровня
+AncientSlateGemTile.MapEntry: Эверголд
+
+AncientAlloyGateClosed: {
+	MapEntry: Древние ворота из сплава
+	Inspect: Механизм ворот бездействует...
+}
+
+AncientAlloyGateOpen.MapEntry: Древние ворота из сплава
+AncientMuralTile.MapEntry: Древняя фреска
+AncientPortalFrameTile.MapEntry: Рама древних ворот
+AngelStatue_RK.MapEntry: Статуя Ангела Глубин
+
+AncientSmelteryTile: {
+	MapEntry: Древний плавильный завод
+	Fuel: "[i:Redemption/ScorchingCoal]Топливо: "
+	Inspect: Похоже, им давно пренебрегали[0.1], возможно, его можно будет разжечь, имея достаточно угля...
+}
+
+HKStatueTile: {
+	Inspect0: "Расколи несправедливость, о, клинок возвращен."
+	Inspect1: Пусть иссохшие и несчастные будут сожжены и покалечены
+	Inspect2: Земля, разорванная громом и морозом
+	Inspect3: Ищите мои угли, мое пламя давно потеряно...
+}
+
+JStatueTile: {
+	Inspect0: "Я совершил ошибки, которые опустошили"
+	Inspect1: Слишком много битв проиграно, чтобы рассказать
+	Inspect2: Если бы я мог повернуть время вспять и найти тебя
+	Inspect3: Я бы тоже нашел нашу уверенность
+}
+
+KSStatueTile: {
+	Inspect0: "Пепел к пеплу, пыль к ветрам"
+	Inspect1: Борьба за цель, нечистая от моих грехов
+	Inspect2: Никаких мечтаний, которые нужно преследовать, не могу остановиться.
+	Inspect3: Если мне никогда не придется умирать
+	Inspect4: Жив ли я вообще?
+}
+
+NStatueTile: {
+	Inspect0: "Там чистое небо"
+	Inspect1: Дальше по дороге в нашей жизни
+	Inspect2: Боль, которую ты испытываешь сейчас, не такая, какой кажется.
+	Inspect3: Преследуемый воспоминаниями
+	Inspect4: Моменты надежды уже не те, что раньше.
+	Inspect5: Это всего лишь отражения мечты
+}
+
+BuzzsawBigStationaryTile.MapEntry: Древняя циркулярная пила
+BuzzsawSmallStationaryTile.MapEntry: Древняя циркулярная пила
+DeadAutomatonTile.MapEntry: Сломанный автомат
+DeadAutomatonTile_Big.MapEntry: Деактивированный гигантский автомат
+DeadAutomatonTile_Body.MapEntry: Сломанный автомат
+DeadAutomatonTile_Drill.MapEntry: Сломанный автомат
+EvergoldCogBigTile.MapEntry: Эверголд Шестеренка
+EvergoldCogGiantTile.MapEntry: Эверголд Шестеренка
+EvergoldCogMediumTile.MapEntry: Эверголд Шестеренка
+EvergoldCogSmallTile.MapEntry: Эверголд Шестеренка
+GiantKeepGateClosed.MapEntry: Держите ворота
+GiantKeepGateOpen.MapEntry: Держите ворота
+HangingAutomatonTile.MapEntry: Висячий автомат
+HangingAutomatonTile2.MapEntry: Висячий автомат
+KeepVaultTile.MapEntry: Древняя дверь хранилища
+StoneTabletTile.MapEntry: Каменная табличка
+WallCogTile.MapEntry: Эверголд Шестеренка
+WallCogTile2.MapEntry: Эверголд Шестеренка
+
+CandleBrazierTile: {
+	MapEntry: Свеча-жаровня
+	CandleRelit: Свеча восстановлена
+	CandleLevel: Уровень свечи
+}
+
+BloodCrystalTile_Large.MapEntry: Кровавый Кристалл
+BloodCrystalTile_LargeC.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Medium.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_MediumC.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2C.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_SmallC.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Solid.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Solid2.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+EvergoldUrnTile.MapEntry: Позолоченная сланцевая урна
+AngelStatue_Broken.MapEntry: Статуя Ангела Глубин
+BloodskullRemainsTile.MapEntry: Скелетные останки
+GrubNestTileFake.MapEntry: "{$Mods.Redemption.Tiles.GrubNestTile.MapEntry}"
+ShinkiteTile.MapEntry: Неочищенный синкит
+
+FoolBarrierTile: {
+	MapEntry: Изумрудный барьер
+	Inspect: Путь вперед преграждает мощный барьер.
+}
+
+SquirrelStatueTile.MapEntry: Скульптура Белки
+
+DemonSkullRemainsTile: {
+	MapEntry: Демонический череп
+	Inspect: Живущий дух отвергает ваш зов...
+}
+
+GodslayerChestTile.MapEntry: Сундук Богоубийцы
+WardenAltarTile.MapEntry: Алтарь Стража
+DreamRoseTile.MapEntry: Плитка Dream Rose
+ShadowTree.MapEntry: Теневое дерево
+BlackholeDresserTile.MapEntry: Комод Черной дыры
+BlackholeChestTile.MapEntry: Сундук Черной дыры
+
+CavernBiomeChestTile: {
+	MapEntry0: Пещерный сундук
+	MapEntry1: Запертый сундук в пещере
+}
+
+InfectedCorpse1Fake.MapEntry: "{$Mods.Redemption.Tiles.InfectedCorpse1Tile.MapEntry}"
+InfectedCorpse2Fake.MapEntry: "{$Mods.Redemption.Tiles.InfectedCorpse1Tile.MapEntry}"
+InfectedCorpse3Fake.MapEntry: "{$Mods.Redemption.Tiles.InfectedCorpse1Tile.MapEntry}"
+HangingTiedTileFake.MapEntry: "{$Mods.Redemption.Tiles.HangingTiedTile.MapEntry}"
+XenomiteCrystalBigTileFake.MapEntry: "{$Mods.Redemption.Tiles.XenomiteCrystalBigTile.MapEntry}"
+XenomiteCrystalTileFake.MapEntry: "{$Mods.Redemption.Tiles.XenomiteCrystalTile.MapEntry}"
+BlackHardenedSludgeTileSafe.MapEntry: "{$Mods.Redemption.Tiles.BlackHardenedSludgeTile.MapEntry}"
+HardenedSludgeTileSafe.MapEntry: "{$Mods.Redemption.Tiles.HardenedSludgeTile.MapEntry}"
+ShadestoneBrickTileSafe.MapEntry: "{$Mods.Redemption.Tiles.ShadestoneBrickTile.MapEntry}"
+SkeletonRemainsTile1Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile2Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile3Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile4Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile5Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile6Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile7Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+PrisonBarsTileSafe.MapEntry: "{$Mods.Redemption.Tiles.PrisonBarsTile.MapEntry}"
+ShadeCandleTile.MapEntry: Тень Свеча
+SoulCandleTile.MapEntry: Свеча души
+OnyxwoodDresserTile.MapEntry: Комод из оникса
+OnyxwoodPewTile.MapEntry: Ониксвуд Пью
+SpaceBeaconTile.MapEntry: Космический маяк
+
+OcStatueTile: {
+	MapEntry: Храм потерянного любовника
+	Inspect: За того, кого у меня украли...
+	Inspect2: С дорогой Октавией наша любовь связана навеки.
+}
+
+ShadesteelLever2Tile: {
+	MapEntry: Рычаг из теневой стали
+	HoverText1: Активировать насос
+	HoverText2: Слить воду
+}
+
+CandleGateTile.MapEntry: Свечные врата Теневого Камня
+CandleGateTile2.MapEntry: "{$Mods.Redemption.Tiles.CandleGateTile.MapEntry}"
+
+TimeBarrierTile: {
+	MapEntry: Временной барьер
+	Inspect: Путь преграждён таинственным заклинанием.
+}
+
+WoodenBallistaTile.MapEntry: Деревянная баллиста
+MoonflareCandleTile.MapEntry: Свеча лунного сияния
+
+SpectralLanternTile: {
+	MapEntry: Спектральный фонарь
+	LanternsRemaining: " фонари остаются"
+	LanternsRemainingOne: " фонарь остается"
+}
+
+WeightOfRegretsTile.MapEntry: "{$Mods.Redemption.Items.WeightOfRegrets.DisplayName}"
+SkeletalRemainsTile_Assassin.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletalRemainsTile_CommonGuard.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletalRemainsTile_Druid.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletalRemainsTile_OldMan.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+RestrainedRemainsTile.MapEntry: Останки Сдержанного
+LastLightTile.MapEntry: "{$Mods.Redemption.Items.LastLight.DisplayName}"
+AngelStakeTile.MapEntry: Ангел глубин
+SongbookOfHymnsTile.MapEntry: Сборник песен гимнов
+AntiJohnSnailCageTile.MapEntry: Клетка для улиток против Джона
+BlackChickenCageTile.MapEntry: Черная куриная клетка
+ChickenCageTile.MapEntry: Куриная клетка
+FlyJarTile.MapEntry: Банка с мухами
+GoldChickenCageTile.MapEntry: Золотая куриная клетка
+GrandLarvaCageTile.MapEntry: Большая клетка для личинок
+HazmatBunnyCageTile.MapEntry: Клетка для кроликов Хазмат
+JohnSnailCageTile.MapEntry: Джон Улитка Кейдж
+KabucraCageTile.MapEntry: Кабукра Кейдж
+LeghornChickenCageTile.MapEntry: Клетка для кур Леггорна
+MoonflareBatCageTile.MapEntry: Клетка для летучих мышей «Лунная вспышка»
+RedChickenCageTile.MapEntry: Красная куриная клетка
+CyberDresserTile.MapEntry: Кибер-комод
+BoneSpiderCageTile.MapEntry: Клетка костяного паука
+CoastScarabCageTile.MapEntry: Клетка прибрежного скарабея
+ForretCageTile.MapEntry: Форрет Кейдж
+SandskinSpiderCageTile.MapEntry: Клетка песчаного паука
+SpiderSwarmerCageTile.MapEntry: Клетка для пауков-роевиков
+TreeBugCageTile.MapEntry: Клетка для древесных жуков
+CommandTentTile.MapEntry: Командная палатка
+CreedAltarTile.MapEntry: Крид Алтарь
+TemplarTentTile.MapEntry: Палатка тамплиеров
+WoodPewTile.MapEntry: Деревянная скамья
+TentMarkerTile.MapEntry: Маркер палатки
+GathicStoneHeadTile.MapEntry: Заряженная голова Гатика
+GhostwingJarTile.MapEntry: Банка с бабочкой-призраком
+WispBugBottleTile.MapEntry: Огонёк в бутылке
+GiantGathicStoneHeadTile.MapEntry: Гигантская голова Гатика
+
+HellstoneBallistaTile: {
+	MapEntry: Адская баллиста
+	Repair: Ремонт: [i/s30:HellstoneBar]
+}
+
+TemplarForgeTile.MapEntry: Кирпичная кузница
+TemplarRemainsTile1.MapEntry: Останки тамплиеров
+TemplarRemainsTile2.MapEntry: Останки тамплиеров
+TemplarRemainsTile3.MapEntry: Останки тамплиеров
+GloomShroomFoliage.MapEntry: Мрачный гриб
+GloomShroomFoliage2.MapEntry: Мрачный гриб
+TemplarRemainsTile4.MapEntry: Останки тамплиеров
+TemplarRemainsTile5.MapEntry: Останки тамплиеров
+TemplarRemainsTile6.MapEntry: Останки тамплиеров
+ArchpriestsStaffTile.MapEntry: Посох протоиерея
+CasinoDrinksTile.MapEntry: Казино Напиток
+
+CasinoJukeboxTile: {
+	MapEntry: Казино Музыкальный автомат
+	Inspect: Кажется, он сломан...
+}
+
+NeonCardsSignTile.MapEntry: Знак неоновых карт
+NeonDrinksSignTile.MapEntry: Неоновый знак напитков
+NeonSlotsSignTile.MapEntry: Неоновый знак игровых автоматов
+SlotsMachineTile.MapEntry: Игровой автомат
+BastionGateTile.MapEntry: Бастионные ворота
+BlazingThroneTile.MapEntry: Пылающий Трон
+BlazingThroneTileSafe.MapEntry: "{$Mods.Redemption.Tiles.BlazingThroneTile.MapEntry}"
+NozaCageForNozaTile.MapEntry: Очень большая клетка-бастион
+BoroMuralTile.MapEntry: Демоническая фреска
+AshWoodSignTile.MapEntry: Знак Ясеневого Дерева
+NozaSignTile.MapEntry: Знак из ясеня с подписью в виде сердца
+TemplarRemainsTile_Soulful.MapEntry: Останки тамплиеров
+TemplarRemainsTile_Soulful2.MapEntry: Останки тамплиеров
+JungleStatuetteTile.MapEntry: Статуэтка Джунглей
+JungleTotemTile.MapEntry: Мемориальная доска мертвых
+JungleTotemTileFake.MapEntry: Мемориальная доска мертвых
+KeepVaultOpenedTile.MapEntry: Хранить хранилище
+AncientSmelteryTileSafe.MapEntry: Древний плавильный завод
+WaxCandles2Tile.MapEntry: Восковые Свечи
+KeepAnvilTile.MapEntry: Древняя крепость-наковальня
+DeadAutomatonTile_BigFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile_Big.MapEntry}"
+DeadAutomatonTile_BodyFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile_Body.MapEntry}"
+DeadAutomatonTile_DrillFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile_Drill.MapEntry}"
+DeadAutomatonTileFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile.MapEntry}"
+HangingAutomatonTile2Fake.MapEntry: "{$Mods.Redemption.Tiles.HangingAutomatonTile2.MapEntry}"
+HangingAutomatonTileFake.MapEntry: "{$Mods.Redemption.Tiles.HangingAutomatonTile.MapEntry}"
+CrystalMagnoliaTile.MapEntry: Кристалл Магнолии
+BloodCrystalTile_LargeCFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_LargeFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_MediumCFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_MediumFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2CFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2Fake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_SmallCFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_SmallFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+
+BastionLeverTile: {
+	MapEntry: Бастионный рычаг
+	Inspect: Вы не сможете потянуть этот рычаг в одиночку...
+}
+
+DemonForgeTentTile.MapEntry: Палатка Кузницы Демонов
+DemonShopTentTile.MapEntry: Палатка Магазина Демонов
+DemonTailorTentTile.MapEntry: Палатка демонического портного
+BoneLeviathanPlushTile.MapEntry: Костяной Левиафан Плюшевый
+MoltenGolemPlushTile.MapEntry: Плюшевый расплавленный голем
+PocketOpusTile.MapEntry: Карманный опус
+ClayStatuetteTile.MapEntry: Глиняная Статуэтка
+DesertStatuetteTile.MapEntry: Статуэтка пустыни
+ObsidianStatuetteTile.MapEntry: Обсидиановая статуэтка
+FisherAutomatonTile.MapEntry: Фишер-автомат
+AshWoodBarrelTile.MapEntry: Бочка из ясеня
+AshWoodBarrelWideTile.MapEntry: Бочка из ясеня
+BastionAnvilTile.MapEntry: Бастионная наковальня
+SewingMachineTile.MapEntry: Швейная машина
+SilverwoodBarrelTile.MapEntry: Сильвервудская бочка
+OnyxwoodBarrelTile.MapEntry: Бочка из ониксового дерева
+EymenGraveTile.MapEntry: Надгробие Эймена
+BloodBeckonerTile.MapEntry: Кровавый манящий
+ScarletSkullTile.MapEntry: Алый череп
+LostSoulBottleTile.MapEntry: Потерянная душа в бутылке
+ToxicAngelBigTile.MapEntry: Токсичный ангел
+FigurineTile.MapEntry: Статуэтка
+EvergoldCrateTile.MapEntry: Ящик Эверзолота
+
+EvergoldChestTile: {
+	MapEntry: Сундук Эверголда
+	MapEntry0: Сундук Эверголда
+	MapEntry1: Запертый сундук Эверзолота
+}
+
+SkeletalRemainsTile_Zealot.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+GoldenTeapotTile.MapEntry: Золотой чайник
+CyberTechTile.MapEntry: Кибер Радио
+
+BastionPylonTile: {
+	MapEntry: Бастионный пилон
+	Repair: Ремонт: [i/s30:HellstoneBar]
+}
+
+BastionPylonBrokenTile.MapEntry: Сломанный пилон бастиона
+SoullessAutomatonCorpseTile.MapEntry: Бездушный труп автомата
+EvergoldPortcullisClose.MapEntry: Эверголд Решетка
+EvergoldPortcullisClose_Unlocked.MapEntry: Эверголд Решетка
+EvergoldPortcullisOpen.MapEntry: Эверголд Решетка
+KeepStardashTabletTile.Inspect: Дважды коснитесь любого направления, чтобы совершить непобедимый рывок.
+KeepSwordTabletTile.Inspect: Неломкое лезвие способно выдержать зубья и пилы.
+EvergoldCogLeverTile.MapEntry: Зубчатый рычаг Evergold
+BewitchedFoxgloveTile.MapEntry: Зачарованная наперстянка
+BewitchedFoxgloveTileFake.MapEntry: "{$Mods.Redemption.Tiles.BewitchedFoxgloveTile.MapEntry}"
+CrystalMagnoliaTileFake.MapEntry: "{$Mods.Redemption.Tiles.CrystalMagnoliaTile.MapEntry}"
+ForgeAutomatonTile.MapEntry: Деактивированный автомат кузницы
+ForgeAutomatonTileFake.MapEntry: "{$Mods.Redemption.Tiles.ForgeAutomatonTile.MapEntry}"
+HeavyAutomatonRemainsTile.Inspect: Дух отвергает твой зов...
+ObsidianTombTile.MapEntry: Обсидиановая гробница
